@@ -21,9 +21,35 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "blog_NB8AXE": {
+      "type": "blog",
+      "settings": {
+        "title": "historier",
+        "blog": "blog",
+        "post_limit": 12,
+        "columns_desktop": 4,
+        "columns_mobile": 2,
+        "categories": "",
+        "show_image": true,
+        "show_excerpt": false,
+        "excerpt_length": 80,
+        "show_date": false,
+        "show_category": false,
+        "background_color": "#ffffff",
+        "title_color": "#000000",
+        "filter_color": "#000000",
+        "filter_active_color": "#000000",
+        "story_title_color": "#000000",
+        "category_label_color": "#6b6b6b",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "grid_gap": 24
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "blog_NB8AXE"
   ]
 }
