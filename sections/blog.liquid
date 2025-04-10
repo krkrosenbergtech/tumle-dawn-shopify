@@ -1,0 +1,466 @@
+<section class="stories-section"
+     style="background-color: {{ section.settings.background_color }}; 
+            padding-top: {{ section.settings.padding_top }}px; 
+            padding-bottom: {{ section.settings.padding_bottom }}px;">
+  
+  <div class="stories-container">
+    <h1 class="section-title" style="color: {{ section.settings.title_color }}">{{ section.settings.title }}</h1>
+    
+    {% assign categories = section.settings.categories | split: ',' %}
+    {% if categories.size > 0 %}
+      <div id="story-filter" class="shop-header-menu">
+        {% for category in categories %}
+          <p class="shop-header-menu-item{% if forloop.first %} item-clicked{% endif %}" 
+             style="color: {{ section.settings.filter_color }};"
+             data-active-color="{{ section.settings.filter_active_color }}"
+             data-normal-color="{{ section.settings.filter_color }}"
+             onclick="filterSelection('{{ category | strip }}', this)">
+            {{ category | strip }}
+          </p>
+        {% endfor %}
+      </div>
+    {% endif %}
+    
+    {% if section.settings.blog != blank %}
+      <div id="shopify-section-stories-grid" class="shopify-section">
+        <div class="add-on-products-container stories-grid" data-columns-desktop="{{ section.settings.columns_desktop }}" data-columns-mobile="{{ section.settings.columns_mobile }}" style="gap: {{ section.settings.grid_gap }}px;">
+          
+          {% assign blog = blogs[section.settings.blog] %}
+          {% for article in blog.articles limit: section.settings.post_limit %}
+            {% assign article_category = 'All' %}
+            {% if article.tags.size > 0 %}
+              {% assign article_category = article.tags.first %}
+            {% endif %}
+            
+            <div class="landing-page show" data-category="{{ article_category }}">
+              <a href="{{ article.url }}">
+                {% if section.settings.show_image and article.image %}
+                  <div class="image-container">
+                    <img class="add-on-variant-item-box lazyload" 
+                         src="{{ article.image | img_url: 'x500' }}" 
+                         alt="{{ article.title }}">
+                  </div>
+                {% else %}
+                  <div class="add-on-variant-item-box-placeholder"></div>
+                {% endif %}
+                
+                <p class="story-title notranslate" style="color: {{ section.settings.story_title_color }}">{{ article.title }}</p>
+                
+                {% if section.settings.show_excerpt %}
+                  <div class="story-excerpt">
+                    {% if article.excerpt != blank %}
+                      {{ article.excerpt | strip_html | truncate: section.settings.excerpt_length }}
+                    {% else %}
+                      {{ article.content | strip_html | truncate: section.settings.excerpt_length }}
+                    {% endif %}
+                  </div>
+                {% endif %}
+                
+                <div class="story-meta">
+                  {% if section.settings.show_category %}
+                    <p class="filter-item-text" style="color: {{ section.settings.category_label_color }}">{{ article_category }}</p>
+                  {% endif %}
+                  
+                  {% if section.settings.show_date %}
+                    <p class="article-date" style="color: {{ section.settings.category_label_color }}">{{ article.published_at | date: "%b %d, %Y" }}</p>
+                  {% endif %}
+                </div>
+              </a>
+            </div>
+          {% endfor %}
+          
+        </div>
+      </div>
+    {% else %}
+      <div class="placeholder-container">
+        <p>Please select a blog in the section settings.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<style>
+.stories-section {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.stories-container {
+  width: 100%;
+  max-width: 80vw;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.section-title {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.shop-header-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.shop-header-menu-item {
+  cursor: pointer;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.shop-header-menu-item.item-clicked {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.add-on-products-container {
+  display: grid;
+  grid-template-columns: repeat(v-bind('columnsDesktop'), minmax(0, 1fr));
+  width: 100%;
+  margin-bottom: 1.6rem;
+}
+
+.add-on-products-container[data-columns-desktop="2"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.add-on-products-container[data-columns-desktop="3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.add-on-products-container[data-columns-desktop="4"] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.image-container {
+  width: 100%;
+  height: 0;
+  padding-bottom: 125%; /* 4:5 aspect ratio */
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.4rem;
+}
+
+.add-on-variant-item-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.4rem;
+  transition: all 0.2s cubic-bezier(0.01, 0.86, 1, 1);
+  transform: scale(1.05);
+}
+
+.add-on-variant-item-box-placeholder {
+  background-color: #f0f0f0;
+  border-radius: 0.4rem;
+  width: 100%;
+  aspect-ratio: 4/5;
+}
+
+.landing-page {
+  transition: opacity 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.landing-page a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.story-title *,
+.story-title {
+  margin-top: 0.8rem;
+  margin-bottom: 0.4rem;
+font-size: 18px;
+color: #232323;
+line-height: 25px;
+font-weight: 400;
+}
+
+@media only screen and (max-width: 768px) {
+    .story-title *, 
+    .story-title {
+        font-size: 16px !important;
+    }
+}
+
+.story-excerpt {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+  color: #4a4a4a;
+}
+
+.story-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-item-text, .article-date {
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.placeholder-container {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f6f6f6;
+  border-radius: 0.4rem;
+}
+
+.hide {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .add-on-variant-item-box:hover {             
+    opacity: 1;
+    transition: all .2s cubic-bezier(.01,.86,1,1) !important;
+    transform: scale(1) !important;              
+  }
+}
+
+@media (max-width: 800px) {
+  .stories-container {
+    max-width: 90vw;
+  }
+  
+  .add-on-products-container[data-columns-mobile="1"] {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  
+  .add-on-products-container[data-columns-mobile="2"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .shop-header-menu {
+    gap: 0.7rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+}
+</style>
+
+<script>
+  function filterSelection(category, clickedItem) {
+    // Update active menu item
+    var menuItems = document.querySelectorAll('.shop-header-menu-item');
+    menuItems.forEach(function(item) {
+      item.classList.remove('item-clicked');
+      item.style.color = item.getAttribute('data-normal-color');
+    });
+    
+    if (clickedItem) {
+      clickedItem.classList.add('item-clicked');
+      clickedItem.style.color = clickedItem.getAttribute('data-active-color');
+    }
+    
+    // Filter stories
+    var storyItems = document.querySelectorAll('.landing-page');
+    storyItems.forEach(function(item) {
+      var itemCategory = item.getAttribute('data-category');
+      if (category === 'All' || itemCategory === category) {
+        item.classList.remove('hide');
+        item.classList.add('show');
+      } else {
+        item.classList.remove('show');
+        item.classList.add('hide');
+      }
+    });
+  }
+  
+  // Initialize filtering
+  document.addEventListener('DOMContentLoaded', function() {
+    var firstFilterItem = document.querySelector('.shop-header-menu-item');
+    if (firstFilterItem) {
+      filterSelection('All', firstFilterItem);
+    }
+  });
+</script>
+
+
+{% schema %}
+{
+  "name": "Stories Grid",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Stories"
+    },
+    {
+      "type": "blog",
+      "id": "blog",
+      "label": "Blog"
+    },
+    {
+      "type": "range",
+      "id": "post_limit",
+      "min": 3,
+      "max": 30,
+      "step": 3,
+      "default": 12,
+      "label": "Posts to show"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 4,
+      "label": "Columns on desktop"
+    },
+    {
+      "type": "range",
+      "id": "columns_mobile",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 2,
+      "label": "Columns on mobile"
+    },
+    {
+      "type": "text",
+      "id": "categories",
+      "label": "Categories (comma-separated)",
+      "default": "All,Homes,Spaces,Tips and Tricks,News",
+      "info": "First category should be 'All'. Other categories should match your blog post tags."
+    },
+    {
+      "type": "header",
+      "content": "Content Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "label": "Show featured image",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_excerpt",
+      "label": "Show excerpt",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "excerpt_length",
+      "min": 10,
+      "max": 150,
+      "step": 10,
+      "default": 80,
+      "label": "Excerpt length",
+      "info": "Maximum number of characters to show"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "label": "Show date",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "show_category",
+      "label": "Show category",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Section title color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "filter_color",
+      "label": "Filter text color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "filter_active_color",
+      "label": "Active filter color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "story_title_color",
+      "label": "Story title color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "category_label_color",
+      "label": "Category label color",
+      "default": "#6b6b6b"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "grid_gap",
+      "min": 8,
+      "max": 60,
+      "step": 4,
+      "unit": "px",
+      "label": "Grid gap",
+      "default": 24
+    }
+  ],
+  "presets": [
+    {
+      "name": "Stories Grid",
+      "settings": {
+        "title": "Stories",
+        "post_limit": 12
+      }
+    }
+  ]
+}
+{% endschema %} 
