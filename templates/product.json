@@ -1,0 +1,475 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "text_brynDw": {
+          "type": "text",
+          "settings": {
+            "text": "✓ Farvel til Fald",
+            "text_style": "body"
+          }
+        },
+        "text_X488D6": {
+          "type": "text",
+          "settings": {
+            "text": "✓ Motorisk Udvikling",
+            "text_style": "body"
+          }
+        },
+        "text_nYUYgC": {
+          "type": "text",
+          "settings": {
+            "text": "✓ PBA-fri og CE-mærket",
+            "text_style": "body"
+          }
+        },
+        "text_T8WiUf": {
+          "type": "text",
+          "settings": {
+            "text": "✓ 60 Dages Returret",
+            "text_style": "body"
+          }
+        },
+        "text_DkaUiJ": {
+          "type": "text",
+          "settings": {
+            "text": "✓ GRATIS FRAGT",
+            "text_style": "body"
+          }
+        },
+        "text_EefGRg": {
+          "type": "text",
+          "settings": {
+            "text": "✓ 1-3 Dages Levering",
+            "text_style": "body"
+          }
+        },
+        "inventory_VGXECm": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 0,
+            "show_inventory_quantity": false
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "custom_liquid_E6dpKm": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"custom-trust-logo\" style=\"margin-top: -10px;\">\n<div class=\"flx__trst_logo\" style=\"display: flex; gap: 10px; justify-content: center; align-items: center;\">\n<div class=\"lg_trst_img\" style=\"max-width: 180px;\">\n<img class=\"img__trst\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/payments.png?v=1736222062\" alt=\"Trustpilot Logo\" style=\"width: 100%; height: auto;\">\n</div>\n</div>\n</div>"
+          }
+        },
+        "custom_liquid_zMFWMY": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"custom-trust-logo\">\n    <div class=\"flx__trst_logo\" style=\"display: flex; gap: 10px; justify-content: center; align-items: center;\">\n        <div class=\"lg_trst_img\" style=\"max-width: 250px;\">\n            <a href=\"https://www.trustpilot.com/search?query=tumler.dk\" target=\"_blank\" rel=\"noopener noreferrer\">\n                <img class=\"img__trst\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/trustpilot.png?v=1736327596\" alt=\"Trustpilot Logo\" style=\"width: 100%; height: auto;\">\n            </a>\n        </div>\n    </div>\n</div>"
+          }
+        },
+        "collapsible_tab_YgAHge": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Hvorfor vælge Trædesten?",
+            "icon": "none",
+            "content": "<ul><li>Forbedrer sensorisk udvikling</li><li>Let at opbevare</li><li>Sikkerhed Først</li><li>Ideel gave til aktive børn</li><li>Nordisk Design</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_46fXVQ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "HVAD ER INKLUDERET?",
+            "icon": "none",
+            "content": "<p>6 x TUMLE Trædesten</p><p>(17 x 17 cm til 33 x 33 cm i størrelse)</p><p>1 x Bærepose</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_wt8cFB": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "FORSENDELE",
+            "icon": "none",
+            "content": "<p>Alle ordrer leveres til inden for 1-3 leveringsdage.</p><p>Forsendelse er GRATIS i hele Danmark</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_EXPbwP": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "FAQ",
+            "icon": "none",
+            "content": "<p><strong>Er produktet sikkert for børn?</strong></p><p>Ja, produktet er CE- og CPC-certificeret som sikrer, at de opfylder de højeste sikkerheds- og kvalitetsstandarder. Produktet er fremstillet af holdbare materialer som ikke går i stykker.</p><p><strong>Hvor kan jeg bruge produktet?</strong></p><p>Produktet kan bruges inde/ude, på trægulv og i haven på sten - alle overflader uden bekymringer om ridser eller slitage.</p><p><strong>Hvilket materiale er produktet lavet af?</strong></p><p>TUMLE Trædesten er lavet af holdbar plast og kan bære op til 90 kg - kan bruges af børn og voksne.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "text_brynDw",
+        "text_X488D6",
+        "text_nYUYgC",
+        "text_T8WiUf",
+        "text_DkaUiJ",
+        "text_EefGRg",
+        "inventory_VGXECm",
+        "buy_buttons",
+        "custom_liquid_E6dpKm",
+        "custom_liquid_zMFWMY",
+        "collapsible_tab_YgAHge",
+        "collapsible_tab_46fXVQ",
+        "collapsible_tab_wt8cFB",
+        "collapsible_tab_EXPbwP"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 36,
+        "padding_bottom": 20
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "multirow_C8aPPW": {
+      "type": "multirow",
+      "blocks": {
+        "row_mHjfY8": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Sanseudvikling_med_Tr_desten.jpg",
+            "caption": "",
+            "heading": "TRÆN FALD SIKKERT",
+            "text": "<p>Styrker evnen til at undgå fald og i sikre rammer</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_TXKGYe": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Tumle-0868-Enhanced-NR.jpg",
+            "caption": "",
+            "heading": "STIMULER KREATIV LEG",
+            "text": "<p>Brug stenene på utallige måder, det åbner børns fantasi og kreativitet</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_4JBG3q": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
+            "caption": "",
+            "heading": "STYRK SAMVÆRET",
+            "text": "<p>Nyd sjov og motorisk leg med TUMLE Trædesten</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_mHjfY8",
+        "row_TXKGYe",
+        "row_4JBG3q"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "image_layout": "alternate-left",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "1737705978ee39b19b": {
+      "type": "apps",
+      "blocks": {
+        "cevoid_ugc_platform_app_block_hGFgbK": {
+          "type": "shopify://apps/cevoid-ugc-platform/blocks/app-block/44625c47-58aa-469a-87b7-94b54862081d",
+          "settings": {
+            "id": "g-30w_p9cQ_01uC3OV4FX69",
+            "is_product_gallery": false,
+            "show_text": true,
+            "title": "TUMLE fra Rigtige Hjem",
+            "title_color": "#a57ca5",
+            "title_size": 24,
+            "paragraph": "",
+            "paragraph_color": "#000000",
+            "paragraph_size": 13,
+            "text_alignment": "center",
+            "text_margin": 30
+          }
+        }
+      },
+      "block_order": [
+        "cevoid_ugc_platform_app_block_hGFgbK"
+      ],
+      "custom_css": [
+        ".cevoid-section-block {padding-top: 40px;}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "multicolumn_cX97AV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Hxg77d": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/TUMLE_boernefys_sansefys.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gndVP4": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "<p><em>\"Taktilsansen, muskel- og ledsansen bliver sat i spil, når man leger med tumlestenene. De træner aktivering af de små, lednære muskler omkring ankel, knæ og hofte, som skaber stabilitet.\"</em></p><p><strong>Julie Lade, børnefysioterapeut, Sansefys</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Hxg77d",
+        "column_gndVP4"
+      ],
+      "custom_css": [
+        "div {justify-content: center; text-align: center;}",
+        "li {align-content: center;}"
+      ],
+      "settings": {
+        "title": "Anbefalet af Børnefysioterapeut",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_9hKBh4": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_39zzWA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Image_4_2.png",
+            "title": "SIKKERHED",
+            "text": "<p>CE-certificeret og kvalitetstestet til børn</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_e7LVfP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Image_4_3.png",
+            "title": "NORDISK DESIGN",
+            "text": "<p>Tiltalende farver, der passer ind i det moderne hjem</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UFxXjq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Image_4_4.png",
+            "title": "DEN IDELLE GAVE",
+            "text": "<p>Som inspirerer til aktiv leg og læring blandt børn og voksne</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_39zzWA",
+        "column_e7LVfP",
+        "column_UFxXjq"
+      ],
+      "custom_css": [
+        ".multicolumn-card__info {padding: 0;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "square",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "17192295715786c768": {
+      "type": "apps",
+      "blocks": {
+        "pretty_comparison_tables_table_Bpm93h": {
+          "type": "shopify://apps/pretty-comparison-tables/blocks/table/4ce14980-e26b-4398-92cd-f582d95d4f05",
+          "settings": {
+            "product": "{{product}}",
+            "title_text": "",
+            "title_font_tag": "h2",
+            "section_background_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "pretty_comparison_tables_table_Bpm93h"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "div {--primaryColor: #a57ca5; --secondaryColor: lightgrey;}",
+        ".watermark {font-size: 0px;}"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "collapsible_content_4BYrjp": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_eUKdkT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hvor længe holder TUMLE TRÆDESTEN?",
+            "icon": "question_mark",
+            "row_content": "<p>TUMLE legetøj er af høj kvalitet, så vi giver livstidsgaranti på alle vore produkter</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GXpCeq": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Har jeg nogen garati?",
+            "icon": "question_mark",
+            "row_content": "<p>Du har livstidsgaranti på dine TUMLE  TRÆDESTEN</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cBqHAb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Kan jeg se dem i virkeligheden?",
+            "icon": "question_mark",
+            "row_content": "<p>Vi har taget en beslutning om KUN at være tilstede online med vores TUMLE legetøj - dog kan du gratis benytte dig af vores 60 dages returret, så du kan prøve og se trædestenene i virkeligheden uden risiko</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_anGm4w": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hvordan leverer I?",
+            "icon": "question_mark",
+            "row_content": "<p>Alle ordrer leveres inden for 1-3 hverdage fra vores lager i Danmark</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_eUKdkT",
+        "collapsible_row_GXpCeq",
+        "collapsible_row_cBqHAb",
+        "collapsible_row_anGm4w"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "SPØRGSMÅL? <strong>VI HAR SVAR</strong>",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "multirow_C8aPPW",
+    "1737705978ee39b19b",
+    "multicolumn_cX97AV",
+    "multicolumn_9hKBh4",
+    "17192295715786c768",
+    "collapsible_content_4BYrjp"
+  ]
+}

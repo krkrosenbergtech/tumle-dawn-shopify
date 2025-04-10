@@ -1,0 +1,271 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_jBNjXW": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_DVrmLA": {
+          "type": "heading",
+          "settings": {
+            "heading": "SANSER OG BALANCE MED LEG",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DVrmLA"
+      ],
+      "custom_css": [
+        ".media > img {object-position: bottom center;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Dreng_der_St_r_p_Tr_desten_Motorisk_Leget_j_til_B_rn.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_nYfEH3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3g984R": {
+          "type": "heading",
+          "settings": {
+            "heading": "UDVIKING OG LÆRING",
+            "heading_size": "h1"
+          }
+        },
+        "text_Aqaaj6": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>Designet specifikt til at styrke  balance og motoriske færdigheder gennem sjove og udfordrende aktiviteter</h4>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3g984R",
+        "text_Aqaaj6"
+      ],
+      "custom_css": [
+        "p {font-size: 25px;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_Yhk9zr": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_mT9Ntk": {
+          "type": "column",
+          "settings": {
+            "title": "Sanseudvikling",
+            "text": "<p>Giver en rig sanseoplevelse, der forbedrer taktile færdigheder.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_nHyqDm": {
+          "type": "column",
+          "settings": {
+            "title": "Kreativ leg",
+            "text": "<p>Alsidighed og åben leg hvilket stimulerer kreativitet.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_PbWwkV": {
+          "type": "column",
+          "settings": {
+            "title": "Aktivt samvær",
+            "text": "<p>Ideel til aktive legestunder både indendørs og udendørs.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_mT9Ntk",
+        "column_nHyqDm",
+        "column_PbWwkV"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_4WwLdW": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_3WDTnG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sanseudvikling",
+            "heading_size": "h1"
+          }
+        },
+        "text_3bLxAr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Giver en rig sanseoplevelse, der forbedrer taktile færdigheder.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3WDTnG",
+        "text_3bLxAr"
+      ],
+      "custom_css": [
+        "img {border-radius: 3%;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Tumle-0868-Enhanced-NR.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_zVbr4c": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kUVKdx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Kreativ leg",
+            "heading_size": "h1"
+          }
+        },
+        "text_FzQhN7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Alsidighed og åben leg hvilket stimulerer kreativitet.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kUVKdx",
+        "text_FzQhN7"
+      ],
+      "custom_css": [
+        "img {border-radius: 3%;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_YCccPe": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kKtkX4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Aktivt samvær",
+            "heading_size": "h1"
+          }
+        },
+        "text_wPaewk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ideel til aktive legestunder både indendørs og udendørs.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kKtkX4",
+        "text_wPaewk"
+      ],
+      "custom_css": [
+        "img {border-radius: 3%;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "center",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_jBNjXW",
+    "rich_text_nYfEH3",
+    "multicolumn_Yhk9zr",
+    "image_with_text_4WwLdW",
+    "image_with_text_zVbr4c",
+    "image_with_text_YCccPe"
+  ]
+}
