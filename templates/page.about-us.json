@@ -83,7 +83,7 @@
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
-        "color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
@@ -205,7 +205,7 @@
           "settings": {
             "image": "shopify://shop_images/Image_4_3.png",
             "title": "Dansk Design 🇩🇰",
-            "text": "<p>Æstetisk tiltalende, nordisk-inspirerede farver, der ikke kun fanger og stimulerer børns visuelle sanser og smukt passer ind i den moderne bolig.</p>",
+            "text": "<p>Æstetisk tiltalende, nordisk-inspirerede farver, der ikke kun fanger og stimulerer børns visuelle sanser og smukt passer ind i hjemmet.</p>",
             "link_label": "",
             "link": ""
           }
