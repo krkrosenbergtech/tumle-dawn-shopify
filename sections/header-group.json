@@ -26,11 +26,11 @@
         "announcement_8JwWw9"
       ],
       "settings": {
-        "auto_rotate": false,
-        "change_slides_speed": 5,
         "color_scheme": "scheme-9669e0c6-9026-48bd-8f07-97966c596541",
         "show_line_separator": true,
         "show_social": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
         "enable_country_selector": false,
         "enable_language_selector": false
       }
@@ -50,11 +50,11 @@
         "announcement_PJRRf4"
       ],
       "settings": {
-        "auto_rotate": false,
-        "change_slides_speed": 5,
         "color_scheme": "scheme-1",
         "show_line_separator": true,
         "show_social": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
         "enable_country_selector": false,
         "enable_language_selector": false
       }
@@ -63,16 +63,18 @@
       "type": "header",
       "settings": {
         "logo_position": "middle-left",
-        "mobile_logo_position": "center",
         "menu": "main-menu",
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "on-scroll-up",
         "show_line_separator": true,
         "color_scheme": "scheme-1",
+        "transparent_header": true,
+        "content_color": "#ffffff",
         "menu_color_scheme": "scheme-1",
         "enable_country_selector": false,
         "enable_language_selector": false,
         "enable_customer_avatar": true,
+        "mobile_logo_position": "center",
         "margin_bottom": 0,
         "padding_top": 20,
         "padding_bottom": 20

@@ -467,18 +467,6 @@
   .template-index .site-header-transparent .header__icon, .template-index .site-header-transparent .header__menu-item span, .template-index .site-header-transparent .header__menu-item svg, .template-index .site-header-transparent .header__active-menu-item {
     color: {{ section.settings.content_color }};
    }
-
-   @media only screen and (min-width: 990px) {
-   .site-header-transparent, .site-header-transparent * {
-      color: #FFFFFF;
-   }
-   }
-
-  @media only screen and (max-width: 990px) {
- .site-header-transparent, .site-header-transparent * {
-    fill: white;
-}
-  }
    .site-header-transparent {
      background: transparent;
      position: absolute;
@@ -659,7 +647,8 @@
     },
     {
       "type": "header",
-      "content": "Header Content"
+      "content": "t:sections.header.settings.header__3.content",
+      "info": "t:sections.header.settings.header__4.info"
     },
     {
       "type": "checkbox",
@@ -669,7 +658,8 @@
     },
     {
       "type": "header",
-      "content": "Language Selector"
+      "content": "t:sections.header.settings.header__5.content",
+      "info": "t:sections.header.settings.header__6.info"
     },
     {
       "type": "checkbox",
@@ -679,7 +669,8 @@
     },
     {
       "type": "header",
-      "content": "Content"
+      "content": "t:sections.header.settings.header__7.content",
+      "info": "t:sections.header.settings.header__7.info"
     },
     {
       "type": "checkbox",
@@ -690,7 +681,7 @@
     },
     {
       "type": "header",
-      "content": "Mobile Layout Content"
+      "content": "t:sections.header.settings.mobile_layout.content"
     },
     {
       "type": "select",

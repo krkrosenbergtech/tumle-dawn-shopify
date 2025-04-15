@@ -169,19 +169,19 @@
       "choose_product_options": "Vælg muligheder for {{ product_name }}",
       "value_unavailable": "{{ option_value }} - Ikke tilgængelig",
       "variant_sold_out_or_unavailable": "Varianten er udsolgt eller utilgængelig",
-      "inventory_in_stock": "På lager",
+      "inventory_in_stock": "Lageret sælges hurtigt - bestil i dag!",
       "inventory_in_stock_show_count": "{{ quantity }} på lager",
       "inventory_low_stock": "Lav lagerbeholdning",
       "inventory_low_stock_show_count": "Lav lagerbeholdning: {{ quantity }} tilbage",
       "inventory_out_of_stock": "Ikke på lager",
-      "inventory_out_of_stock_continue_selling": "På lager",
+      "inventory_out_of_stock_continue_selling": "Lageret sælges hurtigt - bestil i dag!",
       "sku": "SKU",
       "volume_pricing": {
         "title": "Mængderabat",
         "note": "Mængderabat tilgængelig",
         "minimum": "Mere end {{ quantity }}",
-        "price_range": "{{ minimum }} – {{ maximum }}",
-        "price_at_each_html": "til {{ price }} pr. stk."
+        "price_at_each": "til {{ price }}/stk",
+        "price_range": "{{ minimum }} – {{ maximum }}"
       },
       "product_variants": "Produktvarianter",
       "taxes_included": "Inklusive skatter.",
@@ -536,7 +536,9 @@
   },
   "shopify": {
     "checkout": {
-      "contact": {},
+      "contact": {
+        "optional_address2_label": " EAN (kun til offentlige institutioner)"
+      },
       "marketing": {
         "accept_marketing_checkbox_label": "Send Mail/SMS til mig om nyheder og tilbud"
       }
