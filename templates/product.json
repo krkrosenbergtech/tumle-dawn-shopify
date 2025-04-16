@@ -12,6 +12,12 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "custom_liquid_iHBtEa": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n    .random-full-section-uvw901 {\n        display: flex;\n        align-items: center;\n        justify-content: flex-start;\n        width: 100%;\n        padding: 0;\n        margin-top: 0;\n        margin-bottom: 6px;\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n        font-size: 14px;\n    }\n\n    .random-full-text-container {\n        display: flex;\n        align-items: center;\n    }\n\n    .random-full-text-fremragende {\n        font-size: 14px;\n        font-weight: 500;\n        margin-right: 6px;\n    }\n\n    .random-full-text-rating {\n        font-size: 12px;\n        font-weight: 300;\n        margin-right: 6px;\n        margin-bottom: -2px;\n    }\n\n    .random-full-section-uvw901 img {\n        height: 20px; \n        width: auto; \n    }\n\n    .custom-review-link {\n        display: flex;\n        align-items: center;\n        text-decoration: none !important;\n        color: inherit !important;\n        all: unset; /* Optional: resets most link styles */\n        display: flex;\n        align-items: center;\n        cursor: pointer;\n    }\n\n    @media (max-width: 900px) {\n        .random-full-section-uvw901 {\n            margin-bottom: -6px;\n        }\n\n        .random-full-text-container {\n            font-size: 10px;\n        }\n\n        .random-full-section-uvw901 img {\n            height: 18px; \n            width: auto; \n            margin-bottom: -2px;\n        }\n\n        .random-full-text-fremragende {\n            font-size: 13px;\n            font-weight: 500;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n\n        .random-full-text-rating {\n            font-size: 11px;\n            font-weight: 300;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n    }\n</style>\n\n\n<section class=\"random-full-section-uvw901\">\n    <a href=\"https://www.trustpilot.com/review/tumler.dk\" target=\"_blank\" class=\"custom-review-link\">\n        <div class=\"random-full-text-container\">\n            <span class=\"random-full-text-fremragende\">{{ 'custom.trustpilot_label' | t: default: 'Fremragende' }}</span>\n            <span class=\"random-full-text-rating\">{{ 'custom.trustpilot_score' | t: default: '4.7 ud af 5' }}</span>\n        </div>\n        <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/1.png?v=1744100587\" alt=\"Trustpilot Review\" class=\"custom-review-image\">\n    </a>\n</section>"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {}
@@ -19,6 +25,12 @@
         "price": {
           "type": "price",
           "settings": {}
+        },
+        "custom_liquid_jwJ7BW": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<hr class=\"custom-divider\">\n\n<style>\n  .custom-divider {\n    width: 100%;\n    height: 1px;\n    background-color: rgba(0, 0, 0, 0.2);\n    border: none;\n    border-radius: 1px;\n    margin: -0.5rem 0;\n  }\n</style>"
+          }
         },
         "text_brynDw": {
           "type": "text",
@@ -128,8 +140,10 @@
         }
       },
       "block_order": [
+        "custom_liquid_iHBtEa",
         "title",
         "price",
+        "custom_liquid_jwJ7BW",
         "text_brynDw",
         "text_X488D6",
         "text_nYUYgC",
