@@ -1,0 +1,310 @@
+<section class="custom-section12" style="background-color: {{ section.settings.top_background_color }};">
+  <div class="custom-container12">
+    <p class="custom-text12" style="color: {{ section.settings.top_text_color }}; font-size: {{ section.settings.top_text_size_desktop }}px;">
+      {{ section.settings.top_text }}
+    </p>
+    {% if section.settings.top_image != blank %}
+      <img 
+        class="custom-image12"
+        src="{{ section.settings.top_image | image_url }}" 
+        alt="Top Image"
+        style="width: {{ section.settings.top_image_width }}px;"
+      >
+    {% endif %}
+  </div>
+</section>
+
+{% assign usp_count = section.blocks.size %}
+
+{% if usp_count > 0 %}
+  <section class="random-full-width-section" style="background-color: {{ section.settings.usp_background_color }};">
+    <div class="random-container-wrapper">
+      <div class="random-container">
+        <div class="random-content usp-count-{{ usp_count }}">
+          {% for block in section.blocks %}
+            <div class="random-content-item {% if forloop.index == 3 %}random-hide-on-small{% endif %}{% if forloop.index == 2 %} random-second-child{% endif %}">
+              <div class="random-content-item-inner" style="color: {{ section.settings.usp_text_color }}; font-size: {{ section.settings.usp_text_size_desktop }}px;">
+                {% if block.settings.icon != blank %}
+                  <img 
+ src="{{ block.settings.icon | image_url }}" 
+  alt="USP Icon" 
+  class="random-content-item-image"
+  style="width: {{ section.settings.usp_image_width_desktop }}px; margin-right: 10px;"
+                  />
+                {% endif %}
+                <div class="random-content-item-text">
+                  {{ block.settings.text }}
+                </div>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+<style>
+  @media (max-width: 900px) {
+    .random-content {
+      flex-wrap: nowrap;
+    }
+
+    .random-content-item {
+      flex: 1;
+      padding: 2px;
+    }
+
+    .random-content-item-image {
+      width: {{ section.settings.usp_image_width_mobile }}px !important;
+      height: auto;
+    }
+
+    .random-content-item-inner {
+      font-size: {{ section.settings.usp_text_size_mobile }}px !important;
+    }
+
+    .random-content-item-text {
+      font-size: inherit;
+    }
+
+    .random-content-item.random-hide-on-small {
+      display: none;
+    }
+
+    .random-second-child {
+      border-left: 1px solid rgba(0, 0, 0, 0.1);
+      margin-left: 8px;
+      padding-left: 8px;
+    }
+
+    .custom-text12 {
+      font-size: {{ section.settings.top_text_size_mobile }}px !important;
+    }
+  }
+
+  .random-full-width-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .random-container-wrapper {
+    width: 100%;
+  }
+
+  .random-container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .random-content {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .random-content-item {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    box-sizing: border-box;
+  }
+
+  .random-content-item-inner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    transition: color 0.3s ease;
+  }
+
+  .random-content-item-text {
+    font-weight: 500;
+  }
+
+  .custom-section12 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 8px;
+  }
+
+  .custom-container12 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .custom-text12 {
+    margin: 0;
+    text-align: left;
+    font-weight: 500;
+    margin-bottom: -2px;
+  }
+
+  .custom-image12 {
+    flex-shrink: 0;
+    height: auto;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Announcement Converzion",
+  "settings": [
+    {
+      "type": "text",
+      "id": "top_text",
+      "label": "Top Bar Text",
+      "default": "Glade og tilfredse kunder på"
+    },
+    {
+      "type": "image_picker",
+      "id": "top_image",
+      "label": "Top Bar Image"
+    },
+    {
+      "type": "range",
+      "id": "top_image_width",
+      "label": "Top Bar Image Width (px)",
+      "min": 50,
+      "max": 150,
+      "step": 1,
+      "default": 100
+    },
+    {
+      "type": "color",
+      "id": "top_background_color",
+      "label": "Top Bar Background Color",
+      "default": "#6E391B"
+    },
+    {
+      "type": "color",
+      "id": "top_text_color",
+      "label": "Top Bar Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "top_text_size_desktop",
+      "label": "Top Bar Text Size (Desktop px)",
+      "min": 8,
+      "max": 36,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "top_text_size_mobile",
+      "label": "Top Bar Text Size (Mobile px)",
+      "min": 8,
+      "max": 36,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type": "color",
+      "id": "usp_background_color",
+      "label": "USP Section Background Color",
+      "default": "#FBF9F5"
+    },
+    {
+      "type": "color",
+      "id": "usp_text_color",
+      "label": "USP Text Color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "range",
+      "id": "usp_text_size_desktop",
+      "label": "USP Text Size (Desktop px)",
+      "min": 8,
+      "max": 30,
+      "step": 1,
+      "default": 11
+    },
+    {
+      "type": "range",
+      "id": "usp_text_size_mobile",
+      "label": "USP Text Size (Mobile px)",
+      "min": 8,
+      "max": 30,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "usp_image_width_desktop",
+      "label": "USP Icon Width (Desktop px)",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "usp_image_width_mobile",
+      "label": "USP Icon Width (Mobile px)",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "default": 40
+    }
+  ],
+  "blocks": [
+    {
+      "type": "usp",
+      "name": "USP",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "USP Icon"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "USP Text",
+          "default": "USP Tekst"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "Announcement Converzion",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "usp",
+          "settings": {
+            "text": "Dansk virksomhed"
+          }
+        },
+        {
+          "type": "usp",
+          "settings": {
+            "text": "Levering 1-3 hverdage"
+          }
+        },
+        {
+          "type": "usp",
+          "settings": {
+            "text": "Livstidsgaranti"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

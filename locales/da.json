@@ -382,6 +382,28 @@
       "step_error": "Du kan kun tilføje denne vare i intervaller på {{ step }}"
     }
   },
+
+    "custom": {
+    "trustpilot_label": "Fremragende",
+    "trustpilot_score": "4.7 ud af 5"
+  },
+
+  "shipping_text": {
+    "prefix": "Sendes",
+    "free": "Gratis",
+    "label": "fragt",
+    "today": "I dag",
+    "monday": "mandag"
+  },
+
+
+  "usp_block": {
+    "prevent_falls": "Farvel til fald",
+    "motor_development": "Motorisk udvikling",
+    "certified": "PBA-fri og CE-mærket"
+  },
+
+  
   "localization": {
     "country_label": "Land/område",
     "language_label": "Sprog",

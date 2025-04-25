@@ -12,6 +12,12 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "custom_liquid_iHBtEa": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n    .random-full-section-uvw901 {\n        display: flex;\n        align-items: center;\n        justify-content: flex-start;\n        width: 100%;\n        padding: 0;\n        margin-top: 0;\n        margin-bottom: 6px;\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n        font-size: 14px;\n    }\n\n    .random-full-text-container {\n        display: flex;\n        align-items: center;\n    }\n\n    .random-full-text-fremragende {\n        font-size: 14px;\n        font-weight: 500;\n        margin-right: 6px;\n    }\n\n    .random-full-text-rating {\n        font-size: 12px;\n        font-weight: 300;\n        margin-right: 6px;\n        margin-bottom: -2px;\n    }\n\n    .random-full-section-uvw901 img {\n        height: 20px; \n        width: auto; \n    }\n\n    .custom-review-link {\n        display: flex;\n        align-items: center;\n        text-decoration: none !important;\n        color: inherit !important;\n        all: unset; /* Optional: resets most link styles */\n        display: flex;\n        align-items: center;\n        cursor: pointer;\n    }\n\n    @media (max-width: 900px) {\n        .random-full-section-uvw901 {\n            margin-bottom: -6px;\n        }\n\n        .random-full-text-container {\n            font-size: 10px;\n        }\n\n        .random-full-section-uvw901 img {\n            height: 18px; \n            width: auto; \n            margin-bottom: -2px;\n        }\n\n        .random-full-text-fremragende {\n            font-size: 13px;\n            font-weight: 500;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n\n        .random-full-text-rating {\n            font-size: 11px;\n            font-weight: 300;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n    }\n</style>\n\n\n<section class=\"random-full-section-uvw901\">\n    <a href=\"https://www.trustpilot.com/review/tumler.dk\" target=\"_blank\" class=\"custom-review-link\">\n        <div class=\"random-full-text-container\">\n            <span class=\"random-full-text-fremragende\">{{ 'custom.trustpilot_label' | t: default: 'Fremragende' }}</span>\n            <span class=\"random-full-text-rating\">{{ 'custom.trustpilot_score' | t: default: '4.7 ud af 5' }}</span>\n        </div>\n        <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/1.png?v=1744100587\" alt=\"Trustpilot Review\" class=\"custom-review-image\">\n    </a>\n</section>"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {}
@@ -20,54 +26,23 @@
           "type": "price",
           "settings": {}
         },
-        "text_brynDw": {
+        "custom_liquid_jwJ7BW": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<hr class=\"custom-divider\">\n\n<style>\n  .custom-divider {\n    width: 100%;\n    height: 1px;\n    background-color: rgba(0, 0, 0, 0.2);\n    border: none;\n    border-radius: 1px;\n    margin: -0.5rem 0;\n  }\n</style>"
+          }
+        },
+        "text_DJtgMk": {
           "type": "text",
           "settings": {
-            "text": "✓ Farvel til Fald",
+            "text": "Skab timevis af leg og motorisk udvikling med farverige og skridsikre balance-sten!",
             "text_style": "body"
           }
         },
-        "text_X488D6": {
-          "type": "text",
+        "custom_liquid_MKfkAH": {
+          "type": "custom_liquid",
           "settings": {
-            "text": "✓ Motorisk Udvikling",
-            "text_style": "body"
-          }
-        },
-        "text_nYUYgC": {
-          "type": "text",
-          "settings": {
-            "text": "✓ PBA-fri og CE-mærket",
-            "text_style": "body"
-          }
-        },
-        "text_T8WiUf": {
-          "type": "text",
-          "settings": {
-            "text": "✓ 60 Dages Returret",
-            "text_style": "body"
-          }
-        },
-        "text_DkaUiJ": {
-          "type": "text",
-          "settings": {
-            "text": "✓ GRATIS FRAGT",
-            "text_style": "body"
-          }
-        },
-        "text_EefGRg": {
-          "type": "text",
-          "settings": {
-            "text": "✓ 1-3 Dages Levering",
-            "text_style": "body"
-          }
-        },
-        "inventory_VGXECm": {
-          "type": "inventory",
-          "settings": {
-            "text_style": "body",
-            "inventory_threshold": 0,
-            "show_inventory_quantity": false
+            "custom_liquid": "<style>\n  .usp-section {\n    display: flex;\n    flex-direction: column;\n    gap: 4px; \n  }\n\n  .usp {\n    display: flex;\n    align-items: center;\n  }\n\n  .usp-image {\n    width: 5.0%; \n    margin-right: 8px; \n  }\n\n  .usp-text {\n    font-size: 16px;\n    color: #404040;\n    margin: 0; \n  }\n\n  @media (max-width: 900px) {\n    .usp-text {\n      font-size: 15px;\n    }\n  }\n</style>\n\n<div class=\"usp-section\">\n  <!-- First USP -->\n  <div class=\"usp\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Design_uden_navn-28.png?v=1744186711\" alt=\"USP Image\" class=\"usp-image\">\n    <p class=\"usp-text\">{{ 'usp_block.prevent_falls' | t: default: 'Farvel til fald' }}</p>\n  </div>\n\n  <!-- Second USP -->\n  <div class=\"usp\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Design_uden_navn-28.png?v=1744186711\" alt=\"USP Image\" class=\"usp-image\">\n    <p class=\"usp-text\">{{ 'usp_block.motor_development' | t: default: 'Motorisk udvikling' }}</p>\n  </div>\n\n  <!-- Third USP -->\n  <div class=\"usp\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Design_uden_navn-28.png?v=1744186711\" alt=\"USP Image\" class=\"usp-image\">\n    <p class=\"usp-text\">{{ 'usp_block.certified' | t: default: 'PBA-fri og CE-mærket' }}</p>\n  </div>\n</div>"
           }
         },
         "buy_buttons": {
@@ -80,13 +55,13 @@
         "custom_liquid_E6dpKm": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div id=\"custom-trust-logo\" style=\"margin-top: -10px;\">\n<div class=\"flx__trst_logo\" style=\"display: flex; gap: 10px; justify-content: center; align-items: center;\">\n<div class=\"lg_trst_img\" style=\"max-width: 180px;\">\n<img class=\"img__trst\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/payments.png?v=1736222062\" alt=\"Trustpilot Logo\" style=\"width: 100%; height: auto;\">\n</div>\n</div>\n</div>"
+            "custom_liquid": "<div id=\"shipping-translation-values\"\n     data-today=\"{{ 'shipping_text.today' | t: default: 'I dag' }}\"\n     data-monday=\"{{ 'shipping_text.monday' | t: default: 'mandag' }}\">\n</div>\n<div id=\"shipping-locale\" data-locale=\"{{ request.locale.iso_code }}\"></div>\n\n<style>\n.custom-shipping-container {\n    display: flex;\n    padding: 6px 16px;\n    justify-content: space-between;\n    align-items: center;\n    align-self: stretch;\n    background-color: #f6f6f6;\n    border-radius: 20px;\n    margin-top: -18px;\n    margin-bottom: 28px;\n}\n\n.custom-shipping-item {\n    display: flex;\n    align-items: center;\n    gap: 6px;\n}\n\n.text-block-shipping {\n    font-size: 11px;\n    margin-top: 0px;\n    color: #000;\n}\n\n.shipping-date {\n    font-weight: bold;\n    font-size: 11px;\n}\n\n.free-shipping {\n    font-weight: bold;\n    font-size: 11px;\n}\n\n.green-circle {\n    animation: fade 1s ease-in-out infinite;\n}\n\n@keyframes fade {\n    0%, 100% { opacity: 1; }\n    50% { opacity: 0.5; }\n}\n\n@media (max-width: 900px) {\n    .shipping-date, .free-shipping, .text-block-shipping {\n        font-size: 9px;\n    }\n}\n</style>\n\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n    var shippingContainer = document.querySelector('.custom-shipping-container');\n    var productInventory = {{ product.variants.first.inventory_quantity }};\n\n    if (productInventory <= 0) {\n        shippingContainer.style.display = \"none\";\n        return;\n    }\n\n    var today = new Date();\n    var currentDay = today.getDay();\n    var currentHour = today.getHours();\n    var currentMinute = today.getMinutes();\n\n    var translationValues = document.getElementById('shipping-translation-values');\n    var todayText = translationValues.dataset.today;\n    var mondayText = translationValues.dataset.monday;\n\n    var locale = document.getElementById('shipping-locale').dataset.locale || 'da';\n\n    var shippingText = \"\";\n\n    if (currentDay === 6 || currentDay === 0) {\n        shippingText = mondayText;\n    } else if (currentDay === 5 && (currentHour > 12 || (currentHour === 12 && currentMinute >= 1))) {\n        shippingText = mondayText;\n    } else if (currentHour < 12 || (currentHour === 12 && currentMinute < 1)) {\n        shippingText = todayText;\n    } else {\n        var shipDate = new Date();\n        shipDate.setDate(today.getDate() + 1);\n        var options = { weekday: 'short', month: 'long', day: 'numeric' };\n        shippingText = shipDate.toLocaleDateString(locale + '-' + locale.toUpperCase(), options);\n    }\n\n    document.getElementById('shipping-date').textContent = shippingText;\n});\n</script>\n\n<!-- The visible container -->\n<div class=\"custom-shipping-container\">\n    <div class=\"custom-shipping-item\">\n        <svg class=\"green-circle\" xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"13\" viewBox=\"0 0 12 13\" fill=\"none\">\n            <circle cx=\"6\" cy=\"6.5\" r=\"6\" fill=\"#137333\"/>\n        </svg>\n        <div class=\"text-block-shipping\">\n            {{ 'shipping_text.prefix' | t: default: 'Sendes' }} <span id=\"shipping-date\" class=\"shipping-date\"></span>\n        </div>\n    </div>\n    <div class=\"custom-shipping-item\">\n        <img src=\"\" loading=\"lazy\" alt=\"\" class=\"custom-icon\">\n        <div class=\"text-block-shipping\">\n            <span class=\"free-shipping\">{{ 'shipping_text.free' | t: default: 'Gratis' }}</span> {{ 'shipping_text.label' | t: default: 'fragt' }}\n        </div>\n    </div>\n</div>"
           }
         },
         "custom_liquid_zMFWMY": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div id=\"custom-trust-logo\">\n    <div class=\"flx__trst_logo\" style=\"display: flex; gap: 10px; justify-content: center; align-items: center;\">\n        <div class=\"lg_trst_img\" style=\"max-width: 250px;\">\n            <a href=\"https://www.trustpilot.com/search?query=tumler.dk\" target=\"_blank\" rel=\"noopener noreferrer\">\n                <img class=\"img__trst\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/trustpilot.png?v=1736327596\" alt=\"Trustpilot Logo\" style=\"width: 100%; height: auto;\">\n            </a>\n        </div>\n    </div>\n</div>"
+            "custom_liquid": "<style>\n.footer1-section {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  margin-top: -16px;\n}\n.payment-icons1 {\n  list-style-type: none;\n  display: flex;\n  gap: 0px;\n  padding: 0;\n  margin: 0px 0 0px 0;\n  justify-content: center;\n}\n.icon--payment1 {\n  display: inline-block;\n  transform: scale(0.8);\n  margin-left: -4px !important;\n}\n.trustpilot-logo img {\n  max-width: 120px;\n  display: block;\n  margin: 0 auto;\n}\n.viabill-logo {\n  display: inline-block;\n  margin-left: -4px !important;\n  width: 38px;\n  height: 24px;\n}\n@media screen and (max-width: 900px) {\n  .footer1-section {\n    margin-top: -18px;\n  }\n}\n</style>\n\n<div class=\"footer1-section\">\n  <ul class=\"inline-list payment-icons1\">\n    {% assign enabled_payment_types = 'mobilepay,visa,dankort,master,apple_pay' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n      <li class=\"icon--payment1\">\n        {{ type | payment_type_svg_tag }}\n      </li>\n    {% endfor %}\n  </ul>\n  \n  <div class=\"trustpilot-logo\">\n    <img class=\"trustpilot-image\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Unavngivet_1826_x_216_px_-5.png?v=1744100588\" alt=\"Trustpilot logo\">\n  </div>\n</div>"
           }
         },
         "collapsible_tab_YgAHge": {
@@ -128,15 +103,12 @@
         }
       },
       "block_order": [
+        "custom_liquid_iHBtEa",
         "title",
         "price",
-        "text_brynDw",
-        "text_X488D6",
-        "text_nYUYgC",
-        "text_T8WiUf",
-        "text_DkaUiJ",
-        "text_EefGRg",
-        "inventory_VGXECm",
+        "custom_liquid_jwJ7BW",
+        "text_DJtgMk",
+        "custom_liquid_MKfkAH",
         "buy_buttons",
         "custom_liquid_E6dpKm",
         "custom_liquid_zMFWMY",
@@ -145,10 +117,17 @@
         "collapsible_tab_wt8cFB",
         "collapsible_tab_EXPbwP"
       ],
+      "custom_css": [
+        "h1 {font-size: 28px;}",
+        ".product__tax.caption.rte {display: none;}",
+        ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
+        ".price-item.price-item--regular {color: #666666;}",
+        "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}"
+      ],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
-        "media_size": "large",
+        "media_size": "medium",
         "constrain_to_viewport": true,
         "media_fit": "contain",
         "gallery_layout": "thumbnail_slider",

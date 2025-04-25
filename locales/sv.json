@@ -109,6 +109,27 @@
       "success_moderated": "Din kommentar har lagts upp. Vi kommer publicera den lite senare, eftersom att bloggen är modererad."
     }
   },
+
+    "custom": {
+    "trustpilot_label": "Utmärkt",
+    "trustpilot_score": "4,7 av 5"
+  },
+
+  "shipping_text": {
+    "prefix": "Skickas",
+    "free": "Fri",
+    "label": "frakt",
+    "today": "Idag",
+    "monday": "måndag"
+  },
+
+  "usp_block": {
+    "prevent_falls": "Farväl till hösten",
+    "motor_development": "Motorisk utveckling",
+    "certified": "BPA-fri och CE-märkt"
+  },
+
+  
   "onboarding": {
     "product_title": "Exempel på produktnamn",
     "collection_title": "Namn på produktserien"
