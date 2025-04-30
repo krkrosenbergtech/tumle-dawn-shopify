@@ -124,12 +124,10 @@
   },
 
   "usp_block": {
-    "prevent_falls": "Farväl till hösten",
+    "prevent_falls": "Farväl till fall",
     "motor_development": "Motorisk utveckling",
     "certified": "BPA-fri och CE-märkt"
   },
-
-  
   "onboarding": {
     "product_title": "Exempel på produktnamn",
     "collection_title": "Namn på produktserien"
