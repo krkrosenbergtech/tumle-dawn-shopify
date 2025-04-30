@@ -44,7 +44,6 @@
     {%- endif -%}
 
     {{ content_for_header }}
-    {% render 'cookie-consent' %}
     {%- liquid
       assign body_font_bold = settings.type_body_font | font_modify: 'weight', 'bold'
       assign body_font_italic = settings.type_body_font | font_modify: 'style', 'italic'
@@ -293,18 +292,6 @@
     </script>
       <script src="https://cdn.younet.network/jquery.min.js" defer="defer"></script>
 </head>
-
-
-
-<script
-  id="Cookiebot"
-  src="https://consent.cookiebot.com/uc.js"
-  data-cbid="ee94b96e-dacd-4748-90fe-eb1936fe7f30"
-  type="text/javascript"
-  defer
-></script>
-
-
 
   <body {% if template == 'index' %}id="template-index"{% endif %} class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} {% if template == 'index' %}template-index{% endif %}">
     <!-- Google Tag Manager (noscript) -->

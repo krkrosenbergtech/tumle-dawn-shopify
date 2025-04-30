@@ -82,7 +82,7 @@
       "new_window": "Öppnas i ett nytt fönster.",
       "external": "Öppnar extern webbplats."
     },
-    "loading": "Laddar ...",
+    "loading": "Laddar...",
     "skip_to_product_info": "Gå vidare till produktinformation",
     "total_reviews": "totalt antal recensioner",
     "star_reviews_info": "{{ rating_value }} av {{ rating_max }} stjärnor",
@@ -547,7 +547,7 @@
       "name": "Namn",
       "message_label": "Meddelande (valfritt)",
       "message": "Meddelande",
-      "max_characters": "Max. {{ max_chars }} tecken",
+      "max_characters": "Max {{ max_chars }} tecken",
       "email_label_optional_for_no_js_behavior": "Mottagarens e-postadress (valfritt)",
       "send_on": "ÅÅÅÅ-MM-DD",
       "send_on_label": "Skicka den (valfritt)",
