@@ -382,10 +382,9 @@
       "step_error": "Du kan kun tilføje denne vare i intervaller på {{ step }}"
     }
   },
-
-    "custom": {
+  "custom": {
     "trustpilot_label": "Fremragende",
-    "trustpilot_score": "4.7 ud af 5"
+    "trustpilot_score": "4.8 ud af 5"
   },
 
   "shipping_text": {
