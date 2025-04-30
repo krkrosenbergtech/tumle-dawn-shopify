@@ -114,7 +114,6 @@
     "trustpilot_label": "Utmärkt",
     "trustpilot_score": "4,7 av 5"
   },
-
   "shipping_text": {
     "prefix": "Skickas",
     "free": "Fri",
@@ -122,11 +121,11 @@
     "today": "Idag",
     "monday": "måndag"
   },
-
   "usp_block": {
     "prevent_falls": "Farväl till fall",
     "motor_development": "Motorisk utveckling",
-    "certified": "BPA-fri och CE-märkt"
+    "certified": "BPA-fri och CE-märkt",
+    "age": "Barn i åldern 0-5 år"
   },
   "onboarding": {
     "product_title": "Exempel på produktnamn",
