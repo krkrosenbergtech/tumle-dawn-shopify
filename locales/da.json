@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "Læg i indkøbskurv",
       "description": "Beskrivelse",
-      "on_sale": "PÅSKETILBUD 🐣",
+      "on_sale": "MORS DAG TILBUD ❤️",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
@@ -386,7 +386,6 @@
     "trustpilot_label": "Fremragende",
     "trustpilot_score": "4.8 ud af 5"
   },
-
   "shipping_text": {
     "prefix": "Sendes",
     "free": "Gratis",
@@ -394,16 +393,12 @@
     "today": "I dag",
     "monday": "mandag"
   },
-
-
   "usp_block": {
     "prevent_falls": "Farvel til fald",
     "motor_development": "Motorisk udvikling",
     "certified": "PBA-fri og CE-mærket",
     "age": "Børn i alderen 0-6 år"
   },
-
-  
   "localization": {
     "country_label": "Land/område",
     "language_label": "Sprog",
