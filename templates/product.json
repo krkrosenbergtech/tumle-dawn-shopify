@@ -39,6 +39,21 @@
             "text_style": "body"
           }
         },
+        "usp_gruppe_PD3Qpr": {
+          "type": "usp_gruppe",
+          "settings": {
+            "icon_1": "shopify://shop_images/Design_uden_navn-28.png",
+            "text_1": "Farvel til fald",
+            "icon_2": "shopify://shop_images/Design_uden_navn-28.png",
+            "text_2": "Motorisk udvikling",
+            "icon_3": "shopify://shop_images/Design_uden_navn-28.png",
+            "text_3": "PBA-fri og CE-mærket",
+            "icon_4": "shopify://shop_images/Design_uden_navn-28.png",
+            "text_4": "Børn i alderen 0-6 år",
+            "text_5": "",
+            "text_6": ""
+          }
+        },
         "custom_liquid_MKfkAH": {
           "type": "custom_liquid",
           "settings": {
@@ -108,6 +123,7 @@
         "price",
         "custom_liquid_jwJ7BW",
         "text_DJtgMk",
+        "usp_gruppe_PD3Qpr",
         "custom_liquid_MKfkAH",
         "buy_buttons",
         "custom_liquid_E6dpKm",
