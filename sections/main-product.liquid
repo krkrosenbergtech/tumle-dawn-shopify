@@ -139,6 +139,30 @@
                     </h2>
                   </a>
                 </div>
+
+              
+
+{%- when 'usp_gruppe' -%}
+  <div class="usp-section" {{ block.shopify_attributes }}>
+    {% for i in (1..6) %}
+      {% assign text_key = 'text_' | append: i %}
+      {% assign icon_key = 'icon_' | append: i %}
+      {% assign text = block.settings[text_key] %}
+      {% assign icon = block.settings[icon_key] %}
+
+      {% if text != blank %}
+        <div class="usp">
+          {% if icon %}
+            <img src="{{ icon | img_url: '100x' }}" alt="USP Icon" class="usp-image">
+          {% endif %}
+          <div class="usp-text">{{ text | escape }}</div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+              
+              
               {%- when 'price' -%}
                 <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
                   {%- render 'price',
