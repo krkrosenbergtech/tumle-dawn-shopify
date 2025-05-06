@@ -557,7 +557,7 @@
         "optional_address2_label": " EAN (kun til offentlige institutioner)"
       },
       "marketing": {
-        "accept_marketing_checkbox_label": "Send Mail/SMS til mig om nyheder og tilbud"
+        "accept_marketing_checkbox_label": "Send e-mails med nyheder og tilbud"
       }
     }
   }
