@@ -673,31 +673,6 @@
         "padding_bottom": 16
       }
     },
-    "17192295715786c768": {
-      "type": "apps",
-      "blocks": {
-        "pretty_comparison_tables_table_Bpm93h": {
-          "type": "shopify://apps/pretty-comparison-tables/blocks/table/4ce14980-e26b-4398-92cd-f582d95d4f05",
-          "settings": {
-            "product": "{{product}}",
-            "title_text": "",
-            "title_font_tag": "h2",
-            "section_background_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "pretty_comparison_tables_table_Bpm93h"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "div {--primaryColor: #a57ca5; --secondaryColor: lightgrey;}",
-        ".watermark {font-size: 0px;}"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
     "collapsible_content_4BYrjp": {
       "type": "collapsible-content",
       "blocks": {
@@ -769,7 +744,6 @@
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
-    "17192295715786c768",
     "collapsible_content_4BYrjp"
   ]
 }
