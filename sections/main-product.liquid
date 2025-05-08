@@ -1,4 +1,22 @@
 <style>
+  {% for block in section.blocks %} 
+  .feature-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #222;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .feature-item img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+  }
+{% endfor %}
+
   .usp-section {
     display: flex;
     flex-direction: column;
@@ -121,6 +139,13 @@
 
           {%- for block in section.blocks -%}
             {%- case block.type -%}
+            {%- when 'feature' -%} 
+              <div class="feature-item" {{ block.shopify_attributes }}>
+                    {% if block.settings.icon %}
+                      <img src="{{ block.settings.icon | image_url: width: 40, height: 40 }}" alt="Feature Icon" width="24" height="24" />
+                    {% endif %}
+                    <span>{{ block.settings.text }}</span>
+                  </div>
               {%- when '@app' -%}
                 {% render block %}
               {%- when 'text' -%}
@@ -784,6 +809,23 @@
   "tag": "section",
   "class": "section",
   "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Example feature text"
+        }
+      ]
+    },
     {
       "type": "@app"
     },
