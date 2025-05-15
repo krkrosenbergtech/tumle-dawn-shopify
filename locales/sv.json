@@ -109,8 +109,7 @@
       "success_moderated": "Din kommentar har lagts upp. Vi kommer publicera den lite senare, eftersom att bloggen är modererad."
     }
   },
-
-    "custom": {
+  "custom": {
     "trustpilot_label": "Utmärkt",
     "trustpilot_score": "4,7 av 5"
   },
@@ -135,7 +134,7 @@
     "product": {
       "add_to_cart": "Lägg i varukorgen",
       "description": "Beskrivning",
-      "on_sale": "VÅREBJUDANDE 💫",
+      "on_sale": "VÅREBJUDANDE ❤️",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
