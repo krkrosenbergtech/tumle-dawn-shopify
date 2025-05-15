@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "Læg i indkøbskurv",
       "description": "Beskrivelse",
-      "on_sale": "MORS DAG TILBUD ❤️",
+      "on_sale": "FORÅRS TILBUD ❤️",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
