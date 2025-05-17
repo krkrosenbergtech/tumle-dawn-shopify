@@ -183,6 +183,11 @@
         "type": "shopify://apps/onskeskyen/blocks/serverside-tracking/be6e5a80-54ea-40af-aa80-5746282173b8",
         "disabled": false,
         "settings": {}
+      },
+      "6615124273980966592": {
+        "type": "shopify://apps/chatty/blocks/app-embed/1c0e135d-e8e1-4fe2-86be-1c36def46675",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
