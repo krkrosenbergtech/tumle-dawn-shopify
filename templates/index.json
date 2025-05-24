@@ -57,6 +57,54 @@
         "show_text_below": false
       }
     },
+    "image_banner_TrUVdU": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_yJ9UxE": {
+          "type": "heading",
+          "settings": {
+            "heading": "KREATIV BALANCELEG",
+            "heading_size": "h1"
+          }
+        },
+        "text_QkNHPC": {
+          "type": "text",
+          "settings": {
+            "text": "TUMLE TRÆDESTEN",
+            "text_style": "body"
+          }
+        },
+        "buttons_MmpJMA": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "KØB NU",
+            "button_link_1": "shopify://products/stepping-stones-for-kids",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_yJ9UxE",
+        "text_QkNHPC",
+        "buttons_MmpJMA"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Design_uden_navn-112.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "top-right",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-ac93a89b-d3e0-43ac-aa53-7f616e76764e",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
     "multicolumn_6qWW6B": {
       "type": "multicolumn",
       "blocks": {
@@ -298,6 +346,7 @@
   },
   "order": [
     "image_banner",
+    "image_banner_TrUVdU",
     "multicolumn_6qWW6B",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
