@@ -113,7 +113,8 @@
     "trustpilot_label": "Utmärkt",
     "trustpilot_score": "4,7 av 5",
     "trustpilot": {
-      "review_text": "Utmärkt"
+      "review_text": "Utmärkt",
+      "link_label": "50+ recensioner på"
     }
   },
   "shipping_text": {
