@@ -111,7 +111,10 @@
   },
   "custom": {
     "trustpilot_label": "Utmärkt",
-    "trustpilot_score": "4,7 av 5"
+    "trustpilot_score": "4,7 av 5",
+    "trustpilot": {
+      "review_text": "Utmärkt"
+    }
   },
   "shipping_text": {
     "prefix": "Skickas",
