@@ -109,8 +109,9 @@
         "buttons_MmpJMA"
       ],
       "custom_css": [
-        ".banner__content {align-items: flex-start; }",
-        ".banner__box {margin-top: 40px !important;}"
+        ".banner__content {align-items: flex-start;}",
+        ".banner__box {margin-top: 40px !important;}",
+        "@media (min-width: 900px) {div {display: none !important; }}"
       ],
       "settings": {
         "image": "shopify://shop_images/Design_uden_navn-112.jpg",
