@@ -114,7 +114,8 @@
     "trustpilot_label": "Excellent",
     "trustpilot_score": "4.7 out of 5",
     "trustpilot": {
-      "review_text": "Excellent"
+      "review_text": "Excellent",
+            "link_label": "50+ reviews on"
     }
   },
 
