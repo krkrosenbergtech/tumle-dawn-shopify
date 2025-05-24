@@ -130,6 +130,12 @@
             <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
             </div>
+  
+          {%- when 'liquid' -%}
+  <div {{ block.shopify_attributes }}>
+    {{ block.settings.custom_liquid }}
+  </div>
+
           {%- when 'buttons' -%}
             <div
               class="banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
