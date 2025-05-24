@@ -60,12 +60,6 @@
     "image_banner_TrUVdU": {
       "type": "image-banner",
       "blocks": {
-        "liquid_p3CAEK": {
-          "type": "liquid",
-          "settings": {
-            "custom_liquid": "<style>\n    .random-full-section-uvw901 {\n        display: flex;\n        align-items: center;\n        justify-content: flex-start;\n        width: 100%;\n        padding: 0;\n        margin-top: 0;\n        margin-bottom: 6px;\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n        font-size: 14px;\n    }\n\n    .random-full-text-container {\n        display: flex;\n        align-items: center;\n    }\n\n    .random-full-text-fremragende {\n        font-size: 14px;\n        font-weight: 500;\n        margin-right: 6px;\n    }\n\n    .random-full-text-rating {\n        font-size: 12px;\n        font-weight: 300;\n        margin-right: 6px;\n        margin-bottom: -2px;\n    }\n\n    .random-full-section-uvw901 img {\n        height: 20px; \n        width: auto; \n    }\n\n    .custom-review-link {\n        display: flex;\n        align-items: center;\n        text-decoration: none !important;\n        color: inherit !important;\n        all: unset; /* Optional: resets most link styles */\n        display: flex;\n        align-items: center;\n        cursor: pointer;\n    }\n\n    @media (max-width: 900px) {\n        .random-full-section-uvw901 {\n            margin-bottom: -6px;\n        }\n\n        .random-full-text-container {\n            font-size: 10px;\n        }\n\n        .random-full-section-uvw901 img {\n            height: 18px; \n            width: auto; \n            margin-bottom: -2px;\n        }\n\n        .random-full-text-fremragende {\n            font-size: 13px;\n            font-weight: 500;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n\n        .random-full-text-rating {\n            font-size: 11px;\n            font-weight: 300;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n    }\n</style>\n\n\n<section class=\"random-full-section-uvw901\">\n    <a href=\"https://www.trustpilot.com/review/tumler.dk\" target=\"_blank\" class=\"custom-review-link\">\n        <div class=\"random-full-text-container\">\n            <span class=\"random-full-text-fremragende\">{{ 'custom.trustpilot_label' | t: default: 'Fremragende' }}</span>\n            <span class=\"random-full-text-rating\">{{ 'custom.trustpilot_score' | t: default: '4.8 ud af 5' }}</span>\n        </div>\n        <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/1.png?v=1744100587\" alt=\"Trustpilot Review\" class=\"custom-review-image\">\n    </a>\n</section>"
-          }
-        },
         "heading_yJ9UxE": {
           "type": "heading",
           "settings": {
@@ -78,6 +72,18 @@
           "settings": {
             "text": "Balancesten, der kombinerer leg, læring og nordisk design. Skabt til at styrke dit barns motorik og passe ind i dit hjem.",
             "text_style": "body"
+          }
+        },
+        "liquid_aEjp6i": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": "<style>\n        .custom-review-container {\n            display: flex;\n            align-items: center;\n            justify-content: flex-start; \n        }\n\na {\n\ntext-decoration: none;\n\n   }    \n    .custom-review-text {\n            margin-right: 8px;\n            font-weight: 400; \n            color: #262626 !important;\n            font-size: 12px; \n            margin-bottom: -16px; \n        }\n        .custom-review-image {\n            width: 8%;\n            margin-bottom: -16px; \n        }\n\n        .custom-review-link {\n            display: flex;\n            align-items: center;\n            background: none !important; \n        }\n\n        @media (max-width: 900px) {\n            .custom-review-container {\n                justify-content: center; \n                margin-bottom: 14px; \n            }\n\n            .custom-review-link {\n            width: 100%;\n            align-items: center;\n            justify-content: center;\n            }\n            .custom-review-text {\n                font-size: 12px; \n                margin-bottom: -14px; \n                color: #262626 !important; \n            }\n            .custom-review-image {\n                width: 20%;\n            }\n        }\n    </style>\n</head>\n<body>\n    <div class=\"custom-review-container\">\n      <a href=\"https://dk.trustpilot.com/review/skjoldoptik.dk\" target=\"_blank\" class=\"custom-review-link\">\n            <p class=\"custom-review-text\">\n                    Fremragende\n            </p>\n            <img src=\"https://cdn.shopify.com/s/files/1/0928/9020/2453/files/Trustpilot.png?v=1736513613\" alt=\"Trustpilot Review\" class=\"custom-review-image\">\n      </a>\n   </div>\n</body>\n</html>"
+          }
+        },
+        "liquid_p3CAEK": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": "<style>\n        .{{ 'flex-container-' | append: section.id }} {\n            display: flex;\n            align-items: center;\n            justify-content: flex-start;\n            margin-bottom: -5px;\n            margin-top: -14px;\n        }\n        .{{ 'text-style-' | append: section.id }} {\n            margin-right: 8px;\n            font-weight: 400;\n            font-size: 11px;\n            color: #262626 !important; \n        }\n        .{{ 'image-style-' | append: section.id }} {\n            width: 9%;\n        }\n        .custom-review-link {\n            display: flex;\n            align-items: center;\n            background: none !important; \n        }\n        @media (max-width: 900px) {\n            .{{ 'flex-container-' | append: section.id }} {\n                justify-content: center;\n                margin-top: -10px;\n            }\n            .{{ 'text-style-' | append: section.id }} {\n                font-size: 11px;\n                color: #262626 !important; \n            }\n            .{{ 'image-style-' | append: section.id }} {\n                width: 20%; \n                margin-left: 0px;\n            }\n            .custom-review-link {\n            align-items: center;\n            justify-content: center;\n            }\n        }\n\n        @media (min-width: 901px) {\n            .{{ 'flex-container-' | append: section.id }} {\n                margin-top: -12px; \n            }\n        }\n    </style>\n</head>\n<body>\n    <div class=\"{{ 'flex-container-' | append: section.id }}\">\n      <a href=\"https://dk.trustpilot.com/review/skjoldoptik.dk\" target=\"_blank\" class=\"custom-review-link\">\n        <p class=\"{{ 'text-style-' | append: section.id }}\">\n                50+ anmeldelser på\n\n        </p>\n        <img src=\"https://cdn.shopify.com/s/files/1/0928/9020/2453/files/Trustpilot_-_logo_560_x_160_px.png?v=1736513612\" alt=\"Trustpilot Review\" class=\"{{ 'image-style-' | append: section.id }}\">\n      </a>\n    </div>\n</body>\n</html>"
           }
         },
         "buttons_MmpJMA": {
@@ -93,9 +99,10 @@
         }
       },
       "block_order": [
-        "liquid_p3CAEK",
         "heading_yJ9UxE",
         "text_QkNHPC",
+        "liquid_aEjp6i",
+        "liquid_p3CAEK",
         "buttons_MmpJMA"
       ],
       "settings": {
