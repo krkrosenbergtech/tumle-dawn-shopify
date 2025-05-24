@@ -188,14 +188,6 @@
         "type": "shopify://apps/chatty/blocks/app-embed/1c0e135d-e8e1-4fe2-86be-1c36def46675",
         "disabled": true,
         "settings": {}
-      },
-      "4236517826812480304": {
-        "type": "shopify://apps/pre-order-helper/blocks/app-embed/c7221afb-57e3-4b10-94ce-f08b22859b92",
-        "disabled": false,
-        "settings": {
-          "productShowInOnecollectionPage": 0,
-          "appProxy": "/apps/wholesale_pre_order/"
-        }
       }
     },
     "color_schemes": {
