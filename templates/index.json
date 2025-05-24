@@ -60,6 +60,76 @@
         "show_text_below": false
       }
     },
+    "multicolumn_KzXD89": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_XfyKmk": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
+            "title": "GRATIS FRAGT",
+            "text": "<p>Vi tilbyder fri fragt på alle ordrer i Danmark</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_er4bpR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
+            "title": "GRATIS FRAGT",
+            "text": "<p>Vi tilbyder fri fragt på alle ordrer i Danmark</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_CRe9Dq": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Hurtig_Levering_1-3_Dages_Levering_p_Motorisk_Leget_j_og_Tr_desten.png",
+            "title": "1-3 HVERDAGES LEVERING",
+            "text": "<p>Du modtager pakken inden for kortest mulig tid</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_4RfkyA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/30_Dages_Returret_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn.png",
+            "title": "100 DAGES RETURRET",
+            "text": "<p>Hos TUMLE har du altid 100 dages gratis fuld returret</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_XfyKmk",
+        "column_er4bpR",
+        "column_CRe9Dq",
+        "column_4RfkyA"
+      ],
+      "custom_css": [
+        ".multicolumn-card.content-container {background: white !important;}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "circle",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
     "image_banner_TrUVdU": {
       "type": "image-banner",
       "blocks": {
@@ -306,10 +376,10 @@
         "show_text_below": false
       }
     },
-    "multicolumn_KzXD89": {
+    "multicolumn_ABrMJT": {
       "type": "multicolumn",
       "blocks": {
-        "column_XfyKmk": {
+        "column_nM3JfV": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
@@ -319,7 +389,7 @@
             "link": ""
           }
         },
-        "column_CRe9Dq": {
+        "column_RCPqPA": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Hurtig_Levering_1-3_Dages_Levering_p_Motorisk_Leget_j_og_Tr_desten.png",
@@ -329,7 +399,7 @@
             "link": ""
           }
         },
-        "column_4RfkyA": {
+        "column_jzVbMD": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/30_Dages_Returret_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn.png",
@@ -341,12 +411,9 @@
         }
       },
       "block_order": [
-        "column_XfyKmk",
-        "column_CRe9Dq",
-        "column_4RfkyA"
-      ],
-      "custom_css": [
-        ".multicolumn-card.content-container {background: white !important;}"
+        "column_nM3JfV",
+        "column_RCPqPA",
+        "column_jzVbMD"
       ],
       "settings": {
         "title": "",
@@ -369,9 +436,10 @@
   "order": [
     "image_banner",
     "image_banner_TrUVdU",
+    "multicolumn_KzXD89",
     "multicolumn_6qWW6B",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
-    "multicolumn_KzXD89"
+    "multicolumn_ABrMJT"
   ]
 }
