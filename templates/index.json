@@ -60,6 +60,12 @@
     "image_banner_TrUVdU": {
       "type": "image-banner",
       "blocks": {
+        "liquid_p3CAEK": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
         "heading_yJ9UxE": {
           "type": "heading",
           "settings": {
@@ -87,6 +93,7 @@
         }
       },
       "block_order": [
+        "liquid_p3CAEK",
         "heading_yJ9UxE",
         "text_QkNHPC",
         "buttons_MmpJMA"
