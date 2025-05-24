@@ -108,6 +108,10 @@
         "liquid_p3CAEK",
         "buttons_MmpJMA"
       ],
+      "custom_css": [
+        ".banner__content {align-items: flex-start; }",
+        ".banner__box {margin-top: 40px !important;}"
+      ],
       "settings": {
         "image": "shopify://shop_images/Design_uden_navn-112.jpg",
         "image_overlay_opacity": 0,
