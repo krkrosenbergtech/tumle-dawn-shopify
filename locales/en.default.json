@@ -112,7 +112,10 @@
 
     "custom": {
     "trustpilot_label": "Excellent",
-    "trustpilot_score": "4.7 out of 5"
+    "trustpilot_score": "4.7 out of 5",
+    "trustpilot": {
+      "review_text": "Excellent"
+    }
   },
 
   "shipping_text": {
