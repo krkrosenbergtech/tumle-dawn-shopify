@@ -386,7 +386,8 @@
     "trustpilot_label": "Fremragende",
     "trustpilot_score": "4.8 ud af 5",
     "trustpilot": {
-      "review_text": "Fremragende"
+      "review_text": "Fremragende",
+            "link_label": "50+ anmeldelser på"
     }
   },
 
