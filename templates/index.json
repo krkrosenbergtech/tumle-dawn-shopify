@@ -606,6 +606,11 @@
         "quantity_selector_x9KfdQ",
         "buy_buttons_3RBjfq"
       ],
+      "custom_css": [
+        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 20px 20px; max-width: 40%;}",
+        ".product.grid {gap: 60px;}",
+        ".grid__item.product__media-wrapper {max-width: 60%;}"
+      ],
       "settings": {
         "product": "stepping-stones-for-kids",
         "color_scheme": "scheme-a7972559-9f5f-4ed9-a12b-76a9ccaf3198",
