@@ -150,7 +150,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<div style=\"background-color: #f1efff;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#e6e6fa\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
+        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
