@@ -760,7 +760,7 @@
         "column_jzVbMD"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: #A57CA5 !important;}",
+        ".multicolumn-card.content-container {background: #ffffff !important;}",
         "p {font-size: 13px;}",
         "h3 {font-size: 16px;}"
       ],
@@ -774,7 +774,7 @@
         "background_style": "primary",
         "button_label": "",
         "button_link": "",
-        "color_scheme": "scheme-409c7567-f908-4be3-8e25-879f66198468",
+        "color_scheme": "scheme-ac93a89b-d3e0-43ac-aa53-7f616e76764e",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "padding_top": 64,
