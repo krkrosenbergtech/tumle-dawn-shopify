@@ -636,6 +636,72 @@
         "padding_bottom": 64
       }
     },
+    "featured_product_3HNGGM": {
+      "type": "featured-product",
+      "blocks": {
+        "title_gQCjit": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "text_rHXq8w": {
+          "type": "text",
+          "settings": {
+            "text": "Elsket af danske familier for leg, motorik og nordisk design.",
+            "text_style": "body"
+          }
+        },
+        "price_ahFQgG": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_pFcHiM": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_G6cham": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "title_gQCjit",
+        "text_rHXq8w",
+        "price_ahFQgG",
+        "variant_picker_pFcHiM",
+        "buy_buttons_G6cham"
+      ],
+      "custom_css": [
+        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 50%;}",
+        ".product.grid {gap: 60px;}",
+        ".grid__item.product__media-wrapper {max-width: 50%;}",
+        "h2 {font-size: 24px;}",
+        "p {line-height: 1.5; font-size: 16px;}",
+        ".product__tax.caption.rte {display: none;}",
+        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
+      ],
+      "settings": {
+        "product": "stepping-stones-for-kids",
+        "color_scheme": "scheme-a7972559-9f5f-4ed9-a12b-76a9ccaf3198",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "right",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
     "custom_liquid_QG6P8f": {
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
@@ -714,6 +780,7 @@
     "feature_converzion_QgHAqJ",
     "custom_liquid_AJCKKq",
     "featured_product_YDXn96",
+    "featured_product_3HNGGM",
     "custom_liquid_QG6P8f",
     "multicolumn_ABrMJT"
   ]
