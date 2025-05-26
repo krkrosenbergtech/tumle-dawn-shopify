@@ -647,9 +647,10 @@
     "step_converzion_CJWqrb": {
       "type": "step-converzion",
       "blocks": {
-        "card_by3ecy": {
+        "card_4RU7yf": {
           "type": "card",
           "settings": {
+            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
             "badge": "1",
             "badge_bg": "#000000",
             "badge_color": "#ffffff",
@@ -661,9 +662,10 @@
             "text_color": "#444444"
           }
         },
-        "card_VYXanX": {
+        "card_mMChCk": {
           "type": "card",
           "settings": {
+            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
             "badge": "1",
             "badge_bg": "#000000",
             "badge_color": "#ffffff",
@@ -675,9 +677,10 @@
             "text_color": "#444444"
           }
         },
-        "card_mwgLVy": {
+        "card_RpYqnz": {
           "type": "card",
           "settings": {
+            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
             "badge": "1",
             "badge_bg": "#000000",
             "badge_color": "#ffffff",
@@ -691,9 +694,9 @@
         }
       },
       "block_order": [
-        "card_by3ecy",
-        "card_VYXanX",
-        "card_mwgLVy"
+        "card_4RU7yf",
+        "card_mMChCk",
+        "card_RpYqnz"
       ],
       "name": "Converzion Step",
       "settings": {
