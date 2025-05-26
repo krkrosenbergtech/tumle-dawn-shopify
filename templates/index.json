@@ -150,7 +150,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<img \n  src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Design_uden_navn-43.png?v=1748255645\" \n  alt=\"Design uden navn\" \n  style=\"display:block; margin:0; padding:0; border:0; width:100%; height:auto;\"\n>",
+        "custom_liquid": "<img \n  src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/1_c8c1d15c-4b85-41d1-ae4a-e1d68154038a.png?v=1748256013\" \n  alt=\"Design uden navn\" \n  style=\"display:block; margin:0; padding:0; border:0; width:100%; height:auto;\"\n>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
