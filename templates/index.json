@@ -692,7 +692,7 @@
         ".grid__item.product__media-wrapper {max-width: 55%;}",
         "h2 {font-size: 24px;}",
         ".product__tax.caption.rte {display: none;}",
-        ".product-form__buttons {width: 100%;}",
+        ".product-form__buttons {max-width: 100%;}",
         "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
       ],
       "settings": {
