@@ -43,7 +43,7 @@
           "settings": {
             "button_label_1": "Udforsk Tumle",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary_1": true,
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -468,9 +468,9 @@
         "buttons_yjXLaw": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "KØB NU",
+            "button_label_1": "Udforsk TUMLE designet",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary_1": true,
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
