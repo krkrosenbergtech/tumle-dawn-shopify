@@ -644,25 +644,10 @@
         "padding_bottom": 64
       }
     },
-    "step_converzion_yhqMpA": {
+    "step_converzion_CJWqrb": {
       "type": "step-converzion",
       "blocks": {
-        "card_bVF8jA": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Tumle_Blog_Images_3_images_4.png",
-            "badge": "1",
-            "badge_bg": "#000000",
-            "badge_color": "#ffffff",
-            "title": "Feature card",
-            "title_size": 20,
-            "title_color": "#000000",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-            "text_size": 16,
-            "text_color": "#444444"
-          }
-        },
-        "card_EKF9hd": {
+        "card_by3ecy": {
           "type": "card",
           "settings": {
             "badge": "1",
@@ -676,7 +661,21 @@
             "text_color": "#444444"
           }
         },
-        "card_FfMNYr": {
+        "card_VYXanX": {
+          "type": "card",
+          "settings": {
+            "badge": "1",
+            "badge_bg": "#000000",
+            "badge_color": "#ffffff",
+            "title": "Feature card",
+            "title_size": 20,
+            "title_color": "#000000",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
+          }
+        },
+        "card_mwgLVy": {
           "type": "card",
           "settings": {
             "badge": "1",
@@ -692,17 +691,17 @@
         }
       },
       "block_order": [
-        "card_bVF8jA",
-        "card_EKF9hd",
-        "card_FfMNYr"
+        "card_by3ecy",
+        "card_VYXanX",
+        "card_mwgLVy"
       ],
-      "name": "Feature Cards",
+      "name": "Converzion Step",
       "settings": {
         "heading": "Medium length section heading goes here",
-        "heading_size": 32,
+        "heading_size": 28,
         "heading_color": "#000000",
         "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
-        "subheading_size": 18,
+        "subheading_size": 15,
         "subheading_color": "#444444"
       }
     }
@@ -716,6 +715,6 @@
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
     "multicolumn_ABrMJT",
-    "step_converzion_yhqMpA"
+    "step_converzion_CJWqrb"
   ]
 }
