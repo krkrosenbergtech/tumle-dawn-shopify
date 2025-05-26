@@ -1,6 +1,19 @@
 <div class="my-section-{{ section.id }}">
-  <h2 class="section-title {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
-  <p class="section-subtitle">{{ section.settings.subheading }}</p>
+  <h2 class="section-title"
+      style="
+        font-size: {{ section.settings.heading_size }}px;
+        color: {{ section.settings.heading_color }};
+      ">
+    {{ section.settings.heading }}
+  </h2>
+
+  <p class="section-subtitle"
+     style="
+        font-size: {{ section.settings.subheading_size }}px;
+        color: {{ section.settings.subheading_color }};
+     ">
+    {{ section.settings.subheading }}
+  </p>
 
   <div class="cards">
     {% for block in section.blocks %}
@@ -17,8 +30,22 @@
             {{ block.settings.badge }}
           </div>
         </div>
-        <div class="card-title">{{ block.settings.title }}</div>
-        <div class="card-text">{{ block.settings.text }}</div>
+
+        <div class="card-title"
+             style="
+               font-size: {{ block.settings.title_size }}px;
+               color: {{ block.settings.title_color }};
+             ">
+          {{ block.settings.title }}
+        </div>
+
+        <div class="card-text"
+             style="
+               font-size: {{ block.settings.text_size }}px;
+               color: {{ block.settings.text_color }};
+             ">
+          {{ block.settings.text }}
+        </div>
       </div>
     {% endfor %}
   </div>
@@ -28,29 +55,6 @@
   .my-section-{{ section.id }} {
     padding: 4rem 1rem;
     text-align: center;
-  }
-
-  .my-section-{{ section.id }} .section-title {
-    margin-bottom: 0.5rem;
-  }
-
-  .my-section-{{ section.id }} .heading-small {
-    font-size: 1.5rem;
-  }
-
-  .my-section-{{ section.id }} .heading-medium {
-    font-size: 2rem;
-  }
-
-  .my-section-{{ section.id }} .heading-large {
-    font-size: 2.5rem;
-  }
-
-  .my-section-{{ section.id }} .section-subtitle {
-    font-size: 1.125rem;
-    max-width: 700px;
-    margin: 0 auto 2rem;
-    color: #444;
   }
 
   .my-section-{{ section.id }} .cards {
@@ -96,18 +100,6 @@
     justify-content: center;
     font-size: 0.875rem;
   }
-
-  .my-section-{{ section.id }} .card-title {
-    font-weight: 700;
-    font-size: 1.25rem;
-    margin-top: 1rem;
-  }
-
-  .my-section-{{ section.id }} .card-text {
-    font-size: 1rem;
-    color: #444;
-    margin-top: 0.5rem;
-  }
 </style>
 
 {% schema %}
@@ -122,21 +114,40 @@
       "default": "Medium length section heading goes here"
     },
     {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading Font Size (px)",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 32
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#000000"
+    },
+    {
       "type": "textarea",
       "id": "subheading",
       "label": "Section Subheading",
       "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique."
     },
     {
-      "type": "select",
-      "id": "heading_size",
-      "label": "Heading Size",
-      "default": "heading-medium",
-      "options": [
-        { "value": "heading-small", "label": "Small" },
-        { "value": "heading-medium", "label": "Medium" },
-        { "value": "heading-large", "label": "Large" }
-      ]
+      "type": "range",
+      "id": "subheading_size",
+      "label": "Subheading Font Size (px)",
+      "min": 12,
+      "max": 48,
+      "step": 1,
+      "default": 18
+    },
+    {
+      "type": "color",
+      "id": "subheading_color",
+      "label": "Subheading Color",
+      "default": "#444444"
     }
   ],
   "blocks": [
@@ -174,10 +185,40 @@
           "default": "Feature card"
         },
         {
+          "type": "range",
+          "id": "title_size",
+          "label": "Title Font Size (px)",
+          "min": 12,
+          "max": 48,
+          "step": 1,
+          "default": 20
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "Title Color",
+          "default": "#000000"
+        },
+        {
           "type": "textarea",
           "id": "text",
           "label": "Card Text",
           "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        },
+        {
+          "type": "range",
+          "id": "text_size",
+          "label": "Text Font Size (px)",
+          "min": 12,
+          "max": 32,
+          "step": 1,
+          "default": 16
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text Color",
+          "default": "#444444"
         }
       ]
     }
