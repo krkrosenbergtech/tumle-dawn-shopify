@@ -146,6 +146,70 @@
         "padding_bottom": 0
       }
     },
+    "step_converzion_CJWqrb": {
+      "type": "step-converzion",
+      "blocks": {
+        "card_4RU7yf": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
+            "badge": "1",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Sanseudvikling",
+            "title_size": 18,
+            "title_color": "#000000",
+            "text": "Giver en rig sensorisk oplevelse, der forbedrer taktile færdigheder.",
+            "text_size": 14,
+            "text_color": "#444444"
+          }
+        },
+        "card_LYeb7y": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
+            "badge": "2",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Designet til leg",
+            "title_size": 18,
+            "title_color": "#000000",
+            "text": "Med skridsikre overflader og en vægtgrænse på 90 kg er TUMLE lavet til at følge dit barn i mange år.",
+            "text_size": 14,
+            "text_color": "#444444"
+          }
+        },
+        "card_nGxLJC": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
+            "badge": "3",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Aktivt samvær",
+            "title_size": 18,
+            "title_color": "#000000",
+            "text": "Ideel til aktive legestunder både indendørs og udendørs.",
+            "text_size": 14,
+            "text_color": "#444444"
+          }
+        }
+      },
+      "block_order": [
+        "card_4RU7yf",
+        "card_LYeb7y",
+        "card_nGxLJC"
+      ],
+      "name": "Converzion Step",
+      "settings": {
+        "heading": "LEG MED MENING - HVER DAG",
+        "heading_size": 28,
+        "heading_color": "#000000",
+        "subheading": "TUMLE balancesten kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem.",
+        "subheading_size": 15,
+        "subheading_color": "#444444"
+      }
+    },
     "ss_testimonial_8_Vi6fBb": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -251,22 +315,22 @@
         "slider_mt": 36,
         "card_padding_vertical": 32,
         "card_padding_vertical_mobile": 24,
-        "card_padding_horizontal": 40,
+        "card_padding_horizontal": 32,
         "card_padding_horizontal_mobile": 24,
         "card_radius": 16,
         "card_border_thickness": 0,
         "card_shadow": true,
         "card_heading_custom": false,
         "card_heading_font": "josefin_sans_n4",
-        "card_heading_size": 24,
-        "card_heading_size_mobile": 20,
+        "card_heading_size": 16,
+        "card_heading_size_mobile": 16,
         "card_heading_height": 130,
         "card_heading_align": "center",
         "card_heading_mt": 16,
         "card_text_custom": false,
         "card_text_font": "josefin_sans_n4",
-        "card_text_size": 14,
-        "card_text_size_mobile": 14,
+        "card_text_size": 12,
+        "card_text_size_mobile": 12,
         "card_text_height": 150,
         "card_text_align": "center",
         "card_text_mt": 16,
@@ -341,70 +405,6 @@
         "content_width": 120,
         "border_thickness": 0,
         "lazy": true
-      }
-    },
-    "step_converzion_CJWqrb": {
-      "type": "step-converzion",
-      "blocks": {
-        "card_4RU7yf": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
-            "badge": "1",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "Sanseudvikling",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Giver en rig sensorisk oplevelse, der forbedrer taktile færdigheder.",
-            "text_size": 14,
-            "text_color": "#444444"
-          }
-        },
-        "card_LYeb7y": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
-            "badge": "2",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "Designet til leg",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Med skridsikre overflader og en vægtgrænse på 90 kg er TUMLE lavet til at følge dit barn i mange år.",
-            "text_size": 14,
-            "text_color": "#444444"
-          }
-        },
-        "card_nGxLJC": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
-            "badge": "3",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "Aktivt samvær",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Ideel til aktive legestunder både indendørs og udendørs.",
-            "text_size": 14,
-            "text_color": "#444444"
-          }
-        }
-      },
-      "block_order": [
-        "card_4RU7yf",
-        "card_LYeb7y",
-        "card_nGxLJC"
-      ],
-      "name": "Converzion Step",
-      "settings": {
-        "heading": "LEG MED MENING - HVER DAG",
-        "heading_size": 28,
-        "heading_color": "#000000",
-        "subheading": "TUMLE balancesten kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem.",
-        "subheading_size": 15,
-        "subheading_color": "#444444"
       }
     },
     "featured_product_YDXn96": {
@@ -527,6 +527,61 @@
         "show_text_below": false
       }
     },
+    "feature_converzion_QgHAqJ": {
+      "type": "feature-converzion",
+      "blocks": {
+        "feature_3bwd3z": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 40,
+            "title": "Stimulerer motorisk udvikling",
+            "title_size": 18,
+            "description": "Træner balance, styrke og kropsbevidsthed – fra første skridt."
+          }
+        },
+        "feature_ByjjCE": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 40,
+            "title": "Fremmer kreativ og sanselig leg",
+            "title_size": 18,
+            "description": "Forskellige overflader, højder og farver inviterer til fantasifuld aktivitet."
+          }
+        },
+        "feature_KWg9Ud": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 40,
+            "title": "Egnet fra 1 år og op",
+            "title_size": 18,
+            "description": "Udviklet med små børn i fokus – og godkendt til helt ned til 0 år."
+          }
+        },
+        "feature_bLY9in": {
+          "type": "feature",
+          "settings": {
+            "icon_size": 40,
+            "title": "Nemt at opbevare og tage med",
+            "title_size": 18,
+            "description": "Stables og leveres med praktisk bæretaske."
+          }
+        }
+      },
+      "block_order": [
+        "feature_3bwd3z",
+        "feature_ByjjCE",
+        "feature_KWg9Ud",
+        "feature_bLY9in"
+      ],
+      "name": "Feature Converzion",
+      "settings": {
+        "heading": "HVORFOR VÆLGE TUMLE?",
+        "subheading": "Et gennemtestet valg til både børn og hjem — her er, hvad der gør TUMLE helt unikt.",
+        "heading_size": 28,
+        "bg_color": "#ffffff",
+        "main_image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a_ccbb5186-3dde-4f36-a6a0-ac59046a5f5f.jpg"
+      }
+    },
     "multicolumn_ABrMJT": {
       "type": "multicolumn",
       "blocks": {
@@ -587,10 +642,11 @@
   "order": [
     "image_banner",
     "multicolumn_KzXD89",
-    "ss_testimonial_8_Vi6fBb",
     "step_converzion_CJWqrb",
+    "ss_testimonial_8_Vi6fBb",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
+    "feature_converzion_QgHAqJ",
     "multicolumn_ABrMJT"
   ]
 }
