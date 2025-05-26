@@ -90,7 +90,7 @@
         "column_er4bpR": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Design_uden_navn-42.png",
+            "image": "shopify://shop_images/k.png",
             "title": "DANSK DESIGN",
             "text": "<p>Æstetik og funktionalitet</p>",
             "link_label": "",
@@ -125,7 +125,7 @@
         "column_4RfkyA"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: #E6E6FA !important;}",
+        ".multicolumn-card.content-container {background: #e6e6fa !important;}",
         "p {font-size: 13px;}",
         "h3 {font-size: 16px;}"
       ],
