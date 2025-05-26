@@ -1,135 +1,20 @@
-<style>
-  .section-3 {
-    padding-top: 4rem;
-    padding-bottom: 4rem;
-    position: relative;
-    overflow: clip;
-    background-color: {{ section.settings.bg_color }};
-  }
-  .container-7 {
-    z-index: 1;
-    width: 100%;
-    max-width: 80rem;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 2.5rem;
-    padding-right: 2.5rem;
-    display: block;
-    position: relative;
-  }
-  .headline-component {
-    grid-row-gap: .5rem;
-    text-align: center;
-    flex-direction: column;
-    align-items: center;
-    max-width: 45rem;
-    margin-bottom: 3rem;
-    margin-left: auto;
-    margin-right: auto;
-    display: flex;
-  }
-  .display-xl {
-    letter-spacing: -.02em;
-    text-wrap: balance;
-    margin-top: 0;
-    margin-bottom: 0;
-    font-weight: 700;
-    line-height: 1.1;
-  }
-  .u-grid-2col-wide {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    align-items: center;
-  }
-  .feature_col {
-    flex-flow: column;
-    display: flex;
-    align-items: flex-start;
-  }
-  .image-wrapper.cc-1x1 {
-    aspect-ratio: 1;
-    border-radius: 8px;
-    align-self: center;
-    width: 100%;
-    max-width: 400px;
-    position: relative;
-    overflow: hidden;
-  }
-  .image-6 {
-    object-fit: cover;
-    width: 100%;
-    height: 100%;
-    display: inline-block;
-  }
-  .u-max-40ch {
-    max-width: 40ch;
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .feature_list {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-  }
-  .feature-card {
-    display: block;
-  }
-  .feature-card__line-wrap {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    align-items: flex-start;
-  }
-  .feature_item-heading {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .pb-icon.cc-2-5em {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .display-sm {
-    margin-top: 0;
-    margin-bottom: 0;
-    font-weight: 700;
-    line-height: 1.3;
-  }
-
-  @media screen and (max-width: 768px) {
-    .u-grid-2col-wide {
-      display: flex;
-      flex-direction: column;
-    }
-    .feature_col {
-      align-items: center;
-    }
-    .u-max-40ch {
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .feature-card__line-wrap {
-      align-items: center;
-      text-align: center;
-    }
-  }
-</style>
-
-<section class="section-3">
-  <div class="container-7">
+<section class="section-3" style="background-color: {{ section.settings.bg_color }};">
+  <div class="page-width">
     <div class="headline-component">
-      <h2 class="display-xl" style="font-size: {{ section.settings.heading_size }}px">{{ section.settings.heading }}</h2>
-      <div>{{ section.settings.subheading }}</div>
+      <h2 class="display-xl"
+          style="font-size: {{ section.settings.heading_size }}px">
+        {{ section.settings.heading }}
+      </h2>
+      <div class="subheading">{{ section.settings.subheading }}</div>
     </div>
+
     <div class="u-grid-2col-wide">
       <div class="feature_col">
         <div class="image-wrapper cc-1x1">
-          <img src="{{ section.settings.main_image | image_url }}" alt="Coffee Image" class="image-6" loading="eager">
+          <img src="{{ section.settings.main_image | image_url }}" alt="Main Image" class="image-6" loading="eager">
         </div>
       </div>
+
       <div class="feature_col">
         <div class="u-max-40ch">
           <div class="feature_list">
@@ -138,11 +23,18 @@
                 <div class="feature-card__line-wrap">
                   <div class="feature_item-heading">
                     {% if block.settings.icon_image %}
-                      <img src="{{ block.settings.icon_image | image_url }}" alt="Feature Icon" style="width: {{ block.settings.icon_size }}px; height: {{ block.settings.icon_size }}px;" class="pb-icon cc-2-5em" loading="lazy">
+                      <img src="{{ block.settings.icon_image | image_url }}"
+                           alt="Feature Icon"
+                           style="width: {{ block.settings.icon_size }}px; height: {{ block.settings.icon_size }}px;"
+                           class="pb-icon cc-2-5em"
+                           loading="lazy">
                     {% endif %}
-                    <h3 class="display-sm" style="font-size: {{ block.settings.title_size }}px">{{ block.settings.title }}</h3>
+                    <h3 class="display-sm"
+                        style="font-size: {{ block.settings.title_size }}px;">
+                      {{ block.settings.title }}
+                    </h3>
                   </div>
-                  <div>{{ block.settings.description }}</div>
+                  <div class="feature-description">{{ block.settings.description }}</div>
                 </div>
               </div>
             {% endfor %}
@@ -152,6 +44,122 @@
     </div>
   </div>
 </section>
+
+<style>
+  .section-3 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    position: relative;
+    overflow: clip;
+  }
+
+  .headline-component {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 45rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+    row-gap: 0.5rem;
+  }
+
+  .display-xl {
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .subheading {
+    font-size: 1.125rem;
+    color: #444;
+  }
+
+  .u-grid-2col-wide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .feature_col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .image-wrapper.cc-1x1 {
+    aspect-ratio: 1;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+    align-self: center;
+  }
+
+  .image-6 {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+  }
+
+  .u-max-40ch {
+    max-width: 40ch;
+  }
+
+  .feature_list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .feature-card__line-wrap {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .feature_item-heading {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .pb-icon.cc-2-5em {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .display-sm {
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+  }
+
+  @media screen and (max-width: 768px) {
+    .u-grid-2col-wide {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+
+    .feature_col {
+      align-items: center;
+    }
+
+    .u-max-40ch {
+      margin: 0 auto;
+    }
+
+    .feature-card__line-wrap {
+      align-items: center;
+      text-align: center;
+    }
+  }
+</style>
 
 {% schema %}
 {
@@ -240,9 +248,9 @@
       "name": "Feature Converzion",
       "category": "Custom",
       "blocks": [
-        {"type": "feature"},
-        {"type": "feature"},
-        {"type": "feature"}
+        { "type": "feature" },
+        { "type": "feature" },
+        { "type": "feature" }
       ]
     }
   ]
