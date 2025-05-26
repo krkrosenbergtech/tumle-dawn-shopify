@@ -484,7 +484,7 @@
       ],
       "custom_css": [
         ".media > img {object-position: bottom center;}",
-        "p {color: #ffffff;}"
+        "p {color: #ffffff; line-height: 1.4;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Nordisk_Design_Stilfuldt_Motorik_Legetoj_og_Traedesten_til_Born.png",
