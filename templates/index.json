@@ -81,8 +81,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
-            "title": "GRATIS FRAGT",
-            "text": "<p>Vi tilbyder fri fragt på alle ordrer i Danmark</p>",
+            "title": "<strong>LIVSTIDGARANTI</strong>",
+            "text": "<p>Kvalitet, der holder.</p>",
             "link_label": "",
             "link": ""
           }
@@ -91,8 +91,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
-            "title": "GRATIS FRAGT",
-            "text": "<p>Vi tilbyder fri fragt på alle ordrer i Danmark</p>",
+            "title": "DANSK DESIGN",
+            "text": "<p>Æstetik og funktionalitet</p>",
             "link_label": "",
             "link": ""
           }
@@ -101,8 +101,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Hurtig_Levering_1-3_Dages_Levering_p_Motorisk_Leget_j_og_Tr_desten.png",
-            "title": "1-3 HVERDAGES LEVERING",
-            "text": "<p>Du modtager pakken inden for kortest mulig tid</p>",
+            "title": "SIKKERHED",
+            "text": "<p>BPA-fri og certificeret</p>",
             "link_label": "",
             "link": ""
           }
@@ -111,8 +111,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/30_Dages_Returret_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn.png",
-            "title": "100 DAGES RETURRET",
-            "text": "<p>Hos TUMLE har du altid 100 dages gratis fuld returret</p>",
+            "title": "HURTIG LEVERING",
+            "text": "<p>1-3 hverdage</p>",
             "link_label": "",
             "link": ""
           }
