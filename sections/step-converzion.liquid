@@ -1,18 +1,22 @@
-{% comment %}
-  Custom Feature Cards Section
-{% endcomment %}
-
 <div class="my-section-{{ section.id }}">
-  <h2 class="section-title">{{ section.settings.heading }}</h2>
+  <h2 class="section-title {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
   <p class="section-subtitle">{{ section.settings.subheading }}</p>
 
   <div class="cards">
     {% for block in section.blocks %}
       <div class="card">
-        <div class="card-badge">{{ block.settings.badge }}</div>
-        {% if block.settings.image %}
-          <img class="card-image" src="{{ block.settings.image | image_url: width: 600 }}" alt="{{ block.settings.title | escape }}">
-        {% endif %}
+        <div class="image-wrapper">
+          {% if block.settings.image %}
+            <img class="card-image" src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.title | escape }}">
+          {% endif %}
+          <div class="card-badge"
+               style="
+                 background-color: {{ block.settings.badge_bg }};
+                 color: {{ block.settings.badge_color }};
+               ">
+            {{ block.settings.badge }}
+          </div>
+        </div>
         <div class="card-title">{{ block.settings.title }}</div>
         <div class="card-text">{{ block.settings.text }}</div>
       </div>
@@ -27,9 +31,19 @@
   }
 
   .my-section-{{ section.id }} .section-title {
-    font-size: 2rem;
-    font-weight: 700;
     margin-bottom: 0.5rem;
+  }
+
+  .my-section-{{ section.id }} .heading-small {
+    font-size: 1.5rem;
+  }
+
+  .my-section-{{ section.id }} .heading-medium {
+    font-size: 2rem;
+  }
+
+  .my-section-{{ section.id }} .heading-large {
+    font-size: 2.5rem;
   }
 
   .my-section-{{ section.id }} .section-subtitle {
@@ -41,7 +55,7 @@
 
   .my-section-{{ section.id }} .cards {
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: 1fr;
     gap: 2rem;
     max-width: 1200px;
     margin: 0 auto;
@@ -54,25 +68,25 @@
   }
 
   .my-section-{{ section.id }} .card {
-    background: #f9f9f9;
-    border-radius: 12px;
-    padding: 1.5rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+  }
+
+  .my-section-{{ section.id }} .image-wrapper {
     position: relative;
+    overflow: hidden;
+    border-radius: 12px;
   }
 
   .my-section-{{ section.id }} .card-image {
-    max-width: 100%;
-    border-radius: 8px;
-    margin-bottom: 1rem;
+    width: 100%;
+    display: block;
+    border-radius: 12px;
   }
 
   .my-section-{{ section.id }} .card-badge {
     position: absolute;
     top: 1rem;
     left: 1rem;
-    background: #000;
-    color: #fff;
     font-weight: bold;
     width: 32px;
     height: 32px;
@@ -112,6 +126,17 @@
       "id": "subheading",
       "label": "Section Subheading",
       "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique."
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading Size",
+      "default": "heading-medium",
+      "options": [
+        { "value": "heading-small", "label": "Small" },
+        { "value": "heading-medium", "label": "Medium" },
+        { "value": "heading-large", "label": "Large" }
+      ]
     }
   ],
   "blocks": [
@@ -127,8 +152,20 @@
         {
           "type": "text",
           "id": "badge",
-          "label": "Badge Number",
+          "label": "Badge Text (e.g. 1, 2, 3)",
           "default": "1"
+        },
+        {
+          "type": "color",
+          "id": "badge_bg",
+          "label": "Badge Background Color",
+          "default": "#000000"
+        },
+        {
+          "type": "color",
+          "id": "badge_color",
+          "label": "Badge Text Color",
+          "default": "#ffffff"
         },
         {
           "type": "text",
@@ -150,15 +187,9 @@
     {
       "name": "Feature Cards",
       "blocks": [
-        {
-          "type": "card"
-        },
-        {
-          "type": "card"
-        },
-        {
-          "type": "card"
-        }
+        { "type": "card" },
+        { "type": "card" },
+        { "type": "card" }
       ]
     }
   ]
