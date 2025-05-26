@@ -125,7 +125,7 @@
         "column_4RfkyA"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: #fafafa !important;}",
+        ".multicolumn-card.content-container {background: #E6E6FA !important;}",
         "p {font-size: 13px;}",
         "h3 {font-size: 16px;}"
       ],
