@@ -656,6 +656,12 @@
           "type": "price",
           "settings": {}
         },
+        "kaching_bundles_app_block_YwNXjV": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{section.settings.product}}"
+          }
+        },
         "variant_picker_pFcHiM": {
           "type": "variant_picker",
           "settings": {
@@ -675,6 +681,7 @@
         "title_gQCjit",
         "text_rHXq8w",
         "price_ahFQgG",
+        "kaching_bundles_app_block_YwNXjV",
         "variant_picker_pFcHiM",
         "buy_buttons_G6cham"
       ],
