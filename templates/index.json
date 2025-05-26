@@ -454,14 +454,14 @@
         "heading_WbYdE9": {
           "type": "heading",
           "settings": {
-            "heading": "DESIGNET TIL DIT HJEM -  OG DIT BARN",
+            "heading": "DESIGNET TIL DIT HJEM, OG DIT BARN",
             "heading_size": "h1"
           }
         },
         "text_EGYhFW": {
           "type": "text",
           "settings": {
-            "text": "<strong>TRÆD IND I EN VERDEN AF SJOV OG KREATIVITET</strong>",
+            "text": "Når leg ikke skal larme i stuen. TUMLE balancesten er skabt i rolige nordiske farver, der passer ind – og inviterer til timevis af tryg og udviklende leg.",
             "text_style": "body"
           }
         },
@@ -483,7 +483,8 @@
         "buttons_yjXLaw"
       ],
       "custom_css": [
-        ".media > img {object-position: bottom center;}"
+        ".media > img {object-position: bottom center;}",
+        "p {color: #ffffff;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Nordisk_Design_Stilfuldt_Motorik_Legetoj_og_Traedesten_til_Born.png",
