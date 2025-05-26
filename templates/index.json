@@ -582,7 +582,7 @@
         "card_4RU7yf": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
+            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
             "badge": "1",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
@@ -597,7 +597,7 @@
         "card_LYeb7y": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
+            "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
             "badge": "2",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
@@ -612,8 +612,8 @@
         "card_nGxLJC": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
-            "badge": "1",
+            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
+            "badge": "3",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
             "title": "Aktivt samvær",
