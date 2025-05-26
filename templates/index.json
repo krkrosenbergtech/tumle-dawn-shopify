@@ -644,51 +644,66 @@
         "padding_bottom": 64
       }
     },
-    "step_converzion_kUCBKL": {
+    "step_converzion_yhqMpA": {
       "type": "step-converzion",
       "blocks": {
-        "feature_card_MXUbti": {
-          "type": "feature_card",
+        "card_bVF8jA": {
+          "type": "card",
           "settings": {
-            "number": "1",
-            "circle_bg": "#ffffff",
-            "number_color": "#000000",
+            "image": "shopify://shop_images/Tumle_Blog_Images_3_images_4.png",
+            "badge": "1",
+            "badge_bg": "#000000",
+            "badge_color": "#ffffff",
             "title": "Feature card",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            "title_size": 20,
+            "title_color": "#000000",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
           }
         },
-        "feature_card_Ug8GwH": {
-          "type": "feature_card",
+        "card_EKF9hd": {
+          "type": "card",
           "settings": {
-            "number": "1",
-            "circle_bg": "#ffffff",
-            "number_color": "#000000",
+            "badge": "1",
+            "badge_bg": "#000000",
+            "badge_color": "#ffffff",
             "title": "Feature card",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            "title_size": 20,
+            "title_color": "#000000",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
           }
         },
-        "feature_card_6yJBpx": {
-          "type": "feature_card",
+        "card_FfMNYr": {
+          "type": "card",
           "settings": {
-            "number": "1",
-            "circle_bg": "#ffffff",
-            "number_color": "#000000",
+            "badge": "1",
+            "badge_bg": "#000000",
+            "badge_color": "#ffffff",
             "title": "Feature card",
-            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+            "title_size": 20,
+            "title_color": "#000000",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
           }
         }
       },
       "block_order": [
-        "feature_card_MXUbti",
-        "feature_card_Ug8GwH",
-        "feature_card_6yJBpx"
+        "card_bVF8jA",
+        "card_EKF9hd",
+        "card_FfMNYr"
       ],
-      "name": "Step by step Converzion",
+      "name": "Feature Cards",
       "settings": {
         "heading": "Medium length section heading goes here",
-        "subtext": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
-        "heading_font_size_desktop": 48,
-        "heading_font_size_mobile": 28
+        "heading_size": 32,
+        "heading_color": "#000000",
+        "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
+        "subheading_size": 18,
+        "subheading_color": "#444444"
       }
     }
   },
@@ -701,6 +716,6 @@
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
     "multicolumn_ABrMJT",
-    "step_converzion_kUCBKL"
+    "step_converzion_yhqMpA"
   ]
 }
