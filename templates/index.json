@@ -146,6 +146,16 @@
         "padding_bottom": 0
       }
     },
+    "custom_liquid_xeQ7ta": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<img \n  src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Design_uden_navn-43.png?v=1748255645\" \n  alt=\"Design uden navn\" \n  style=\"display:block; margin:0; padding:0; border:0; width:100%; height:auto;\"\n>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "step_converzion_CJWqrb": {
       "type": "step-converzion",
       "blocks": {
@@ -646,6 +656,7 @@
   "order": [
     "image_banner",
     "multicolumn_KzXD89",
+    "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",
     "ss_testimonial_8_Vi6fBb",
     "featured_product_YDXn96",
