@@ -448,68 +448,6 @@
         "lazy": true
       }
     },
-    "featured_product_YDXn96": {
-      "type": "featured-product",
-      "blocks": {
-        "text_ef68TV": {
-          "type": "text",
-          "settings": {
-            "text": "{{ section.settings.product.vendor }}",
-            "text_style": "uppercase"
-          }
-        },
-        "title_RWp9ai": {
-          "type": "title",
-          "settings": {
-            "heading_size": "h1"
-          }
-        },
-        "price_DLdDgf": {
-          "type": "price",
-          "settings": {}
-        },
-        "variant_picker_cmzW6W": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "quantity_selector_x9KfdQ": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
-        "buy_buttons_3RBjfq": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
-        }
-      },
-      "block_order": [
-        "text_ef68TV",
-        "title_RWp9ai",
-        "price_DLdDgf",
-        "variant_picker_cmzW6W",
-        "quantity_selector_x9KfdQ",
-        "buy_buttons_3RBjfq"
-      ],
-      "settings": {
-        "product": "stepping-stones-for-kids",
-        "color_scheme": "scheme-2",
-        "secondary_background": false,
-        "media_size": "small",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "right",
-        "image_zoom": "none",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
     "image_banner_QD6Bah": {
       "type": "image-banner",
       "blocks": {
@@ -620,6 +558,68 @@
         "main_image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a_ccbb5186-3dde-4f36-a6a0-ac59046a5f5f.jpg"
       }
     },
+    "featured_product_YDXn96": {
+      "type": "featured-product",
+      "blocks": {
+        "text_ef68TV": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_RWp9ai": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_DLdDgf": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_cmzW6W": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_x9KfdQ": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_3RBjfq": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_ef68TV",
+        "title_RWp9ai",
+        "price_DLdDgf",
+        "variant_picker_cmzW6W",
+        "quantity_selector_x9KfdQ",
+        "buy_buttons_3RBjfq"
+      ],
+      "settings": {
+        "product": "stepping-stones-for-kids",
+        "color_scheme": "scheme-2",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "right",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
     "multicolumn_ABrMJT": {
       "type": "multicolumn",
       "blocks": {
@@ -684,9 +684,9 @@
     "step_converzion_CJWqrb",
     "rich_text_rNiQND",
     "ss_testimonial_8_Vi6fBb",
-    "featured_product_YDXn96",
     "image_banner_QD6Bah",
     "feature_converzion_QgHAqJ",
+    "featured_product_YDXn96",
     "multicolumn_ABrMJT"
   ]
 }
