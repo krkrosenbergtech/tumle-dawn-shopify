@@ -125,7 +125,7 @@
         "column_4RfkyA"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: white !important;}"
+        ".multicolumn-card.content-container {background: #fafafa !important;}"
       ],
       "settings": {
         "title": "",
@@ -137,11 +137,11 @@
         "background_style": "primary",
         "button_label": "",
         "button_link": "",
-        "color_scheme": "",
-        "columns_mobile": "1",
+        "color_scheme": "scheme-90156dc0-2a64-4b78-a676-ea9d21e7a56f",
+        "columns_mobile": "2",
         "swipe_on_mobile": true,
-        "padding_top": 64,
-        "padding_bottom": 64
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "ss_testimonial_8_Vi6fBb": {
