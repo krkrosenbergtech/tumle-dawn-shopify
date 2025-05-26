@@ -652,58 +652,58 @@
           "settings": {
             "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
             "badge": "1",
-            "badge_bg": "#000000",
+            "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
-            "title": "Feature card",
-            "title_size": 20,
+            "title": "Motorisk udvikling starter i stuen",
+            "title_size": 18,
             "title_color": "#000000",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-            "text_size": 16,
+            "text": "Hver bevægelse styrker balancen, musklerne og barnets selvtillid.",
+            "text_size": 14,
             "text_color": "#444444"
           }
         },
-        "card_mMChCk": {
+        "card_LYeb7y": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
+            "badge": "2",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Designet til leg",
+            "title_size": 18,
+            "title_color": "#000000",
+            "text": "Med skridsikre overflader og en vægtgrænse på 90 kg er TUMLE lavet til at følge dit barn i mange år.",
+            "text_size": 14,
+            "text_color": "#444444"
+          }
+        },
+        "card_nGxLJC": {
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
             "badge": "1",
-            "badge_bg": "#000000",
+            "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
-            "title": "Feature card",
-            "title_size": 20,
+            "title": "Aktivt samvær",
+            "title_size": 18,
             "title_color": "#000000",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-            "text_size": 16,
-            "text_color": "#444444"
-          }
-        },
-        "card_RpYqnz": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a.jpg",
-            "badge": "1",
-            "badge_bg": "#000000",
-            "badge_color": "#ffffff",
-            "title": "Feature card",
-            "title_size": 20,
-            "title_color": "#000000",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-            "text_size": 16,
+            "text": "Ideel til aktive legestunder både indendørs og udendørs.",
+            "text_size": 14,
             "text_color": "#444444"
           }
         }
       },
       "block_order": [
         "card_4RU7yf",
-        "card_mMChCk",
-        "card_RpYqnz"
+        "card_LYeb7y",
+        "card_nGxLJC"
       ],
       "name": "Converzion Step",
       "settings": {
-        "heading": "Medium length section heading goes here",
+        "heading": "LEG MED MENING - HVER DAG",
         "heading_size": 28,
         "heading_color": "#000000",
-        "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
+        "subheading": "TUMLE balancesten kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem.",
         "subheading_size": 15,
         "subheading_color": "#444444"
       }
