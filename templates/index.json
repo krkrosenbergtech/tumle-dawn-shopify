@@ -156,6 +156,16 @@
         "padding_bottom": 0
       }
     },
+    "custom_liquid_QG6P8f": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "step_converzion_CJWqrb": {
       "type": "step-converzion",
       "blocks": {
@@ -599,7 +609,7 @@
         ".grid__item.product__media-wrapper {max-width: 60%;}",
         "h2 {font-size: 24px;}",
         ".product__tax.caption.rte {display: none;}",
-        "@media (max-width: 899px) {.product__info-wrapper.grid__item,{max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
+        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
       ],
       "settings": {
         "product": "stepping-stones-for-kids",
@@ -683,6 +693,7 @@
     "image_banner_QD6Bah",
     "feature_converzion_QgHAqJ",
     "featured_product_YDXn96",
+    "custom_liquid_QG6P8f",
     "multicolumn_ABrMJT"
   ]
 }
