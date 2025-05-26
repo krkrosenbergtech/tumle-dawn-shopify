@@ -562,10 +562,10 @@
     "featured_product_YDXn96": {
       "type": "featured-product",
       "blocks": {
-        "title_RWp9ai": {
-          "type": "title",
+        "custom_liquid_RcJxba": {
+          "type": "custom_liquid",
           "settings": {
-            "heading_size": "h1"
+            "custom_liquid": "<h2> 🎉 SPAR OP TIL 20% - KUN I EN BEGRÆNSET PERIODE\n</h2>"
           }
         },
         "price_DLdDgf": {
@@ -588,7 +588,7 @@
         }
       },
       "block_order": [
-        "title_RWp9ai",
+        "custom_liquid_RcJxba",
         "price_DLdDgf",
         "variant_picker_cmzW6W",
         "buy_buttons_3RBjfq"
@@ -597,7 +597,7 @@
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 20px 20px; max-width: 40%;}",
         ".product.grid {gap: 60px;}",
         ".grid__item.product__media-wrapper {max-width: 60%;}",
-        "h2 {font-size: 28px;}",
+        "h2 {font-size: 24px;}",
         ".product__tax.caption.rte {display: none;}"
       ],
       "settings": {
