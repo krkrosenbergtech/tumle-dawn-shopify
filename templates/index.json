@@ -58,7 +58,7 @@
         "button"
       ],
       "custom_css": [
-        "p {color: #ffffff;}"
+        "p {color: #ffffff; line-height: 1.5;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Balancesten_til_Born_for_Motorisk_Udvikling.png",
