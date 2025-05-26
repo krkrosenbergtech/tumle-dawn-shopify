@@ -125,7 +125,9 @@
         "column_4RfkyA"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: #fafafa !important;}"
+        ".multicolumn-card.content-container {background: #fafafa !important;}",
+        "p {font-size: 13px;}",
+        "h3 {font-size: 16px;}"
       ],
       "settings": {
         "title": "",
@@ -138,7 +140,7 @@
         "button_label": "",
         "button_link": "",
         "color_scheme": "scheme-90156dc0-2a64-4b78-a676-ea9d21e7a56f",
-        "columns_mobile": "2",
+        "columns_mobile": "1",
         "swipe_on_mobile": true,
         "padding_top": 0,
         "padding_bottom": 0
