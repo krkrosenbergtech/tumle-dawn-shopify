@@ -580,51 +580,6 @@
         "padding_top": 64,
         "padding_bottom": 64
       }
-    },
-    "feature_converzion_cKMQhb": {
-      "type": "feature-converzion",
-      "blocks": {
-        "feature_ykiRH6": {
-          "type": "feature",
-          "settings": {
-            "icon_size": 40,
-            "title": "Incredibly convenient",
-            "title_size": 20,
-            "description": "Add 1–2 tsp of Javy to water or milk for a coffee in seconds."
-          }
-        },
-        "feature_ahaPEt": {
-          "type": "feature",
-          "settings": {
-            "icon_size": 40,
-            "title": "Incredibly convenient",
-            "title_size": 20,
-            "description": "Add 1–2 tsp of Javy to water or milk for a coffee in seconds."
-          }
-        },
-        "feature_aWCiFV": {
-          "type": "feature",
-          "settings": {
-            "icon_size": 40,
-            "title": "Incredibly convenient",
-            "title_size": 20,
-            "description": "Add 1–2 tsp of Javy to water or milk for a coffee in seconds."
-          }
-        }
-      },
-      "block_order": [
-        "feature_ykiRH6",
-        "feature_ahaPEt",
-        "feature_aWCiFV"
-      ],
-      "name": "Feature Converzion",
-      "settings": {
-        "heading": "Delicious Coffee in Literally Seconds",
-        "subheading": "Faster than instant, better tasting than gourmet, easier than coffee pods",
-        "heading_size": 48,
-        "bg_color": "#ffffff",
-        "main_image": "shopify://shop_images/IMG_1372_Simone_Lucas.jpg"
-      }
     }
   },
   "order": [
@@ -634,7 +589,6 @@
     "step_converzion_CJWqrb",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
-    "multicolumn_ABrMJT",
-    "feature_converzion_cKMQhb"
+    "multicolumn_ABrMJT"
   ]
 }
