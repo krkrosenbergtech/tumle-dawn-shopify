@@ -562,13 +562,6 @@
     "featured_product_YDXn96": {
       "type": "featured-product",
       "blocks": {
-        "text_ef68TV": {
-          "type": "text",
-          "settings": {
-            "text": "{{ section.settings.product.vendor }}",
-            "text_style": "uppercase"
-          }
-        },
         "title_RWp9ai": {
           "type": "title",
           "settings": {
@@ -595,7 +588,6 @@
         }
       },
       "block_order": [
-        "text_ef68TV",
         "title_RWp9ai",
         "price_DLdDgf",
         "variant_picker_cmzW6W",
