@@ -1,59 +1,61 @@
 <div class="my-section-{{ section.id }}">
-  <h2 class="section-title"
-      style="
-        font-size: {{ section.settings.heading_size }}px;
-        color: {{ section.settings.heading_color }};
-      ">
-    {{ section.settings.heading }}
-  </h2>
+  <div class="page-width">
+    <h2 class="section-title"
+        style="
+          font-size: {{ section.settings.heading_size }}px;
+          color: {{ section.settings.heading_color }};
+        ">
+      {{ section.settings.heading }}
+    </h2>
 
-  <p class="section-subtitle"
-     style="
-        font-size: {{ section.settings.subheading_size }}px;
-        color: {{ section.settings.subheading_color }};
-     ">
-    {{ section.settings.subheading }}
-  </p>
+    <p class="section-subtitle"
+       style="
+         font-size: {{ section.settings.subheading_size }}px;
+         color: {{ section.settings.subheading_color }};
+       ">
+      {{ section.settings.subheading }}
+    </p>
 
-  <div class="cards">
-    {% for block in section.blocks %}
-      <div class="card">
-        <div class="image-wrapper">
-          {% if block.settings.image %}
-            <img class="card-image" src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.title | escape }}">
-          {% endif %}
-          <div class="card-badge"
+    <div class="cards">
+      {% for block in section.blocks %}
+        <div class="card">
+          <div class="image-wrapper">
+            {% if block.settings.image %}
+              <img class="card-image" src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.title | escape }}">
+            {% endif %}
+            <div class="card-badge"
+                 style="
+                   background-color: {{ block.settings.badge_bg }};
+                   color: {{ block.settings.badge_color }};
+                 ">
+              {{ block.settings.badge }}
+            </div>
+          </div>
+
+          <div class="card-title"
                style="
-                 background-color: {{ block.settings.badge_bg }};
-                 color: {{ block.settings.badge_color }};
+                 font-size: {{ block.settings.title_size }}px;
+                 color: {{ block.settings.title_color }};
                ">
-            {{ block.settings.badge }}
+            {{ block.settings.title }}
+          </div>
+
+          <div class="card-text"
+               style="
+                 font-size: {{ block.settings.text_size }}px;
+                 color: {{ block.settings.text_color }};
+               ">
+            {{ block.settings.text }}
           </div>
         </div>
-
-        <div class="card-title"
-             style="
-               font-size: {{ block.settings.title_size }}px;
-               color: {{ block.settings.title_color }};
-             ">
-          {{ block.settings.title }}
-        </div>
-
-        <div class="card-text"
-             style="
-               font-size: {{ block.settings.text_size }}px;
-               color: {{ block.settings.text_color }};
-             ">
-          {{ block.settings.text }}
-        </div>
-      </div>
-    {% endfor %}
+      {% endfor %}
+    </div>
   </div>
 </div>
 
 <style>
   .my-section-{{ section.id }} {
-    padding: 4rem 1rem;
+    padding: 4rem 0;
     text-align: center;
   }
 
@@ -61,8 +63,6 @@
     display: grid;
     grid-template-columns: 1fr;
     gap: 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
   }
 
   @media (min-width: 768px) {
