@@ -405,65 +405,6 @@
         "subheading_color": "#444444"
       }
     },
-    "multicolumn_6qWW6B": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_kLgm9n": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
-            "title": "Sanseudvikling",
-            "text": "<p>Giver en rig sensorisk oplevelse, der forbedrer taktile færdigheder.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_aVDbm8": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
-            "title": "Kreativ leg",
-            "text": "<p>Alsidighed og åben leg hvilket stimulerer kreativitet.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_VCQbeL": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
-            "title": "Aktivt samvær",
-            "text": "<p>Ideel til aktive legestunder både indendørs og udendørs.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_kLgm9n",
-        "column_aVDbm8",
-        "column_VCQbeL"
-      ],
-      "custom_css": [
-        "h3 {font-size: 20px;}"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "square",
-        "columns_desktop": 3,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "featured_product_YDXn96": {
       "type": "featured-product",
       "blocks": {
@@ -646,7 +587,6 @@
     "multicolumn_KzXD89",
     "ss_testimonial_8_Vi6fBb",
     "step_converzion_CJWqrb",
-    "multicolumn_6qWW6B",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
     "multicolumn_ABrMJT"
