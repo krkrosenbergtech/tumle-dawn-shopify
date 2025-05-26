@@ -62,7 +62,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/Balancesten_til_Born_for_Motorisk_Udvikling.png",
-        "image_overlay_opacity": 10,
+        "image_overlay_opacity": 20,
         "image_height": "large",
         "desktop_content_position": "middle-center",
         "show_text_box": false,
