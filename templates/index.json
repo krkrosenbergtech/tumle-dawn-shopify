@@ -759,6 +759,11 @@
         "column_RCPqPA",
         "column_jzVbMD"
       ],
+      "custom_css": [
+        ".multicolumn-card.content-container {background: #A57CA5 !important;}",
+        "p {font-size: 13px;}",
+        "h3 {font-size: 16px;}"
+      ],
       "settings": {
         "title": "",
         "heading_size": "h2",
@@ -769,7 +774,7 @@
         "background_style": "primary",
         "button_label": "",
         "button_link": "",
-        "color_scheme": "",
+        "color_scheme": "scheme-409c7567-f908-4be3-8e25-879f66198468",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "padding_top": 64,
