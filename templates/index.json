@@ -454,12 +454,6 @@
             "show_dynamic_checkout": true,
             "show_gift_card_recipient": true
           }
-        },
-        "share_zWdLtj": {
-          "type": "share",
-          "settings": {
-            "share_label": "Del"
-          }
         }
       },
       "block_order": [
@@ -468,8 +462,7 @@
         "price_DLdDgf",
         "variant_picker_cmzW6W",
         "quantity_selector_x9KfdQ",
-        "buy_buttons_3RBjfq",
-        "share_zWdLtj"
+        "buy_buttons_3RBjfq"
       ],
       "settings": {
         "product": "stepping-stones-for-kids",
