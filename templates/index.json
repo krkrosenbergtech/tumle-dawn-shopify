@@ -488,7 +488,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/Nordisk_Design_Stilfuldt_Motorik_Legetoj_og_Traedesten_til_Born.png",
-        "image_overlay_opacity": 10,
+        "image_overlay_opacity": 20,
         "image_height": "large",
         "desktop_content_position": "middle-left",
         "show_text_box": false,
