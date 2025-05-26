@@ -586,10 +586,6 @@
             "swatch_shape": "circle"
           }
         },
-        "quantity_selector_x9KfdQ": {
-          "type": "quantity_selector",
-          "settings": {}
-        },
         "buy_buttons_3RBjfq": {
           "type": "buy_buttons",
           "settings": {
@@ -603,7 +599,6 @@
         "title_RWp9ai",
         "price_DLdDgf",
         "variant_picker_cmzW6W",
-        "quantity_selector_x9KfdQ",
         "buy_buttons_3RBjfq"
       ],
       "custom_css": [
