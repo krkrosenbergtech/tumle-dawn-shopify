@@ -687,7 +687,7 @@
         "buy_buttons_G6cham"
       ],
       "custom_css": [
-        "4.product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 60%;}",
+        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 60%;}",
         ".product.grid {gap: 60px;}",
         ".grid__item.product__media-wrapper {max-width: 40%;}",
         "h2 {font-size: 24px;}",
