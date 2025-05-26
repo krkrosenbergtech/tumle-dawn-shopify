@@ -220,6 +220,34 @@
         "subheading_color": "#444444"
       }
     },
+    "rich_text_rNiQND": {
+      "type": "rich-text",
+      "blocks": {
+        "button_TyDGHQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Udforsk Tumle her",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "button_TyDGHQ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "ss_testimonial_8_Vi6fBb": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -651,6 +679,7 @@
     "multicolumn_KzXD89",
     "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",
+    "rich_text_rNiQND",
     "ss_testimonial_8_Vi6fBb",
     "featured_product_YDXn96",
     "image_banner_QD6Bah",
