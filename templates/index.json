@@ -533,7 +533,8 @@
         "feature_3bwd3z": {
           "type": "feature",
           "settings": {
-            "icon_size": 40,
+            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_size": 16,
             "title": "Stimulerer motorisk udvikling",
             "title_size": 18,
             "description": "Træner balance, styrke og kropsbevidsthed – fra første skridt."
@@ -542,7 +543,8 @@
         "feature_ByjjCE": {
           "type": "feature",
           "settings": {
-            "icon_size": 40,
+            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_size": 16,
             "title": "Fremmer kreativ og sanselig leg",
             "title_size": 18,
             "description": "Forskellige overflader, højder og farver inviterer til fantasifuld aktivitet."
@@ -551,7 +553,8 @@
         "feature_KWg9Ud": {
           "type": "feature",
           "settings": {
-            "icon_size": 40,
+            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_size": 16,
             "title": "Egnet fra 1 år og op",
             "title_size": 18,
             "description": "Udviklet med små børn i fokus – og godkendt til helt ned til 0 år."
@@ -560,7 +563,8 @@
         "feature_bLY9in": {
           "type": "feature",
           "settings": {
-            "icon_size": 40,
+            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_size": 16,
             "title": "Nemt at opbevare og tage med",
             "title_size": 18,
             "description": "Stables og leveres med praktisk bæretaske."
