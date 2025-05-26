@@ -26,6 +26,18 @@
             "text_style": "body"
           }
         },
+        "liquid_MFrRen": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
+        "liquid_HBF7ez": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": ""
+          }
+        },
         "button": {
           "type": "buttons",
           "settings": {
@@ -41,6 +53,8 @@
       "block_order": [
         "heading",
         "text_9j9LCH",
+        "liquid_MFrRen",
+        "liquid_HBF7ez",
         "button"
       ],
       "custom_css": [
