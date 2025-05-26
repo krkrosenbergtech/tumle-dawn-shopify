@@ -676,6 +676,12 @@
             "show_dynamic_checkout": false,
             "show_gift_card_recipient": true
           }
+        },
+        "custom_liquid_L8PbQk": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n.footer1-section {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  margin-top: -16px;\n}\n.payment-icons1 {\n  list-style-type: none;\n  display: flex;\n  gap: 0px;\n  padding: 0;\n  margin: 0px 0 0px 0;\n  justify-content: center;\n}\n.icon--payment1 {\n  display: inline-block;\n  transform: scale(0.8);\n  margin-left: -4px !important;\n}\n.trustpilot-logo img {\n  max-width: 120px;\n  display: block;\n  margin: 0 auto;\n}\n.viabill-logo {\n  display: inline-block;\n  margin-left: -4px !important;\n  width: 38px;\n  height: 24px;\n}\n@media screen and (max-width: 900px) {\n  .footer1-section {\n    margin-top: -18px;\n  }\n}\n</style>\n\n<div class=\"footer1-section\">\n  <ul class=\"inline-list payment-icons1\">\n    {% assign enabled_payment_types = 'mobilepay,visa,dankort,master,apple_pay' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n      <li class=\"icon--payment1\">\n        {{ type | payment_type_svg_tag }}\n      </li>\n    {% endfor %}\n  </ul>\n  \n  <div class=\"trustpilot-logo\">\n    <img class=\"trustpilot-image\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Unavngivet_1826_x_216_px_-5.png?v=1744100588\" alt=\"Trustpilot logo\">\n  </div>\n</div>"
+          }
         }
       },
       "block_order": [
@@ -684,7 +690,8 @@
         "price_ahFQgG",
         "kaching_bundles_app_block_YwNXjV",
         "variant_picker_pFcHiM",
-        "buy_buttons_G6cham"
+        "buy_buttons_G6cham",
+        "custom_liquid_L8PbQk"
       ],
       "custom_css": [
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 45%;}",
