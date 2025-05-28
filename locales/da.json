@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "FORUDBESTIL",
       "description": "Beskrivelse",
-      "on_sale": "FORÅRS TILBUD ❤️",
+      "on_sale": "FORUDBESTIL OG SPAR ❤️",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
