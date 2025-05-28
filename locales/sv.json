@@ -134,7 +134,7 @@
     "product": {
       "add_to_cart": "FÖRBESTÄLL",
       "description": "Beskrivning",
-      "on_sale": "VÅREBJUDANDE ❤️",
+      "on_sale": "FÖRBESTÄLL OCH SPARA ❤️",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
