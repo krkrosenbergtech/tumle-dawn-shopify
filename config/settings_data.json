@@ -340,7 +340,7 @@
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#e6e6fa",
-          "button_label": "#ffffff",
+          "button_label": "#121212",
           "secondary_button_label": "#121212",
           "shadow": "#121212"
         }
