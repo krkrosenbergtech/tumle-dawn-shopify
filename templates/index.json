@@ -196,7 +196,11 @@
         "usp_LfgGR7"
       ],
       "name": "USP Icons",
-      "settings": {}
+      "settings": {
+        "background_color": "#e6e6fa",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
     },
     "multicolumn_KzXD89": {
       "type": "multicolumn",
