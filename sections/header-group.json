@@ -66,7 +66,6 @@
         "usp_mgirbA",
         "usp_fKDEV3"
       ],
-      "name": "Announcement Converzion",
       "settings": {
         "top_text": "GLADE OG TILFREDSE KUNDER PÅ",
         "top_image": "shopify://shop_images/Unavngivet_1826_x_216_px_-5-kopi.png",
@@ -120,7 +119,7 @@
         "sticky_header_type": "on-scroll-up",
         "show_line_separator": true,
         "color_scheme": "scheme-1",
-        "transparent_header": true,
+        "transparent_header": false,
         "content_color": "#ffffff",
         "menu_color_scheme": "scheme-1",
         "enable_country_selector": false,
