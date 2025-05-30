@@ -160,6 +160,8 @@
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon_size": 80,
+            "icon_margin_bottom": 0,
             "heading": "USP Title",
             "text": "USP Description"
           }
@@ -168,6 +170,8 @@
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon_size": 56,
+            "icon_margin_bottom": 12,
             "heading": "USP Title",
             "text": "USP Description"
           }
@@ -176,6 +180,8 @@
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon_size": 56,
+            "icon_margin_bottom": 12,
             "heading": "USP Title",
             "text": "USP Description"
           }
@@ -184,6 +190,8 @@
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon_size": 56,
+            "icon_margin_bottom": 12,
             "heading": "USP Title",
             "text": "USP Description"
           }
