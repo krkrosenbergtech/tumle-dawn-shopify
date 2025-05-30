@@ -162,38 +162,38 @@
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
-            "heading": "USP Titel",
-            "text": "USP Beskrivelse"
+            "heading": "LIVSTIDSGARANTI",
+            "text": "Kvalitet der holder."
           }
         },
         "usp_TcmDVT": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon": "shopify://shop_images/k.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
-            "heading": "USP Titel",
-            "text": "USP Beskrivelse"
+            "heading": "DANSK DESIGN",
+            "text": "Æstetik og funktionalitet"
           }
         },
         "usp_Qyybaw": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon": "shopify://shop_images/4.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
-            "heading": "USP Titel",
-            "text": "USP Beskrivelse"
+            "heading": "SIKKERHED",
+            "text": "BPA-fri og certificeret"
           }
         },
         "usp_mYUYk6": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
-            "heading": "USP Titel",
-            "text": "USP Beskrivelse"
+            "heading": "HURTIG LEVERING",
+            "text": "1-3 hverdage"
           }
         }
       },
