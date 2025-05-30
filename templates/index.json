@@ -153,57 +153,57 @@
         "show_text_below": false
       }
     },
-    "usp_icon_dfeUjV": {
+    "usp_icon_Q9xXxP": {
       "type": "usp-icon",
       "blocks": {
-        "usp_tdHRGr": {
+        "usp_wtgDy4": {
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 80,
+            "icon_size": 72,
             "icon_margin_bottom": 0,
-            "heading": "USP Title",
-            "text": "USP Description"
+            "heading": "USP Titel",
+            "text": "USP Beskrivelse"
           }
         },
-        "usp_PWjTpT": {
+        "usp_TcmDVT": {
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 56,
-            "icon_margin_bottom": 12,
-            "heading": "USP Title",
-            "text": "USP Description"
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "USP Titel",
+            "text": "USP Beskrivelse"
           }
         },
-        "usp_bYy6pe": {
+        "usp_Qyybaw": {
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 56,
-            "icon_margin_bottom": 12,
-            "heading": "USP Title",
-            "text": "USP Description"
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "USP Titel",
+            "text": "USP Beskrivelse"
           }
         },
-        "usp_LfgGR7": {
+        "usp_mYUYk6": {
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 56,
-            "icon_margin_bottom": 12,
-            "heading": "USP Title",
-            "text": "USP Description"
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "USP Titel",
+            "text": "USP Beskrivelse"
           }
         }
       },
       "block_order": [
-        "usp_tdHRGr",
-        "usp_PWjTpT",
-        "usp_bYy6pe",
-        "usp_LfgGR7"
+        "usp_wtgDy4",
+        "usp_TcmDVT",
+        "usp_Qyybaw",
+        "usp_mYUYk6"
       ],
-      "name": "USP Icons",
+      "name": "Converzion USP",
       "settings": {
         "background_color": "#e6e6fa",
         "padding_top": 40,
@@ -922,7 +922,7 @@
   "order": [
     "image_banner",
     "image_banner_VJfgPh",
-    "usp_icon_dfeUjV",
+    "usp_icon_Q9xXxP",
     "multicolumn_KzXD89",
     "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",
