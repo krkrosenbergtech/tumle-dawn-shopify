@@ -98,6 +98,23 @@
             "text_style": "body"
           }
         },
+        "trustpilot_review_1_TbHw7B": {
+          "type": "trustpilot_review_1",
+          "settings": {
+            "review_text": "Fremragende",
+            "review_image": "shopify://shop_images/Trustpilot-4_3f73911d-430b-4c82-96ca-dfc3ed539c74.png",
+            "image_width": 28,
+            "bottom_margin": 16
+          }
+        },
+        "trustpilot_review_2_PytLA3": {
+          "type": "trustpilot_review_2",
+          "settings": {
+            "link_label": "Læs vores anmeldelser",
+            "image_width": 16,
+            "top_margin": 20
+          }
+        },
         "liquid_rTQKKr": {
           "type": "liquid",
           "settings": {
@@ -125,6 +142,8 @@
       "block_order": [
         "heading_Gb7AJX",
         "text_qwqRm6",
+        "trustpilot_review_1_TbHw7B",
+        "trustpilot_review_2_PytLA3",
         "liquid_rTQKKr",
         "liquid_mK8Xk7",
         "buttons_r93pgM"
