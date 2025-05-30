@@ -2,7 +2,32 @@
 {
   "name": "USP Icons",
   "max_blocks": 12,
-  "settings": [],
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#f0edf8"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding (px)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding (px)",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 40
+    }
+  ],
   "blocks": [
     {
       "type": "usp",
@@ -37,7 +62,7 @@
 }
 {% endschema %}
 
-<div class="usp-section">
+<div class="usp-section" style="background-color: {{ section.settings.background_color }}; padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
   <div class="usp-grid">
     {% for block in section.blocks %}
       <div class="usp-item">
@@ -52,11 +77,6 @@
 </div>
 
 <style>
-  .usp-section {
-    background-color: #f0edf8;
-    padding: 40px 20px;
-  }
-
   .usp-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -70,17 +90,18 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 16px;
   }
 
   .usp-icon {
-    width: 60px;
-    height: 60px;
+    width: 56px;
+    height: 56px;
     object-fit: contain;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
 
   .usp-heading {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 700;
     margin-bottom: 4px;
     color: #000000;
@@ -90,12 +111,31 @@
     font-size: 14px;
     color: #333333;
     line-height: 1.4;
+    margin: 0;
   }
 
   @media (max-width: 768px) {
     .usp-grid {
       grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+      gap: 16px;
+    }
+
+    .usp-item {
+      padding: 8px;
+    }
+
+    .usp-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 10px;
+    }
+
+    .usp-heading {
+      font-size: 14px;
+    }
+
+    .usp-text {
+      font-size: 13px;
     }
   }
 </style>
