@@ -130,6 +130,130 @@
             <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
             </div>
+
+
+  {% when 'trustpilot_review_1' %}
+  <style>
+    .custom-review-container-{{ block.id }} {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: {{ block.settings.bottom_margin | default: 16 }}px;
+    }
+
+      .custom-review-link-{{ block.id }},
+  .custom-review-link-{{ block.id }} p {
+    text-decoration: none !important;
+  }
+
+    .custom-review-text-{{ block.id }} {
+      margin-right: 8px;
+      font-weight: 400;
+      color: #ffffff !important;
+      font-size: 12px;
+      margin-bottom: -16px;
+    }
+
+    .custom-review-image-{{ block.id }} {
+      width: {{ block.settings.image_width | default: 8 }}%;
+      margin-bottom: -22px;
+    }
+
+    .custom-review-link-{{ block.id }} {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: none !important;
+    }
+
+    @media (max-width: 900px) {
+      .custom-review-text-{{ block.id }} {
+        font-size: 12px;
+        margin-bottom: -14px;
+      }
+
+      .custom-review-image-{{ block.id }} {
+        width: 20%;
+      }
+    }
+  </style>
+
+  <div class="custom-review-container-{{ block.id }}">
+    <a href="https://dk.trustpilot.com/review/tumler.dk" target="_blank" class="custom-review-link-{{ block.id }}">
+      <p class="custom-review-text-{{ block.id }}">{{ block.settings.review_text }}</p>
+      {% if block.settings.review_image %}
+        <img
+          src="{{ block.settings.review_image | image_url: width: 100 }}"
+          alt="Trustpilot Review"
+          class="custom-review-image-{{ block.id }}">
+      {% endif %}
+    </a>
+  </div>
+
+
+{% when 'trustpilot_review_2' %}
+  <style>
+    .flex-container-{{ block.id }} {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: {{ block.settings.top_margin | default: 20 }}px;
+    }
+
+    .text-style-{{ block.id }} {
+      margin-right: 8px;
+      font-weight: 400;
+      font-size: 12px;
+      color: #ffffff !important;
+    }
+
+    .image-style-{{ block.id }} {
+      width: {{ block.settings.image_width | default: 16 }}%;
+    }
+
+      .custom-review-link-{{ block.id }},
+  .custom-review-link-{{ block.id }} p {
+    text-decoration: none !important;
+  }
+    
+    .custom-review-link-{{ block.id }} {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: none !important;
+    }
+
+    @media (max-width: 900px) {
+      .flex-container-{{ block.id }} {
+        justify-content: center;
+        margin-top: -10px;
+      }
+
+      .text-style-{{ block.id }} {
+        font-size: 12px;
+      }
+
+      .image-style-{{ block.id }} {
+        width: 20%;
+        margin-left: 0;
+      }
+    }
+
+    @media (min-width: 901px) {
+      .flex-container-{{ block.id }} {
+        margin-top: {{ block.settings.top_margin | default: 20 }}px;
+      }
+    }
+  </style>
+
+  <div class="flex-container-{{ block.id }}">
+    <a href="https://dk.trustpilot.com/review/tumler.dk" target="_blank" class="custom-review-link-{{ block.id }}">
+      <p class="text-style-{{ block.id }}">{{ block.settings.link_label }}</p>
+      {% if block.settings.review_image %}
+        <img src="{{ block.settings.review_image | image_url: width: 100 }}" alt="Trustpilot Review" class="image-style-{{ block.id }}">
+      {% endif %}
+    </a>
+  </div>
   
           {%- when 'liquid' -%}
   <div {{ block.shopify_attributes }}>
