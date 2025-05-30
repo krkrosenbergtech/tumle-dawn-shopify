@@ -210,78 +210,6 @@
         "padding_bottom": 40
       }
     },
-    "multicolumn_KzXD89": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_XfyKmk": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "title": "<strong>LIVSTIDGARANTI</strong>",
-            "text": "<p>Kvalitet, der holder.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_er4bpR": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/k.png",
-            "title": "DANSK DESIGN",
-            "text": "<p>Æstetik og funktionalitet</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_CRe9Dq": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/4.png",
-            "title": "SIKKERHED",
-            "text": "<p>BPA-fri og certificeret</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_4RfkyA": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
-            "title": "HURTIG LEVERING",
-            "text": "<p>1-3 hverdage</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_XfyKmk",
-        "column_er4bpR",
-        "column_CRe9Dq",
-        "column_4RfkyA"
-      ],
-      "custom_css": [
-        ".multicolumn-card.content-container {background: #e6e6fa !important;}",
-        "p {font-size: 13px;}",
-        "h3 {font-size: 16px;}"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h2",
-        "image_width": "third",
-        "image_ratio": "circle",
-        "columns_desktop": 4,
-        "column_alignment": "center",
-        "background_style": "primary",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-90156dc0-2a64-4b78-a676-ea9d21e7a56f",
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "custom_liquid_xeQ7ta": {
       "type": "custom-liquid",
       "settings": {
@@ -923,7 +851,6 @@
     "image_banner",
     "image_banner_VJfgPh",
     "usp_icon_Q9xXxP",
-    "multicolumn_KzXD89",
     "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",
     "rich_text_rNiQND",
