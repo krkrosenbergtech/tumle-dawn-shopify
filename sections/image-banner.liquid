@@ -173,7 +173,8 @@
       }
 
       .custom-review-image-{{ block.id }} {
-        width: 20%;
+        width: {{ block.settings.image_width | default: 8 }}%; 
+
       }
     }
   </style>
