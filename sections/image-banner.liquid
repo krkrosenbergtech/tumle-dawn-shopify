@@ -235,7 +235,7 @@
       }
 
       .image-style-{{ block.id }} {
-        width: 20%;
+      width: {{ block.settings.image_width | default: 16 }}%;
         margin-left: 0;
       }
     }
