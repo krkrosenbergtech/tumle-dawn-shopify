@@ -153,6 +153,51 @@
         "show_text_below": false
       }
     },
+    "usp_icon_dfeUjV": {
+      "type": "usp-icon",
+      "blocks": {
+        "usp_tdHRGr": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "heading": "USP Title",
+            "text": "USP Description"
+          }
+        },
+        "usp_PWjTpT": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "heading": "USP Title",
+            "text": "USP Description"
+          }
+        },
+        "usp_bYy6pe": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "heading": "USP Title",
+            "text": "USP Description"
+          }
+        },
+        "usp_LfgGR7": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "heading": "USP Title",
+            "text": "USP Description"
+          }
+        }
+      },
+      "block_order": [
+        "usp_tdHRGr",
+        "usp_PWjTpT",
+        "usp_bYy6pe",
+        "usp_LfgGR7"
+      ],
+      "name": "USP Icons",
+      "settings": {}
+    },
     "multicolumn_KzXD89": {
       "type": "multicolumn",
       "blocks": {
@@ -865,6 +910,7 @@
   "order": [
     "image_banner",
     "image_banner_VJfgPh",
+    "usp_icon_dfeUjV",
     "multicolumn_KzXD89",
     "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",
