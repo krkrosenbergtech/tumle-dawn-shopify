@@ -132,9 +132,9 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "FÖRBESTÄLL",
+      "add_to_cart": "LÄGG I VARUKORGEN",
       "description": "Beskrivning",
-      "on_sale": "FÖRBESTÄLL OCH SPARA ❤️",
+      "on_sale": "SOMMARERBJUDANDE ☀️",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
