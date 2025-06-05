@@ -82,12 +82,6 @@
             "text": "NB! Levering fra 6/6!"
           }
         },
-        "custom_liquid_EQBbty": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<b>\n</b>"
-          }
-        },
         "custom_liquid_E6dpKm": {
           "type": "custom_liquid",
           "disabled": true,
@@ -141,7 +135,6 @@
         "feature_DBr33V",
         "buy_buttons",
         "feature_iGgCir",
-        "custom_liquid_EQBbty",
         "custom_liquid_E6dpKm",
         "custom_liquid_zMFWMY",
         "collapsible_tab_46fXVQ",
