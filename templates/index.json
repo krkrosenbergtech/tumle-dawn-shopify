@@ -169,7 +169,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
-            "badge": "2",
+            "badge": "",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
             "title": "Designet til leg",
@@ -184,7 +184,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
-            "badge": "3",
+            "badge": "",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
             "title": "Aktivt samvær",
@@ -202,10 +202,10 @@
         "card_nGxLJC"
       ],
       "settings": {
-        "heading": "LEG MED MENING - HVER DAG",
+        "heading": "LEG MED MENING",
         "heading_size": 28,
         "heading_color": "#000000",
-        "subheading": "TUMLE TRÆDESETN™️ kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem",
+        "subheading": "TUMLE TRÆDESETN™ kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem!",
         "subheading_size": 15,
         "subheading_color": "#444444"
       }
@@ -216,7 +216,7 @@
         "button_TyDGHQ": {
           "type": "button",
           "settings": {
-            "button_label": "Udforsk Tumle her",
+            "button_label": "Udforsk TUMLE",
             "button_link": "shopify://products/stepping-stones-for-kids",
             "button_style_secondary": false,
             "button_label_2": "",
@@ -450,14 +450,14 @@
         "text_EGYhFW": {
           "type": "text",
           "settings": {
-            "text": "Når leg ikke skal larme i stuen. TUMLE balancesten er skabt i rolige nordiske farver, der passer ind – og inviterer til timevis af tryg og udviklende leg.",
+            "text": "TUMLE er skabt i rolige nordiske farver, der passer ind – og inviterer til timevis af tryg og udviklende leg.",
             "text_style": "body"
           }
         },
         "buttons_yjXLaw": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Udforsk TUMLE designet",
+            "button_label_1": "Se Designet",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -517,7 +517,7 @@
           "settings": {
             "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
             "icon_size": 16,
-            "title": "Egnet fra 1 år og op",
+            "title": "Egnet fra 1/2 år og op",
             "title_size": 18,
             "description": "Udviklet med små børn i fokus – og godkendt til helt ned til 0 år."
           }
