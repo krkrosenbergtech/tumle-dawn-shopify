@@ -15,42 +15,23 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "BALANCELEG I HJEMMET",
+            "heading": "KREATIV BALANCELEG",
             "heading_size": "h1"
           }
         },
         "text_9j9LCH": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "Balancesten, der kombinerer leg, læring og nordisk design. Skabt til at styrke dit barns motorik og passe ind i dit hjem.",
+            "text": "TUMLE TRÆDESTEN",
             "text_style": "body"
-          }
-        },
-        "trustpilot_review_1_wdEAe6": {
-          "type": "trustpilot_review_1",
-          "settings": {
-            "review_text": "Fremragende 4.8/5",
-            "review_image": "shopify://shop_images/Trustpilot-4_3f73911d-430b-4c82-96ca-dfc3ed539c74.png",
-            "image_width": 40,
-            "bottom_margin": -6
-          }
-        },
-        "trustpilot_review_2_FR3qrn": {
-          "type": "trustpilot_review_2",
-          "settings": {
-            "link_label": "70+ anmeldelser på",
-            "review_image": "shopify://shop_images/2_a650b6a5-cea7-4648-ba9d-63179fe377b8.png",
-            "image_width": 26,
-            "top_margin": 20
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Gå til butik",
+            "button_label_1": "KØB NU",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary_1": false,
+            "button_style_secondary_1": true,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -60,381 +41,148 @@
       "block_order": [
         "heading",
         "text_9j9LCH",
-        "trustpilot_review_1_wdEAe6",
-        "trustpilot_review_2_FR3qrn",
         "button"
-      ],
-      "custom_css": [
-        ".banner__text.rte.body p {color: #ffffff; line-height: 1.4;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Balancesten_til_Born_for_Motorisk_Udvikling.png",
-        "image_overlay_opacity": 20,
+        "image_overlay_opacity": 10,
         "image_height": "large",
         "desktop_content_position": "middle-center",
         "show_text_box": false,
         "desktop_content_alignment": "center",
-        "color_scheme": "scheme-18fb4ad8-79af-4c17-bf6f-58af3ec9287d",
+        "color_scheme": "scheme-3",
         "image_behavior": "none",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
         "show_text_below": false
       }
     },
-    "usp_icon_Q9xXxP": {
-      "type": "usp-icon",
+    "multicolumn_6qWW6B": {
+      "type": "multicolumn",
       "blocks": {
-        "usp_wtgDy4": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "LIVSTIDSGARANTI",
-            "text": "Kvalitet der holder"
-          }
-        },
-        "usp_TcmDVT": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/k.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "DANSK DESIGN",
-            "text": "Æstetik og funktionelt"
-          }
-        },
-        "usp_Qyybaw": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/4.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "SIKKERHED",
-            "text": "BPA-fri og EU certificeret"
-          }
-        },
-        "usp_mYUYk6": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "HURTIG LEVERING",
-            "text": "1-3 hverdage"
-          }
-        }
-      },
-      "block_order": [
-        "usp_wtgDy4",
-        "usp_TcmDVT",
-        "usp_Qyybaw",
-        "usp_mYUYk6"
-      ],
-      "name": "Converzion USP",
-      "settings": {
-        "background_color": "#e6e6fa",
-        "padding_top": 40,
-        "padding_bottom": 40
-      }
-    },
-    "custom_liquid_xeQ7ta": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "step_converzion_CJWqrb": {
-      "type": "step-converzion",
-      "blocks": {
-        "card_4RU7yf": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
-            "badge": "",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "Sanseudvikling",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Giver en rig sensorisk oplevelse, der forbedrer taktile færdigheder.",
-            "text_size": 14,
-            "text_color": "#444444"
-          }
-        },
-        "card_LYeb7y": {
-          "type": "card",
+        "column_kLgm9n": {
+          "type": "column",
           "settings": {
             "image": "shopify://shop_images/legetoej-1-aar-motorik.jpg",
-            "badge": "",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "Designet til leg",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Med skridsikre overflader og en vægtgrænse på 90 kg er TUMLE lavet til at følge dit barn i mange år.",
-            "text_size": 14,
-            "text_color": "#444444"
+            "title": "Sanseudvikling",
+            "text": "<p>Giver en rig sensorisk oplevelse, der forbedrer taktile færdigheder.</p>",
+            "link_label": "",
+            "link": ""
           }
         },
-        "card_nGxLJC": {
-          "type": "card",
+        "column_aVDbm8": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
+            "title": "Kreativ leg",
+            "text": "<p>Alsidighed og åben leg hvilket stimulerer kreativitet.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_VCQbeL": {
+          "type": "column",
           "settings": {
             "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
-            "badge": "",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
             "title": "Aktivt samvær",
-            "title_size": 18,
-            "title_color": "#000000",
-            "text": "Ideel til aktive legestunder både indendørs og udendørs.",
-            "text_size": 14,
-            "text_color": "#444444"
+            "text": "<p>Ideel til aktive legestunder både indendørs og udendørs.</p>",
+            "link_label": "",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "card_4RU7yf",
-        "card_LYeb7y",
-        "card_nGxLJC"
-      ],
-      "settings": {
-        "heading": "LEG MED MENING",
-        "heading_size": 28,
-        "heading_color": "#000000",
-        "subheading": "TUMLE TRÆDESETN™ kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem!",
-        "subheading_size": 15,
-        "subheading_color": "#444444"
-      }
-    },
-    "rich_text_rNiQND": {
-      "type": "rich-text",
-      "blocks": {
-        "button_TyDGHQ": {
-          "type": "button",
-          "settings": {
-            "button_label": "Udforsk TUMLE",
-            "button_link": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "button_TyDGHQ"
+        "column_kLgm9n",
+        "column_aVDbm8",
+        "column_VCQbeL"
       ],
       "custom_css": [
-        "div {padding-top: 0px;}"
+        "h3 {font-size: 20px;}"
       ],
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
         "color_scheme": "scheme-2",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
-    "ss_testimonial_8_Vi6fBb": {
-      "type": "ss-testimonial-8",
+    "featured_product_YDXn96": {
+      "type": "featured-product",
       "blocks": {
-        "slide_ypKC7X": {
-          "type": "slide",
+        "text_ef68TV": {
+          "type": "text",
           "settings": {
-            "stars_count": 5,
-            "heading": "Hurtig levering og fantastisk produkt 👍🏼",
-            "text": "Hurtig levering 👍🏼 Mega lækkert design, mor her er vild med det og vigtigst af alt - Vores datter på 3 har så meget glæde af at bruge trædestenene. Hun bygger baner og eksperimenterer med afstanden mellem puderne, for de ryger ingen steder på vores glatte trægulv. Vi elsker dem herhjemme. Og lillesøster på 11 mdr. er også vild med at gå og sidde på dem.",
-            "author_date": "Helle"
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
           }
         },
-        "slide_xRagYt": {
-          "type": "slide",
+        "title_RWp9ai": {
+          "type": "title",
           "settings": {
-            "stars_count": 5,
-            "heading": "Trædestenene i en dagpleje",
-            "text": "Vi bruger trædestenene i en dagpleje med 9 børn. Her indbyder de til mange forskellige lege som udfordrer motorikken for både store og små. De kan ligeledes stables oven i hinanden samt bruges til at sidde i når de er vendt på hovedet. De er lavet i flotte farver, er skridsikre og lette for børnene at løfte - et super gennemført produkt, som vi er meget glade for.",
-            "author_date": "Matilde M"
+            "heading_size": "h1"
           }
         },
-        "slide_3JFAG7": {
-          "type": "slide",
+        "price_DLdDgf": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_cmzW6W": {
+          "type": "variant_picker",
           "settings": {
-            "stars_count": 5,
-            "heading": "Intuitiv motorisk leg",
-            "text": "Hurtig levering. Intuitivt at bruge for mit barn på 2.5 år. Virkelig skridsikre. Nemt at sætte op og pakke væk.",
-            "author_date": "Kenneth Svanhede"
+            "picker_type": "button",
+            "swatch_shape": "circle"
           }
         },
-        "slide_gt6bGp": {
-          "type": "slide",
+        "quantity_selector_x9KfdQ": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_3RBjfq": {
+          "type": "buy_buttons",
           "settings": {
-            "stars_count": 5,
-            "heading": "Hurtig levering og lækre trædesten",
-            "text": "Hurtig levering og lækre trædesten som både min datter på 9 måneder og min datter på 9 år får masser ud af :-)",
-            "author_date": "Cathrine"
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
           }
         },
-        "slide_fQaTmL": {
-          "type": "slide",
+        "share_zWdLtj": {
+          "type": "share",
           "settings": {
-            "stars_count": 5,
-            "heading": "Rigtig gode",
-            "text": "Rigtig gode, bliver brugt hver dag i min Private Pasningsordning",
-            "author_date": "Duddis Private Pasningsordning"
-          }
-        },
-        "slide_ze9iRF": {
-          "type": "slide",
-          "settings": {
-            "stars_count": 5,
-            "heading": "Lækkert materiale og hjerne bag designet!",
-            "text": "Lækkert produkt!",
-            "author_date": "Zaralena Reimer"
+            "share_label": "Del"
           }
         }
       },
       "block_order": [
-        "slide_ypKC7X",
-        "slide_xRagYt",
-        "slide_3JFAG7",
-        "slide_gt6bGp",
-        "slide_fQaTmL",
-        "slide_ze9iRF"
+        "text_ef68TV",
+        "title_RWp9ai",
+        "price_DLdDgf",
+        "variant_picker_cmzW6W",
+        "quantity_selector_x9KfdQ",
+        "buy_buttons_3RBjfq",
+        "share_zWdLtj"
       ],
       "settings": {
-        "heading": "TRUSTPILOT REVIEWS",
-        "heading_custom": false,
-        "heading_font": "josefin_sans_n4",
-        "heading_size": 28,
-        "heading_size_mobile": 24,
-        "heading_height": 130,
-        "heading_align": "center",
-        "rating_text": "Fremragende",
-        "rating_text_custom": false,
-        "rating_text_font": "josefin_sans_n4",
-        "rating_text_size": 14,
-        "rating_text_size_mobile": 20,
-        "rating_text_height": 130,
-        "rating_text_mt": 16,
-        "rating": 4.8,
-        "rating_hide": false,
-        "rating_text_hide": false,
-        "rating_align": "center",
-        "stars_count": 5,
-        "stars_size": 20,
-        "stars_size_mobile": 24,
-        "stars_align": "center",
-        "text": "",
-        "text_custom": false,
-        "text_font": "josefin_sans_n4",
-        "text_size": 20,
-        "text_size_mobile": 16,
-        "text_height": 130,
-        "text_align": "center",
-        "text_mt": 16,
-        "slider_width": 80,
-        "slider_view": 3,
-        "slider_view_mobile": 1.4,
-        "slider_gap": 20,
-        "slider_gap_mobile": 20,
-        "slider_mt": 36,
-        "card_padding_vertical": 32,
-        "card_padding_vertical_mobile": 24,
-        "card_padding_horizontal": 32,
-        "card_padding_horizontal_mobile": 24,
-        "card_radius": 16,
-        "card_border_thickness": 0,
-        "card_shadow": true,
-        "card_heading_custom": false,
-        "card_heading_font": "josefin_sans_n4",
-        "card_heading_size": 16,
-        "card_heading_size_mobile": 16,
-        "card_heading_height": 130,
-        "card_heading_align": "center",
-        "card_heading_mt": 16,
-        "card_text_custom": false,
-        "card_text_font": "josefin_sans_n4",
-        "card_text_size": 12,
-        "card_text_size_mobile": 12,
-        "card_text_height": 150,
-        "card_text_align": "center",
-        "card_text_mt": 16,
-        "card_text_more": "",
-        "card_text_less": "View Less",
-        "card_count_words": 20,
-        "card_author_date_text_custom": false,
-        "card_author_date_text_font": "josefin_sans_n4",
-        "card_author_date_text_size": 16,
-        "card_author_date_text_size_mobile": 16,
-        "card_author_date_text_height": 130,
-        "card_author_date_text_align": "center",
-        "card_author_date_text_mt": 16,
-        "arrow_size": 50,
-        "arrow_size_mobile": 50,
-        "arrow_icon_size": 28,
-        "arrow_icon_size_mobile": 28,
-        "arrow_border_thickness": 0,
-        "arrow_show_desktop": true,
-        "arrow_show_mobile": true,
-        "dots_size": 12,
-        "dots_size_mobile": 12,
-        "dots_show_desktop": false,
-        "dots_show_mobile": false,
-        "button": "",
-        "button_url": "",
-        "button_custom": false,
-        "button_font": "josefin_sans_n4",
-        "button_size": 16,
-        "button_size_mobile": 14,
-        "button_height": 100,
-        "button_align": "center",
-        "button_mt": 16,
-        "button_padding_vertical": 20,
-        "button_padding_horizontal": 16,
-        "button_radius": 8,
-        "button_border_thickness": 0,
-        "button_color": "#ffffff",
-        "button_hover_color": "#ffffff",
-        "button_bg_color": "#000000",
-        "button_bg_hover_color": "#000000",
-        "button_border_color": "#000000",
-        "button_border_hover_color": "#000000",
-        "card_bg_color": "#ffffff",
-        "card_border_color": "#000000",
-        "card_shadow_color": "#121212",
-        "card_heading_color": "#000000",
-        "card_text_color": "#000000",
-        "card_author_date_text_color": "#000000",
-        "arrow_color": "#000000",
-        "arrow_hover_color": "#000000",
-        "arrow_bg_color": "#ffffff",
-        "arrow_bg_hover_color": "#ffffff",
-        "arrow_border_color": "#ffffff",
-        "arrow_border_hover_color": "#ffffff",
-        "dots_color": "#000000",
-        "heading_color": "#000000",
-        "rating_text_color": "#000000",
-        "stars_bg_color": "#00b67a",
-        "stars_color": "#ffffff",
-        "text_color": "#000000",
-        "background_color": "#ffffff",
-        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 1) 100%)",
-        "border_color": "#000000",
-        "margin_top": 0,
-        "margin_bottom": 0,
-        "padding_top": 32,
-        "padding_bottom": 60,
-        "padding_horizontal": 5,
-        "padding_horizontal_mobile": 1.5,
-        "full_width": true,
-        "content_width": 120,
-        "border_thickness": 0,
-        "lazy": true
+        "product": "stepping-stones-for-kids",
+        "color_scheme": "scheme-2",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "right",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 64,
+        "padding_bottom": 64
       }
     },
     "image_banner_QD6Bah": {
@@ -443,23 +191,23 @@
         "heading_WbYdE9": {
           "type": "heading",
           "settings": {
-            "heading": "DESIGNET TIL DIT HJEM, OG DIT BARN",
+            "heading": "NORDISK DESIGN",
             "heading_size": "h1"
           }
         },
         "text_EGYhFW": {
           "type": "text",
           "settings": {
-            "text": "TUMLE er skabt i rolige nordiske farver, der passer ind – og inviterer til timevis af tryg og udviklende leg.",
+            "text": "<strong>TRÆD IND I EN VERDEN AF SJOV OG KREATIVITET</strong>",
             "text_style": "body"
           }
         },
         "buttons_yjXLaw": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Se Designet",
+            "button_label_1": "KØB NU",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary_1": false,
+            "button_style_secondary_1": true,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -472,251 +220,26 @@
         "buttons_yjXLaw"
       ],
       "custom_css": [
-        ".media > img {object-position: bottom center;}",
-        "p {color: #ffffff; line-height: 1.4;}"
+        ".media > img {object-position: bottom center;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Nordisk_Design_Stilfuldt_Motorik_Legetoj_og_Traedesten_til_Born.png",
-        "image_overlay_opacity": 20,
+        "image_overlay_opacity": 10,
         "image_height": "large",
         "desktop_content_position": "middle-left",
         "show_text_box": false,
         "desktop_content_alignment": "left",
-        "color_scheme": "scheme-18fb4ad8-79af-4c17-bf6f-58af3ec9287d",
+        "color_scheme": "scheme-3",
         "image_behavior": "none",
         "mobile_content_alignment": "left",
         "stack_images_on_mobile": true,
         "show_text_below": false
       }
     },
-    "feature_converzion_QgHAqJ": {
-      "type": "feature-converzion",
-      "blocks": {
-        "feature_3bwd3z": {
-          "type": "feature",
-          "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
-            "icon_size": 16,
-            "title": "Stimulerer motorisk udvikling",
-            "title_size": 18,
-            "description": "Træner balance, styrke og kropsbevidsthed – fra første skridt."
-          }
-        },
-        "feature_ByjjCE": {
-          "type": "feature",
-          "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
-            "icon_size": 16,
-            "title": "Fremmer kreativ og sanselig leg",
-            "title_size": 18,
-            "description": "Forskellige overflader, højder og farver inviterer til fantasifuld aktivitet."
-          }
-        },
-        "feature_KWg9Ud": {
-          "type": "feature",
-          "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
-            "icon_size": 16,
-            "title": "Egnet fra 1/2 år og op",
-            "title_size": 18,
-            "description": "Udviklet med små børn i fokus – og godkendt til helt ned til 0 år."
-          }
-        },
-        "feature_bLY9in": {
-          "type": "feature",
-          "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
-            "icon_size": 16,
-            "title": "Nemt at opbevare og tage med",
-            "title_size": 18,
-            "description": "Stables og leveres med praktisk bæretaske."
-          }
-        }
-      },
-      "block_order": [
-        "feature_3bwd3z",
-        "feature_ByjjCE",
-        "feature_KWg9Ud",
-        "feature_bLY9in"
-      ],
-      "settings": {
-        "heading": "HVORFOR VÆLGE TUMLE?",
-        "subheading": "Et gennemtestet valg til både børn og hjem - det gør TUMLE helt unik.",
-        "heading_size": 28,
-        "bg_color": "#ffffff",
-        "main_image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a_ccbb5186-3dde-4f36-a6a0-ac59046a5f5f.jpg"
-      }
-    },
-    "custom_liquid_AJCKKq": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<div class=\"custom-wave-up-wrapper\" style=\"background-color: #e6e6fa;\">\n  \n  <div class=\"custom-wave-up-inner\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" class=\"custom-wave-up-svg\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,40 C360,0 1080,100 1440,40 L1440,0 L0,0 Z\"></path>\n    </svg>\n  </div>\n  \n</div>\n\n<style>\n  .custom-wave-up-wrapper {\n    position: relative;\n  }\n\n  .custom-wave-up-inner {\n    width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  }\n\n  .custom-wave-up-svg {\n    display: block;\n    width: 100%;\n    height: 60px;\n  }\n</style>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "featured_product_YDXn96": {
-      "type": "featured-product",
-      "blocks": {
-        "custom_liquid_RcJxba": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<h2> 🎉 SPAR OP TIL 20% - KUN I EN BEGRÆNSET PERIODE\n</h2>"
-          }
-        },
-        "text_PXQhNf": {
-          "type": "text",
-          "settings": {
-            "text": "Elsket af danske familier for leg, motorik og nordisk design.",
-            "text_style": "body"
-          }
-        },
-        "price_DLdDgf": {
-          "type": "price",
-          "disabled": true,
-          "settings": {}
-        },
-        "variant_picker_cmzW6W": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "buy_buttons_3RBjfq": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": true
-          }
-        }
-      },
-      "block_order": [
-        "custom_liquid_RcJxba",
-        "text_PXQhNf",
-        "price_DLdDgf",
-        "variant_picker_cmzW6W",
-        "buy_buttons_3RBjfq"
-      ],
-      "disabled": true,
-      "custom_css": [
-        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 50%;}",
-        ".product.grid {gap: 60px;}",
-        ".grid__item.product__media-wrapper {max-width: 50%;}",
-        "h2 {font-size: 24px;}",
-        "p {line-height: 1.5; font-size: 16px;}",
-        ".product__tax.caption.rte {display: none;}",
-        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
-      ],
-      "settings": {
-        "product": "stepping-stones-for-kids",
-        "color_scheme": "scheme-a7972559-9f5f-4ed9-a12b-76a9ccaf3198",
-        "secondary_background": false,
-        "media_size": "small",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "right",
-        "image_zoom": "none",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
-    "featured_product_3HNGGM": {
-      "type": "featured-product",
-      "blocks": {
-        "title_gQCjit": {
-          "type": "title",
-          "settings": {
-            "heading_size": "h1"
-          }
-        },
-        "text_rHXq8w": {
-          "type": "text",
-          "settings": {
-            "text": "Elsket af danske familier for leg, motorik og nordisk design.",
-            "text_style": "body"
-          }
-        },
-        "price_ahFQgG": {
-          "type": "price",
-          "settings": {}
-        },
-        "kaching_bundles_app_block_YwNXjV": {
-          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
-          "settings": {
-            "product": "{{section.settings.product}}"
-          }
-        },
-        "variant_picker_pFcHiM": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "buy_buttons_G6cham": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": true
-          }
-        },
-        "custom_liquid_L8PbQk": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<style>\n.footer1-section {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  margin-top: -16px;\n}\n.payment-icons1 {\n  list-style-type: none;\n  display: flex;\n  gap: 0px;\n  padding: 0;\n  margin: 0px 0 0px 0;\n  justify-content: center;\n}\n.icon--payment1 {\n  display: inline-block;\n  transform: scale(0.8);\n  margin-left: -4px !important;\n}\n.trustpilot-logo img {\n  max-width: 120px;\n  display: block;\n  margin: 0 auto;\n}\n.viabill-logo {\n  display: inline-block;\n  margin-left: -4px !important;\n  width: 38px;\n  height: 24px;\n}\n@media screen and (max-width: 900px) {\n  .footer1-section {\n    margin-top: -18px;\n  }\n}\n</style>\n\n<div class=\"footer1-section\">\n  <ul class=\"inline-list payment-icons1\">\n    {% assign enabled_payment_types = 'mobilepay,visa,dankort,master,apple_pay' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n      <li class=\"icon--payment1\">\n        {{ type | payment_type_svg_tag }}\n      </li>\n    {% endfor %}\n  </ul>\n  \n  <div class=\"trustpilot-logo\">\n    <img class=\"trustpilot-image\" src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/Unavngivet_1826_x_216_px_-5.png?v=1744100588\" alt=\"Trustpilot logo\">\n  </div>\n</div>"
-          }
-        }
-      },
-      "block_order": [
-        "title_gQCjit",
-        "text_rHXq8w",
-        "price_ahFQgG",
-        "kaching_bundles_app_block_YwNXjV",
-        "variant_picker_pFcHiM",
-        "buy_buttons_G6cham",
-        "custom_liquid_L8PbQk"
-      ],
-      "custom_css": [
-        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 45%;}",
-        ".product.grid {gap: 60px;}",
-        ".grid__item.product__media-wrapper {max-width: 55%;}",
-        "h2 {font-size: 24px;}",
-        ".product__tax.caption.rte {display: none;}",
-        ".product-form__buttons {max-width: 100%;}",
-        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
-      ],
-      "settings": {
-        "product": "stepping-stones-for-kids",
-        "color_scheme": "scheme-a7972559-9f5f-4ed9-a12b-76a9ccaf3198",
-        "secondary_background": false,
-        "media_size": "small",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "right",
-        "image_zoom": "none",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
-    "custom_liquid_QG6P8f": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "multicolumn_ABrMJT": {
+    "multicolumn_KzXD89": {
       "type": "multicolumn",
       "blocks": {
-        "column_nM3JfV": {
+        "column_XfyKmk": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Gratis_Fragt_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn-d7ad-4e31-a744-69d564e42b73.png",
@@ -726,7 +249,7 @@
             "link": ""
           }
         },
-        "column_RCPqPA": {
+        "column_CRe9Dq": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Hurtig_Levering_1-3_Dages_Levering_p_Motorisk_Leget_j_og_Tr_desten.png",
@@ -736,7 +259,7 @@
             "link": ""
           }
         },
-        "column_jzVbMD": {
+        "column_4RfkyA": {
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/30_Dages_Returret_p_Motorisk_Leget_j_og_Tr_desten_til_B_rn.png",
@@ -748,14 +271,12 @@
         }
       },
       "block_order": [
-        "column_nM3JfV",
-        "column_RCPqPA",
-        "column_jzVbMD"
+        "column_XfyKmk",
+        "column_CRe9Dq",
+        "column_4RfkyA"
       ],
       "custom_css": [
-        ".multicolumn-card.content-container {background: #ffffff !important;}",
-        "p {font-size: 13px;}",
-        "h3 {font-size: 16px;}"
+        ".multicolumn-card.content-container {background: white !important;}"
       ],
       "settings": {
         "title": "",
@@ -767,7 +288,7 @@
         "background_style": "primary",
         "button_label": "",
         "button_link": "",
-        "color_scheme": "scheme-ac93a89b-d3e0-43ac-aa53-7f616e76764e",
+        "color_scheme": "",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
         "padding_top": 64,
@@ -777,17 +298,9 @@
   },
   "order": [
     "image_banner",
-    "usp_icon_Q9xXxP",
-    "custom_liquid_xeQ7ta",
-    "step_converzion_CJWqrb",
-    "rich_text_rNiQND",
-    "ss_testimonial_8_Vi6fBb",
-    "image_banner_QD6Bah",
-    "feature_converzion_QgHAqJ",
-    "custom_liquid_AJCKKq",
+    "multicolumn_6qWW6B",
     "featured_product_YDXn96",
-    "featured_product_3HNGGM",
-    "custom_liquid_QG6P8f",
-    "multicolumn_ABrMJT"
+    "image_banner_QD6Bah",
+    "multicolumn_KzXD89"
   ]
 }

@@ -163,5 +163,16 @@
       }
     }
   ],
-  "shop": []
+  "shop": [
+    {
+      "key": "questions",
+      "namespace": "avada_faq",
+      "name": "Chatty questions",
+      "description": "Chatty avada_faq - questions",
+      "type": {
+        "name": "json",
+        "category": "JSON"
+      }
+    }
+  ]
 }
