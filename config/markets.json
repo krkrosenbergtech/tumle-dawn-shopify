@@ -9,7 +9,7 @@
  */
 {
   "markets": {
-    "sweden": {
+    "dk": {
       "parent": "@default"
     }
   }
