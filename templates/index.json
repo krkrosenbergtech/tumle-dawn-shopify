@@ -15,12 +15,13 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "KREATIV BALANCELEG",
+            "heading": "BALANCELEG I HJEMMET",
             "heading_size": "h1"
           }
         },
         "text_9j9LCH": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "Balancesten, der kombinerer leg, læring og nordisk design. Skabt til at styrke dit barns motorik og passe ind i dit hjem.",
             "text_style": "body"
@@ -29,7 +30,7 @@
         "trustpilot_review_1_wdEAe6": {
           "type": "trustpilot_review_1",
           "settings": {
-            "review_text": "Fremragende",
+            "review_text": "Fremragende 4.8/5",
             "review_image": "shopify://shop_images/Trustpilot-4_3f73911d-430b-4c82-96ca-dfc3ed539c74.png",
             "image_width": 40,
             "bottom_margin": -6
@@ -38,7 +39,7 @@
         "trustpilot_review_2_FR3qrn": {
           "type": "trustpilot_review_2",
           "settings": {
-            "link_label": "50+ anmeldelser på",
+            "link_label": "70+ anmeldelser på",
             "review_image": "shopify://shop_images/2_a650b6a5-cea7-4648-ba9d-63179fe377b8.png",
             "image_width": 26,
             "top_margin": 20
@@ -47,7 +48,7 @@
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Udforsk Tumle",
+            "button_label_1": "Gå til butik",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -64,8 +65,7 @@
         "button"
       ],
       "custom_css": [
-        ".banner__text.rte.body p {color: #ffffff; line-height: 1.4;}",
-        "@media screen and (max-width: 900px) {div {display: none; }}"
+        ".banner__text.rte.body p {color: #ffffff; line-height: 1.4;}"
       ],
       "settings": {
         "image": "shopify://shop_images/Balancesten_til_Born_for_Motorisk_Udvikling.png",
@@ -75,78 +75,6 @@
         "show_text_box": false,
         "desktop_content_alignment": "center",
         "color_scheme": "scheme-18fb4ad8-79af-4c17-bf6f-58af3ec9287d",
-        "image_behavior": "none",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
-      }
-    },
-    "image_banner_VJfgPh": {
-      "type": "image-banner",
-      "blocks": {
-        "heading_Gb7AJX": {
-          "type": "heading",
-          "settings": {
-            "heading": "KREATIV BALANCELEG",
-            "heading_size": "h1"
-          }
-        },
-        "text_qwqRm6": {
-          "type": "text",
-          "settings": {
-            "text": "Balancesten, der kombinerer leg, læring og nordisk design. Skabt til at styrke dit barns motorik og passe ind i dit hjem.",
-            "text_style": "body"
-          }
-        },
-        "trustpilot_review_1_TbHw7B": {
-          "type": "trustpilot_review_1",
-          "settings": {
-            "review_text": "Fremragende",
-            "review_image": "shopify://shop_images/Trustpilot-4_3f73911d-430b-4c82-96ca-dfc3ed539c74.png",
-            "image_width": 28,
-            "bottom_margin": -5
-          }
-        },
-        "trustpilot_review_2_PytLA3": {
-          "type": "trustpilot_review_2",
-          "settings": {
-            "link_label": "50+ anmeldelser på",
-            "review_image": "shopify://shop_images/2_a650b6a5-cea7-4648-ba9d-63179fe377b8.png",
-            "image_width": 26,
-            "top_margin": -1
-          }
-        },
-        "buttons_r93pgM": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "Udforsk Tumle",
-            "button_link_1": "shopify://products/stepping-stones-for-kids",
-            "button_style_secondary_1": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_Gb7AJX",
-        "text_qwqRm6",
-        "trustpilot_review_1_TbHw7B",
-        "trustpilot_review_2_PytLA3",
-        "buttons_r93pgM"
-      ],
-      "custom_css": [
-        "@media screen and (min-width: 901px) {div {display: none; }}",
-        ".banner__content {align-items: flex-start !important;}"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/Design_uden_navn-117.jpg",
-        "image_overlay_opacity": 0,
-        "image_height": "adapt",
-        "desktop_content_position": "middle-center",
-        "show_text_box": false,
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-5fd8193f-627f-459f-bf02-a0ec7902f1ad",
         "image_behavior": "none",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
@@ -163,7 +91,7 @@
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "LIVSTIDSGARANTI",
-            "text": "Kvalitet der holder."
+            "text": "Kvalitet der holder"
           }
         },
         "usp_TcmDVT": {
@@ -173,7 +101,7 @@
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "DANSK DESIGN",
-            "text": "Æstetik og funktionalitet"
+            "text": "Æstetik og funktionelt"
           }
         },
         "usp_Qyybaw": {
@@ -183,7 +111,7 @@
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "SIKKERHED",
-            "text": "BPA-fri og certificeret"
+            "text": "BPA-fri og EU certificeret"
           }
         },
         "usp_mYUYk6": {
@@ -226,7 +154,7 @@
           "type": "card",
           "settings": {
             "image": "shopify://shop_images/Motorik_Legetoj_til_Born.jpg",
-            "badge": "1",
+            "badge": "",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
             "title": "Sanseudvikling",
@@ -277,7 +205,7 @@
         "heading": "LEG MED MENING - HVER DAG",
         "heading_size": 28,
         "heading_color": "#000000",
-        "subheading": "TUMLE balancesten kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem.",
+        "subheading": "TUMLE TRÆDESETN™️ kombinerer fysisk aktivitet, motorisk udvikling og kreativ leg i ét enkelt produkt – skabt til små fødder og nordiske hjem",
         "subheading_size": 15,
         "subheading_color": "#444444"
       }
@@ -849,7 +777,6 @@
   },
   "order": [
     "image_banner",
-    "image_banner_VJfgPh",
     "usp_icon_Q9xXxP",
     "custom_liquid_xeQ7ta",
     "step_converzion_CJWqrb",

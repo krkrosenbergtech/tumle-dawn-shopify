@@ -8,9 +8,9 @@
  * ------------------------------------------------------------
  */
 {
-  "parent": "header-group.json",
-  "context": {
-    "market": "sweden"
-  },
-  "sections": {}
+  "markets": {
+    "sweden": {
+      "parent": "@default"
+    }
+  }
 }
