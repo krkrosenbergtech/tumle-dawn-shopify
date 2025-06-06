@@ -110,11 +110,11 @@
     }
   },
   "custom": {
-    "trustpilot_label": "Utmärkt",
-    "trustpilot_score": "4,7 av 5",
+    "trustpilot_label": "Enastående",
+    "trustpilot_score": "4,8 av 5",
     "trustpilot": {
       "review_text": "Utmärkt",
-      "link_label": "50+ recensioner på"
+      "link_label": "70+ recensioner på"
     }
   },
   "shipping_text": {
@@ -136,9 +136,9 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "Lägg i varukorgen",
+      "add_to_cart": "LÄGG I VARUKORGEN",
       "description": "Beskrivning",
-      "on_sale": "VÅREBJUDANDE ❤️",
+      "on_sale": "SOMMARERBJUDANDE ☀️",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",

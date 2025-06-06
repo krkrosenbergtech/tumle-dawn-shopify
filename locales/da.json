@@ -115,9 +115,9 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "Læg i indkøbskurv",
+      "add_to_cart": "LÆG I KURV",
       "description": "Beskrivelse",
-      "on_sale": "FORÅRS TILBUD ❤️",
+      "on_sale": "SOMMERTILBUD ☀️",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
