@@ -43,14 +43,21 @@
           "type": "feature",
           "settings": {
             "icon": "shopify://shop_images/Design_uden_navn-28.png",
-            "text": "Farvel til fald"
+            "text": "Gør følelser konkrete"
           }
         },
         "feature_FtrMnw": {
           "type": "feature",
           "settings": {
             "icon": "shopify://shop_images/Design_uden_navn-28.png",
-            "text": "Motorisk udvikling"
+            "text": "Styrker empati og selvforståelse"
+          }
+        },
+        "feature_DBr33V": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Design_uden_navn-28.png",
+            "text": "Skabt med eksperter og forældre"
           }
         },
         "feature_wE774N": {
@@ -58,13 +65,6 @@
           "settings": {
             "icon": "shopify://shop_images/Design_uden_navn-28.png",
             "text": "PBA-fri og CE-mærket"
-          }
-        },
-        "feature_DBr33V": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/Design_uden_navn-28.png",
-            "text": "Børn i alderen 0-6 år"
           }
         },
         "buy_buttons": {
@@ -131,8 +131,8 @@
         "text_DJtgMk",
         "feature_RgNfjz",
         "feature_FtrMnw",
-        "feature_wE774N",
         "feature_DBr33V",
+        "feature_wE774N",
         "buy_buttons",
         "feature_iGgCir",
         "custom_liquid_E6dpKm",
