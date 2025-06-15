@@ -191,8 +191,8 @@
           "settings": {
             "image": "shopify://shop_images/Sanseudvikling_med_Tr_desten.jpg",
             "caption": "",
-            "heading": "TRÆN FALD SIKKERT",
-            "text": "<p>Styrker evnen til at undgå fald og i sikre rammer</p>",
+            "heading": "HVAD ER MOODBLOCKS?",
+            "text": "<p>MoodBlocks er ikke bare klodser – det er dit barns følelsesmæssige legeværktøj.<br/>Gennem ansigter, teksturer og små fortællinger lærer barnet at sætte ord på det, der kan være svært at forklare. Designet til børn i alderen 4–6 år, men elsket langt bredere.</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -232,7 +232,7 @@
         "text_style": "body",
         "button_style": "secondary",
         "desktop_content_position": "middle",
-        "desktop_content_alignment": "center",
+        "desktop_content_alignment": "left",
         "image_layout": "alternate-left",
         "section_color_scheme": "",
         "row_color_scheme": "",
