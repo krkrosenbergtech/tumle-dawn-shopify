@@ -196,34 +196,10 @@
             "button_label": "",
             "button_link": ""
           }
-        },
-        "row_TXKGYe": {
-          "type": "row",
-          "settings": {
-            "image": "shopify://shop_images/Tumle-0868-Enhanced-NR.jpg",
-            "caption": "",
-            "heading": "STIMULER KREATIV LEG",
-            "text": "<p>Brug stenene på utallige måder, det åbner børns fantasi og kreativitet</p>",
-            "button_label": "",
-            "button_link": ""
-          }
-        },
-        "row_4JBG3q": {
-          "type": "row",
-          "settings": {
-            "image": "shopify://shop_images/Motorisk_Legetoj_til_Born_Traedesten_og_Tumle_Legetoj_til_1_aar.jpg",
-            "caption": "",
-            "heading": "STYRK SAMVÆRET",
-            "text": "<p>Nyd sjov og motorisk leg med TUMLE Trædesten</p>",
-            "button_label": "",
-            "button_link": ""
-          }
         }
       },
       "block_order": [
-        "row_mHjfY8",
-        "row_TXKGYe",
-        "row_4JBG3q"
+        "row_mHjfY8"
       ],
       "settings": {
         "image_height": "medium",
@@ -239,6 +215,70 @@
         "mobile_content_alignment": "center",
         "padding_top": 16,
         "padding_bottom": 0
+      }
+    },
+    "step_converzion_AX4G7E": {
+      "type": "step-converzion",
+      "blocks": {
+        "card_jCWHbY": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "1",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "VÆLG EN FØLELSE",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Barnet starter med at finde den blok, der passer til det, de føler - glad, vred, ked af det eller noget helt andet.",
+            "text_size": 15,
+            "text_color": "#444444"
+          }
+        },
+        "card_FmebkH": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "2",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "MÆRK FØLELSEN",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Hver blok har en unik overflade - ru, glat, nubret, som forbinder følelsen med kroppen og skaber ro og nærvær.",
+            "text_size": 15,
+            "text_color": "#444444"
+          }
+        },
+        "card_thaUEN": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "3",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "FORTÆL HISTORIEN",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Brug scenekort eller hverdagsfortællinger til at give følelserne liv - og skab en tryg samtale midt i legen.",
+            "text_size": 15,
+            "text_color": "#444444"
+          }
+        }
+      },
+      "block_order": [
+        "card_jCWHbY",
+        "card_FmebkH",
+        "card_thaUEN"
+      ],
+      "name": "Converzion Step",
+      "settings": {
+        "heading": "SÅDAN LEGER I MED FØLELSERNE",
+        "heading_size": 32,
+        "heading_color": "#000000",
+        "subheading": "MoodBlocks gør det nemt for børn at sætte ord på deres følelser, gennem leg, tekstur og små historier.",
+        "subheading_size": 18,
+        "subheading_color": "#444444"
       }
     },
     "1737705978ee39b19b": {
@@ -269,70 +309,6 @@
       ],
       "settings": {
         "include_margins": true
-      }
-    },
-    "step_converzion_AX4G7E": {
-      "type": "step-converzion",
-      "blocks": {
-        "card_jCWHbY": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
-            "badge": "1",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "VÆLG EN FØLELSE",
-            "title_size": 20,
-            "title_color": "#121212",
-            "text": "Barnet starter med at finde den blok, der passer til det, de føler - glad, vred, ked af det eller noget helt andet.",
-            "text_size": 15,
-            "text_color": "#444444"
-          }
-        },
-        "card_FmebkH": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
-            "badge": "1",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "MÆRK FØLELSEN",
-            "title_size": 20,
-            "title_color": "#121212",
-            "text": "Hver blok har en unik overflade - ru, glat, nubret, som forbinder følelsen med kroppen og skaber ro og nærvær.",
-            "text_size": 15,
-            "text_color": "#444444"
-          }
-        },
-        "card_thaUEN": {
-          "type": "card",
-          "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
-            "badge": "1",
-            "badge_bg": "#a57ca5",
-            "badge_color": "#ffffff",
-            "title": "FORTÆL HISTORIEN",
-            "title_size": 20,
-            "title_color": "#121212",
-            "text": "Brug scenekort eller hverdagsfortællinger til at give følelserne liv - og skab en tryg samtale midt i legen.",
-            "text_size": 15,
-            "text_color": "#444444"
-          }
-        }
-      },
-      "block_order": [
-        "card_jCWHbY",
-        "card_FmebkH",
-        "card_thaUEN"
-      ],
-      "name": "Converzion Step",
-      "settings": {
-        "heading": "SÅDAN LEGER I MED FØLELSERNE",
-        "heading_size": 32,
-        "heading_color": "#000000",
-        "subheading": "MoodBlocks gør det nemt for børn at sætte ord på deres følelser, gennem leg, tekstur og små historier.",
-        "subheading_size": 18,
-        "subheading_color": "#444444"
       }
     },
     "ss_testimonial_8_c8RG8H": {
@@ -827,8 +803,8 @@
     "main",
     "related-products",
     "multirow_C8aPPW",
-    "1737705978ee39b19b",
     "step_converzion_AX4G7E",
+    "1737705978ee39b19b",
     "ss_testimonial_8_c8RG8H",
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
