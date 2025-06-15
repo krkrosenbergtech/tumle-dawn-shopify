@@ -281,36 +281,6 @@
         "subheading_color": "#444444"
       }
     },
-    "1737705978ee39b19b": {
-      "type": "apps",
-      "blocks": {
-        "cevoid_ugc_platform_app_block_hGFgbK": {
-          "type": "shopify://apps/cevoid-ugc-platform/blocks/app-block/44625c47-58aa-469a-87b7-94b54862081d",
-          "settings": {
-            "id": "g-30w_p9cQ_01uC3OV4FX69",
-            "is_product_gallery": false,
-            "show_text": true,
-            "title": "TUMLE fra Rigtige Hjem",
-            "title_color": "#a57ca5",
-            "title_size": 24,
-            "paragraph": "",
-            "paragraph_color": "#000000",
-            "paragraph_size": 13,
-            "text_alignment": "center",
-            "text_margin": 30
-          }
-        }
-      },
-      "block_order": [
-        "cevoid_ugc_platform_app_block_hGFgbK"
-      ],
-      "custom_css": [
-        ".cevoid-section-block {padding-top: 40px;}"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
     "ss_testimonial_8_c8RG8H": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -506,6 +476,36 @@
         "content_width": 120,
         "border_thickness": 0,
         "lazy": true
+      }
+    },
+    "1737705978ee39b19b": {
+      "type": "apps",
+      "blocks": {
+        "cevoid_ugc_platform_app_block_hGFgbK": {
+          "type": "shopify://apps/cevoid-ugc-platform/blocks/app-block/44625c47-58aa-469a-87b7-94b54862081d",
+          "settings": {
+            "id": "g-30w_p9cQ_01uC3OV4FX69",
+            "is_product_gallery": false,
+            "show_text": true,
+            "title": "TUMLE fra Rigtige Hjem",
+            "title_color": "#a57ca5",
+            "title_size": 24,
+            "paragraph": "",
+            "paragraph_color": "#000000",
+            "paragraph_size": 13,
+            "text_alignment": "center",
+            "text_margin": 30
+          }
+        }
+      },
+      "block_order": [
+        "cevoid_ugc_platform_app_block_hGFgbK"
+      ],
+      "custom_css": [
+        ".cevoid-section-block {padding-top: 40px;}"
+      ],
+      "settings": {
+        "include_margins": true
       }
     },
     "multicolumn_cX97AV": {
@@ -804,8 +804,8 @@
     "related-products",
     "multirow_C8aPPW",
     "step_converzion_AX4G7E",
-    "1737705978ee39b19b",
     "ss_testimonial_8_c8RG8H",
+    "1737705978ee39b19b",
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
