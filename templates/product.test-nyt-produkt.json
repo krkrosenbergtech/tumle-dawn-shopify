@@ -271,6 +271,70 @@
         "include_margins": true
       }
     },
+    "step_converzion_AX4G7E": {
+      "type": "step-converzion",
+      "blocks": {
+        "card_jCWHbY": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "1",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Feature card",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
+          }
+        },
+        "card_FmebkH": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "1",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Feature card",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
+          }
+        },
+        "card_thaUEN": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "badge": "1",
+            "badge_bg": "#a57ca5",
+            "badge_color": "#ffffff",
+            "title": "Feature card",
+            "title_size": 20,
+            "title_color": "#121212",
+            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text_size": 16,
+            "text_color": "#444444"
+          }
+        }
+      },
+      "block_order": [
+        "card_jCWHbY",
+        "card_FmebkH",
+        "card_thaUEN"
+      ],
+      "name": "Converzion Step",
+      "settings": {
+        "heading": "SÅDAN LEGER I MED FØLELSERNE",
+        "heading_size": 32,
+        "heading_color": "#000000",
+        "subheading": "MoodBlocks gør det nemt for børn at sætte ord på deres følelser, gennem leg, tekstur og små historier.",
+        "subheading_size": 18,
+        "subheading_color": "#444444"
+      }
+    },
     "ss_testimonial_8_c8RG8H": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -764,6 +828,7 @@
     "related-products",
     "multirow_C8aPPW",
     "1737705978ee39b19b",
+    "step_converzion_AX4G7E",
     "ss_testimonial_8_c8RG8H",
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
