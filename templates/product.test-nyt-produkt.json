@@ -243,6 +243,9 @@
         "usp_Qyybaw",
         "usp_mYUYk6"
       ],
+      "custom_css": [
+        "div {margin-top: 0px;}"
+      ],
       "name": "Converzion USP",
       "settings": {
         "background_color": "#e6e6fa",
