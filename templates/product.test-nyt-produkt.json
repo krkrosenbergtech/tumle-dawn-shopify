@@ -501,6 +501,7 @@
       "block_order": [
         "cevoid_ugc_platform_app_block_hGFgbK"
       ],
+      "disabled": true,
       "custom_css": [
         ".cevoid-section-block {padding-top: 40px;}"
       ],
@@ -535,6 +536,7 @@
         "column_Hxg77d",
         "column_gndVP4"
       ],
+      "disabled": true,
       "custom_css": [
         "div {justify-content: center; text-align: center;}",
         "li {align-content: center;}"
@@ -626,6 +628,7 @@
         "image_Bk8WNY",
         "image_6Ee463"
       ],
+      "disabled": true,
       "settings": {
         "heading": "<p><strong>+5000 KUNDER ELSKER VORES PRODUKTER</strong></p>",
         "heading_custom": false,
