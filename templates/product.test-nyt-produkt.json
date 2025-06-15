@@ -281,10 +281,10 @@
             "badge": "1",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
-            "title": "Feature card",
+            "title": "VÆLG EN FØLELSE",
             "title_size": 20,
             "title_color": "#121212",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text": "Barnet starter med at finde den blok, der passer til det, de føler - glad, vred, ked af det eller noget helt andet.",
             "text_size": 16,
             "text_color": "#444444"
           }
@@ -296,10 +296,10 @@
             "badge": "1",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
-            "title": "Feature card",
+            "title": "MÆRK FØLELSEN",
             "title_size": 20,
             "title_color": "#121212",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "text": "Hver blok har en unik overflade - ru, glat, nubret, som forbinder følelsen med kroppen og skaber ro og nærvær.",
             "text_size": 16,
             "text_color": "#444444"
           }
