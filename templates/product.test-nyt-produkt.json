@@ -183,6 +183,63 @@
         "padding_bottom": 28
       }
     },
+    "usp_icon_PwmtAE": {
+      "type": "usp-icon",
+      "blocks": {
+        "usp_wtgDy4": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "LIVSTIDSGARANTI",
+            "text": "Kvalitet der holder"
+          }
+        },
+        "usp_TcmDVT": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/k.png",
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "DANSK DESIGN",
+            "text": "Æstetik og funktionelt"
+          }
+        },
+        "usp_Qyybaw": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/4.png",
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "SIKKERHED",
+            "text": "BPA-fri og EU certificeret"
+          }
+        },
+        "usp_mYUYk6": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
+            "icon_size": 72,
+            "icon_margin_bottom": 0,
+            "heading": "HURTIG LEVERING",
+            "text": "1-3 hverdage"
+          }
+        }
+      },
+      "block_order": [
+        "usp_wtgDy4",
+        "usp_TcmDVT",
+        "usp_Qyybaw",
+        "usp_mYUYk6"
+      ],
+      "name": "Converzion USP",
+      "settings": {
+        "background_color": "#e6e6fa",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
     "multirow_C8aPPW": {
       "type": "multirow",
       "blocks": {
@@ -800,68 +857,12 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
-    },
-    "usp_icon_PwmtAE": {
-      "type": "usp-icon",
-      "blocks": {
-        "usp_wtgDy4": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "LIVSTIDSGARANTI",
-            "text": "Kvalitet der holder"
-          }
-        },
-        "usp_TcmDVT": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/k.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "DANSK DESIGN",
-            "text": "Æstetik og funktionelt"
-          }
-        },
-        "usp_Qyybaw": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/4.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "SIKKERHED",
-            "text": "BPA-fri og EU certificeret"
-          }
-        },
-        "usp_mYUYk6": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
-            "icon_size": 72,
-            "icon_margin_bottom": 0,
-            "heading": "HURTIG LEVERING",
-            "text": "1-3 hverdage"
-          }
-        }
-      },
-      "block_order": [
-        "usp_wtgDy4",
-        "usp_TcmDVT",
-        "usp_Qyybaw",
-        "usp_mYUYk6"
-      ],
-      "name": "Converzion USP",
-      "settings": {
-        "background_color": "#e6e6fa",
-        "padding_top": 40,
-        "padding_bottom": 40
-      }
     }
   },
   "order": [
     "main",
     "related-products",
+    "usp_icon_PwmtAE",
     "multirow_C8aPPW",
     "step_converzion_AX4G7E",
     "ss_testimonial_8_c8RG8H",
@@ -869,7 +870,6 @@
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
-    "collapsible_content_4BYrjp",
-    "usp_icon_PwmtAE"
+    "collapsible_content_4BYrjp"
   ]
 }
