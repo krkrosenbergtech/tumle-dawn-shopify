@@ -183,16 +183,6 @@
         "padding_bottom": 28
       }
     },
-    "custom_liquid_4cQxAM": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 0
-      }
-    },
     "usp_icon_PwmtAE": {
       "type": "usp-icon",
       "blocks": {
@@ -277,10 +267,20 @@
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
         "image_layout": "alternate-left",
-        "section_color_scheme": "",
-        "row_color_scheme": "",
+        "section_color_scheme": "scheme-232af9c1-b559-44e3-aaf7-15b7b63af61d",
+        "row_color_scheme": "scheme-232af9c1-b559-44e3-aaf7-15b7b63af61d",
         "mobile_content_alignment": "center",
         "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_4cQxAM": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
+        "color_scheme": "",
+        "padding_top": 0,
         "padding_bottom": 0
       }
     },
@@ -872,9 +872,9 @@
   "order": [
     "main",
     "related-products",
-    "custom_liquid_4cQxAM",
     "usp_icon_PwmtAE",
     "multirow_C8aPPW",
+    "custom_liquid_4cQxAM",
     "step_converzion_AX4G7E",
     "ss_testimonial_8_c8RG8H",
     "1737705978ee39b19b",
