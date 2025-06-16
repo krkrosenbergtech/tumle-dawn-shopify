@@ -859,6 +859,15 @@
             "page": ""
           }
         },
+        "collapsible_row_rgptaa": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Er det sikkert at lege med?",
+            "icon": "question_mark",
+            "row_content": "<p>Ja. MoodBlocks er lavet af non-toxic materialer, har afrundede hjørner og er testet til brug for børn. Det er CE-mærket og lever op til europæiske sikkerhedsstandarder.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -892,6 +901,7 @@
         "collapsible_row_gqFKwb",
         "collapsible_row_z873jL",
         "collapsible_row_bpUJrh",
+        "collapsible_row_rgptaa",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
