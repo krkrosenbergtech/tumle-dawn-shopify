@@ -826,9 +826,18 @@
         "collapsible_row_eUKdkT": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "Hvor længe holder TUMLE TRÆDESTEN?",
+            "heading": "Hvad er MoodBlocks?",
             "icon": "question_mark",
-            "row_content": "<p>TUMLE legetøj er af høj kvalitet, så vi giver livstidsgaranti på alle vore produkter</p>",
+            "row_content": "<p>MoodBlocks er et sanseligt og pædagogisk legetøj, der hjælper børn med at sætte ord på deres følelser. Hver blok har en farve, et udtryk og en tekstur, der gør følelser konkrete gennem leg og storytelling.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gqFKwb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hvilken alder passer MoodBlocks til?",
+            "icon": "question_mark",
+            "row_content": "<p>MoodBlocks er udviklet til børn i alderen 4–6 år, hvor følelsesmæssig udvikling og empati er i rivende udvikling. Yngre og ældre børn kan dog også få glæde af produktet, især i samspil med voksne.</p>",
             "page": ""
           }
         },
@@ -862,6 +871,7 @@
       },
       "block_order": [
         "collapsible_row_eUKdkT",
+        "collapsible_row_gqFKwb",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
