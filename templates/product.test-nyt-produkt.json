@@ -877,6 +877,15 @@
             "page": ""
           }
         },
+        "collapsible_row_VECCdE": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hvordan bruger man det bedst?",
+            "icon": "question_mark",
+            "row_content": "<p>Sæt jer sammen i ro, og lad barnet vælge en blok, der passer til deres følelse. Brug scenekortet til at tale om lignende situationer, eller find selv på fortællinger. Det handler ikke om “rigtigt eller forkert”, men om at skabe et trygt rum til refleksion og nærvær.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -912,6 +921,7 @@
         "collapsible_row_bpUJrh",
         "collapsible_row_rgptaa",
         "collapsible_row_7Je4nx",
+        "collapsible_row_VECCdE",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
