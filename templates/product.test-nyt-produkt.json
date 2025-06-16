@@ -304,7 +304,7 @@
         "card_jCWHbY": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/3.jpg",
+            "image": "shopify://shop_images/5.jpg",
             "badge": "1",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
@@ -334,7 +334,7 @@
         "card_thaUEN": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/5.jpg",
+            "image": "shopify://shop_images/3.jpg",
             "badge": "3",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
