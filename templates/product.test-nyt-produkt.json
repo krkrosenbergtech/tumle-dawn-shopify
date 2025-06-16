@@ -868,6 +868,15 @@
             "page": ""
           }
         },
+        "collapsible_row_7Je4nx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hvordan adskiller det sig fra bøger eller følelskort?",
+            "icon": "question_mark",
+            "row_content": "<p>MoodBlocks er hands-on og fysisk. I stedet for blot at tale om følelser, kan barnet mærke dem og interagere med dem. Det gør det nemmere – især for børn, der har svært ved at sætte ord på følelser.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -902,6 +911,7 @@
         "collapsible_row_z873jL",
         "collapsible_row_bpUJrh",
         "collapsible_row_rgptaa",
+        "collapsible_row_7Je4nx",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
