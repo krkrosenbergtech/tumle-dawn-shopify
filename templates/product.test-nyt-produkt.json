@@ -886,6 +886,15 @@
             "page": ""
           }
         },
+        "collapsible_row_iTzqex": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Kan det bruges i børnehaver/skoler?",
+            "icon": "question_mark",
+            "row_content": "<p>Ja, MoodBlocks fungerer rigtig godt som pædagogisk redskab i institutioner og skoleforløb. De inviterer til fælles refleksion, dialog og følelsesmæssig træning i børnegrupper.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -922,6 +931,7 @@
         "collapsible_row_rgptaa",
         "collapsible_row_7Je4nx",
         "collapsible_row_VECCdE",
+        "collapsible_row_iTzqex",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
