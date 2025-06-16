@@ -850,6 +850,15 @@
             "page": ""
           }
         },
+        "collapsible_row_bpUJrh": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Er det egnet til børn med særlige behov?",
+            "icon": "question_mark",
+            "row_content": "<p>MoodBlocks er velegnet til børn med fx sensoriske udfordringer, autisme eller ADHD. De forskellige teksturer og det visuelle udtryk gør det lettere at identificere følelser uden krav om abstrakt samtale.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -882,6 +891,7 @@
         "collapsible_row_eUKdkT",
         "collapsible_row_gqFKwb",
         "collapsible_row_z873jL",
+        "collapsible_row_bpUJrh",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
