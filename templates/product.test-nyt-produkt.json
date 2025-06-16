@@ -841,6 +841,15 @@
             "page": ""
           }
         },
+        "collapsible_row_z873jL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Hjælper det virkelig børn med at tale om følelser?",
+            "icon": "question_mark",
+            "row_content": "<p>Ja. MoodBlocks er udviklet på baggrund af forskning i emotionel intelligens og sanseintegration. Ved at kombinere berøring, farver og fortællinger, aktiveres barnets naturlige evne til at genkende og udtrykke følelser på en tryg måde.</p>",
+            "page": ""
+          }
+        },
         "collapsible_row_GXpCeq": {
           "type": "collapsible_row",
           "settings": {
@@ -872,6 +881,7 @@
       "block_order": [
         "collapsible_row_eUKdkT",
         "collapsible_row_gqFKwb",
+        "collapsible_row_z873jL",
         "collapsible_row_GXpCeq",
         "collapsible_row_cBqHAb",
         "collapsible_row_anGm4w"
