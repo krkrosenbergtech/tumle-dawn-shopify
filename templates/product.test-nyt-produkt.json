@@ -115,6 +115,7 @@
         },
         "collapsible_tab_EXPbwP": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "FAQ",
             "icon": "none",
@@ -259,7 +260,7 @@
         "row_mHjfY8": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/Sanseudvikling_med_Tr_desten.jpg",
+            "image": "shopify://shop_images/4.jpg",
             "caption": "",
             "heading": "HVAD ER MOODBLOCKS?",
             "text": "<p>MoodBlocks er ikke bare klodser – det er dit barns følelsesmæssige legeværktøj.<br/>Gennem ansigter, teksturer og små fortællinger lærer barnet at sætte ord på det, der kan være svært at forklare. Designet til børn i alderen 4–6 år, men elsket langt bredere.</p>",
@@ -303,7 +304,7 @@
         "card_jCWHbY": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "image": "shopify://shop_images/3.jpg",
             "badge": "1",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
@@ -318,7 +319,7 @@
         "card_FmebkH": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "image": "shopify://shop_images/2.jpg",
             "badge": "2",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
@@ -333,7 +334,7 @@
         "card_thaUEN": {
           "type": "card",
           "settings": {
-            "image": "shopify://shop_images/3_53da43ae-72d7-4b9b-a301-0c3347bcf76d.png",
+            "image": "shopify://shop_images/5.jpg",
             "badge": "3",
             "badge_bg": "#a57ca5",
             "badge_color": "#ffffff",
