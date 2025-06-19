@@ -1006,6 +1006,10 @@ a.product__text {
   }
 }
 
+.slider-button {
+  display: none !important;
+}
+
 .thumbnail {
   position: absolute;
   top: 0;
@@ -1474,5 +1478,11 @@ a.product__text {
 
   .recipient-form > input[type='checkbox']:checked + label .icon-checkmark {
     border: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .thumbnail-slider .thumbnail-list.slider {
+    margin-left: 4vw !important;
   }
 }
