@@ -3581,7 +3581,7 @@ details-disclosure > details {
   display: inline-flex;
   align-items: center;
   background-color: #A57CA5;
-  color: #white;
+  color: white;
   padding: 6px 12px;
   font-size: 12px;
   font-weight: 600;
