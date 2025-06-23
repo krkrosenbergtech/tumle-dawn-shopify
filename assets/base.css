@@ -3567,9 +3567,6 @@ details-disclosure > details {
   }
 }
 
-.product-image-wrapper {
-  position: relative;
-  overflow: hidden;
 
 .product-badges-wrapper {
   position: absolute;
