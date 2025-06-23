@@ -3612,10 +3612,10 @@ details-disclosure > details {
 .badge-icon {
   width: 16px;
   height: 16px;
-  object-fit: contain;
   display: inline-block;
   vertical-align: middle;
-   margin: 0; 
   line-height: 1;
+  margin: 0;
+  padding: 0;
 }
 
