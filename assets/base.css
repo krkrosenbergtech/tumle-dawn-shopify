@@ -3590,6 +3590,8 @@ details-disclosure > details {
   box-shadow: 0 2px 4px rgba(0,0,0,0.15);
   white-space: nowrap;
   gap: 6px;
+   width: fit-content; 
+  max-width: none;
 }
 
 .badge-2 {
