@@ -3578,7 +3578,7 @@ details-disclosure > details {
 }
 
 .product-badge {
-  display: inline-block;
+  display: inline-flex;
   align-items: center;
   background-color: white;
   color: #1a1a1a;
@@ -3586,36 +3586,31 @@ details-disclosure > details {
   font-size: 12px;
   font-weight: 600;
   border-radius: 6px;
-  white-space: nowrap;
-  max-width: max-content;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
   border: 2px solid #A57CA5;
-    z-index: 999;
-   gap: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+  white-space: nowrap;
+  gap: 6px;
 }
 
-.badge-1 {
-  background-color: #A57CA5;
-  color: white;
-  border: 2px solid #ffffff;
-    z-index: 999;
+.badge-2 {
+  border: 2px solid #A57CA5;
+  background-color: white;
+  color: #1a1a1a;
 }
 
 .badge-inner {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 6px;
-    line-height: 1;
 }
-
 
 .badge-icon {
   width: 16px;
   height: 16px;
-  display: inline-block;
-  vertical-align: middle;
-  line-height: 1;
-  margin: 0;
-  padding: 0;
+  display: block;
 }
+
+
+
+
 
