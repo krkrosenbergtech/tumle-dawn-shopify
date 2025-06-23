@@ -3578,6 +3578,7 @@ details-disclosure > details {
 }
 
 .product-badge {
+  display: inline-block;
   display: flex;
   align-items: center;
   background-color: white;
