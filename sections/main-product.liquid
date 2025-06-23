@@ -127,7 +127,32 @@
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
-      <div class="grid__item product__media-wrapper">
+
+
+
+      
+<div class="grid__item product__media-wrapper" style="position: relative;">
+
+  <!-- BADGES START -->
+  <div class="product-badges-wrapper" style="position:absolute;top:10px;left:10px;z-index:10;">
+    {% if product.metafields.custom.badge_1 != blank %}
+      <div class="product-badge badge-1">
+        {{ product.metafields.custom.badge_1 }}
+      </div>
+    {% endif %}
+
+    {% if product.metafields.custom.badge_2 != blank %}
+      <div class="product-badge badge-2">
+        {% if product.metafields.custom.badge_2_icon %}
+          <img src="{{ product.metafields.custom.badge_2_icon | image_url: width: 32 }}" alt="" class="badge-icon" />
+        {% endif %}
+        <span>{{ product.metafields.custom.badge_2 }}</span>
+      </div>
+    {% endif %}
+  </div>
+  <!-- BADGES END -->
+
+  
         {% render 'product-media-gallery', variant_images: variant_images %}
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
