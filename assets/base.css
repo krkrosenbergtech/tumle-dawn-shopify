@@ -3591,6 +3591,7 @@ details-disclosure > details {
   box-shadow: 0 2px 4px rgba(0,0,0,0.15);
   border: 2px solid #A57CA5;
     z-index: 999;
+   gap: 6px;
 }
 
 .badge-1 {
@@ -3614,5 +3615,7 @@ details-disclosure > details {
   object-fit: contain;
   display: inline-block;
   vertical-align: middle;
+   margin: 0; 
+  line-height: 1;
 }
 
