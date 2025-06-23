@@ -3580,19 +3580,19 @@ details-disclosure > details {
 .product-badge {
   display: flex;
   align-items: center;
-  background-color: #A57CA5;
+  background-color: white;
   color: #1a1a1a;
   padding: 6px 12px;
   font-size: 12px;
   font-weight: 600;
   border-radius: 6px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 4px #A57CA5;
   border: 2px solid #007a5e;
     z-index: 999;
 }
 
 .badge-1 {
-  background-color: #007a5e;
+  background-color: #A57CA5;
   color: white;
   border: 2px solid #ffffff;
     z-index: 999;
