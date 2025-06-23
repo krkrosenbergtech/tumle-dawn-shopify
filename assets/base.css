@@ -3591,7 +3591,12 @@ details-disclosure > details {
     z-index: 999;
 }
 
-
+.badge-1 {
+  background-color: #007a5e;
+  color: white;
+  border: 2px solid #ffffff;
+    z-index: 999;
+}
 
 .badge-icon {
   width: 20px;
