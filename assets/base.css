@@ -3580,7 +3580,7 @@ details-disclosure > details {
 .product-badge {
   display: flex;
   align-items: center;
-  background-color: white;
+  background-color: #A57CA5;
   color: #1a1a1a;
   padding: 6px 12px;
   font-size: 12px;
