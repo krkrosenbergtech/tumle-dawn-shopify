@@ -3600,9 +3600,15 @@ details-disclosure > details {
     z-index: 999;
 }
 
+.badge-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
 .badge-icon {
-  width: 20px;
-  height: 20px;
-  margin-right: 6px;
-    z-index: 999;
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
 }
