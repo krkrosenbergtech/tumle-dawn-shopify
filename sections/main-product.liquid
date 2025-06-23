@@ -141,14 +141,16 @@
       </div>
     {% endif %}
 
-    {% if product.metafields.custom.badge_2 != blank %}
-      <div class="product-badge badge-2">
-        {% if product.metafields.custom.badge_2_icon %}
-          <img src="{{ product.metafields.custom.badge_2_icon | image_url: width: 32 }}" alt="" class="badge-icon" />
-        {% endif %}
-        <span>{{ product.metafields.custom.badge_2 }}</span>
-      </div>
-    {% endif %}
+{% if product.metafields.custom.badge_2 != blank %}
+  <div class="product-badge badge-2">
+    <span class="badge-inner">
+      {% if product.metafields.custom.badge_2_icon %}
+        <img src="{{ product.metafields.custom.badge_2_icon | image_url: width: 20 }}" alt="" class="badge-icon" />
+      {% endif %}
+      <span>{{ product.metafields.custom.badge_2 }}</span>
+    </span>
+  </div>
+{% endif %}
   </div>
   <!-- BADGES END -->
 
