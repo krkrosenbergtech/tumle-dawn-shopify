@@ -3604,6 +3604,7 @@ details-disclosure > details {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+    line-height: 1;
 }
 
 
@@ -3611,4 +3612,7 @@ details-disclosure > details {
   width: 16px;
   height: 16px;
   object-fit: contain;
+  display: inline-block;
+  vertical-align: middle;
 }
+
