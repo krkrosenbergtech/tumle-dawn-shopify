@@ -51,6 +51,36 @@
   aria-label="{{ 'products.product.media.gallery_viewer' | t }}"
   data-desktop-layout="{{ section.settings.gallery_layout }}"
 >
+
+
+<div class="grid__item product__media-wrapper" style="position: relative;">
+
+  <!-- BADGES START -->
+  <div class="product-badges-wrapper" style="position:absolute;top:10px;left:10px;z-index:10;">
+    {% if product.metafields.custom.badge_1 != blank %}
+      <div class="product-badge badge-1">
+        {{ product.metafields.custom.badge_1 }}
+      </div>
+    {% endif %}
+
+{% if product.metafields.custom.badge_2 != blank %}
+  <div class="product-badge badge-2">
+    <span class="badge-inner">
+      {% if product.metafields.custom.badge_2_icon %}
+        <img src="{{ product.metafields.custom.badge_2_icon | image_url: width: 20 }}" alt="" class="badge-icon" />
+      {% endif %}
+      <span class="badge-text">{{ product.metafields.custom.badge_2 }}</span>
+    </span>
+  </div>
+{% endif %}
+
+  </div>
+  <!-- BADGES END -->
+
+
+
+
+  
   <div id="GalleryStatus-{{ section.id }}" class="visually-hidden" role="status"></div>
   <slider-component id="GalleryViewer-{{ section.id }}" class="slider-mobile-gutter">
     <a class="skip-to-content-link button visually-hidden quick-add-hidden" href="#ProductInfo-{{ section.id }}">
