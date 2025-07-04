@@ -1,18 +1,4 @@
-<section class="custom-section12" style="background-color: {{ section.settings.top_background_color }};">
-  <div class="custom-container12">
-    <p class="custom-text12" style="color: {{ section.settings.top_text_color }}; font-size: {{ section.settings.top_text_size_desktop }}px;">
-      {{ section.settings.top_text }}
-    </p>
-    {% if section.settings.top_image != blank %}
-      <img 
-        class="custom-image12"
-        src="{{ section.settings.top_image | image_url }}" 
-        alt="Top Image"
-        style="width: {{ section.settings.top_image_width }}px;"
-      >
-    {% endif %}
-  </div>
-</section>
+
 
 {% assign usp_count = section.blocks.size %}
 
