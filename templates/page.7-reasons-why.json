@@ -51,6 +51,9 @@
         "text_FBh8zK",
         "buttons_kYgeh3"
       ],
+      "custom_css": [
+        "@media screen and (max-width: 899px) {div {display: none !important; }}"
+      ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/ELSKET_AF_1.000_BORN-2.jpg",
