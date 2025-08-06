@@ -407,6 +407,12 @@
             "custom_liquid": "<h3>🎁 Gratis gaver med i din ordre</h3>"
           }
         },
+        "custom_liquid_nTV3wH": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<h1>🎁 Gratis gaver med i din ordre</h1>"
+          }
+        },
         "title_NUakqF": {
           "type": "title",
           "settings": {
@@ -450,6 +456,7 @@
       },
       "block_order": [
         "custom_liquid_a4QcXp",
+        "custom_liquid_nTV3wH",
         "title_NUakqF",
         "price_iK9VLN",
         "text_P9NwJk",
