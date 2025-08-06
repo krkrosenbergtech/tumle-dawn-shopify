@@ -183,6 +183,123 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "image_with_text_rkPWpq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_H8eEck": {
+          "type": "heading",
+          "settings": {
+            "heading": "5. Fra sofa til aktivitet på under ét minut",
+            "heading_size": "h2"
+          }
+        },
+        "text_HHdXHb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mange forældre elsker, hvor hurtigt Tumle aktiverer børn. Det kræver ingen opsætning, ingen instruktioner – bare læg stenene ud, drej spinneren, og legen går i gang. Det er fysisk aktivitet gjort nemt og sjovt.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_H8eEck",
+        "text_HHdXHb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_6p6aYD": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_JcbgCf": {
+          "type": "heading",
+          "settings": {
+            "heading": "6. Gratis gaver der forstærker legen og oplevelsen",
+            "heading_size": "h2"
+          }
+        },
+        "text_fd6K8q": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Når du køber et sæt Tumle trædesten lige nu, får du vores eksklusive farve-spinner og opbevaringspose med gratis. Spinneren gør legen interaktiv og uforudsigelig – og posen gør det let at rydde op og tage Tumle med til bedsteforældre, legeaftaler eller ferier.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JcbgCf",
+        "text_fd6K8q"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_xqypnm": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ttFftL": {
+          "type": "heading",
+          "settings": {
+            "heading": "7. Mere bevægelse, mindre rod – designet til hverdagen",
+            "heading_size": "h2"
+          }
+        },
+        "text_bVK9Qr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tumle Sten er skridsikre, stabile og nemme at stable efter brug. De fylder minimalt og er lavet i slidstærkt, børnesikkert materiale. Og med livstidsgaranti og CE-certificering får du ro i maven.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ttFftL",
+        "text_bVK9Qr"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -191,6 +308,9 @@
     "image_with_text_nUK49W",
     "image_with_text_H8wEF8",
     "image_with_text_f8d3NE",
-    "image_with_text_WMjYQT"
+    "image_with_text_WMjYQT",
+    "image_with_text_rkPWpq",
+    "image_with_text_6p6aYD",
+    "image_with_text_xqypnm"
   ]
 }
