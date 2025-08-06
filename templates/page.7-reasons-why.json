@@ -69,6 +69,58 @@
         "show_text_below": true
       }
     },
+    "image_banner_AYpCmc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_gg6DT3": {
+          "type": "heading",
+          "settings": {
+            "heading": "7 GRUNDE TIL AT DANSKE FORÆLDRE ELSKER TRÆDESTENEN FRA TUMLE",
+            "heading_size": "h1"
+          }
+        },
+        "text_GxRbmC": {
+          "type": "text",
+          "settings": {
+            "text": "Tumle Sten forvandler almindelig leg til motorisk udvikling, sanseleg og læring – alt imens dine børn har det sjovt. Her er hvorfor tusindvis af forældre siger, det er deres bedste køb i 2025.",
+            "text_style": "body"
+          }
+        },
+        "buttons_qUQPxr": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "FÅ DIT SÆT + GRATIS GAVER",
+            "button_link_1": "shopify://products/stepping-stones-for-kids",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_gg6DT3",
+        "text_GxRbmC",
+        "buttons_qUQPxr"
+      ],
+      "custom_css": [
+        "@media screen and (min-width: 900px) {div {display: none !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Design_uden_navn-162.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
     "image_with_text_nUK49W": {
       "type": "image-with-text",
       "blocks": {
@@ -346,6 +398,7 @@
   "order": [
     "main",
     "image_banner_xQQccY",
+    "image_banner_AYpCmc",
     "image_with_text_nUK49W",
     "image_with_text_H8wEF8",
     "image_with_text_f8d3NE",
