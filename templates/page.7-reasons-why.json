@@ -16,9 +16,61 @@
         "padding_top": 28,
         "padding_bottom": 28
       }
+    },
+    "content_header_converzion_6VAVQz": {
+      "type": "content-header-converzion",
+      "name": "Content Header Converzion",
+      "settings": {
+        "heading": "Albany Park Furniture Review: Is this Vegan Leather Sectional the Best Sofa of 2022?",
+        "subheading": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "author_name": "Anonymous",
+        "updated_at": "March 17, 2022",
+        "read_time": "5 min read"
+      }
+    },
+    "image_with_text_nUK49W": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LdkCXb": {
+          "type": "heading",
+          "settings": {
+            "heading": "Gør motorisk udvikling til en leg (bogstaveligt talt)",
+            "heading_size": "h2"
+          }
+        },
+        "text_7fDk7G": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Børn i 2–6-årsalderen har brug for at styrke deres balance, koordination og kropsbevidsthed – men det sker ikke af sig selv. Tumle Sten skaber en tryg og sjov ramme, hvor børn leger sig til stærkere motorik, uden at de opdager, at de faktisk “træner”.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LdkCXb",
+        "text_7fDk7G"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "content_header_converzion_6VAVQz",
+    "image_with_text_nUK49W"
   ]
 }
