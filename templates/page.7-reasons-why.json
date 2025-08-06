@@ -423,19 +423,21 @@
         "feature_Q8B6GG": {
           "type": "feature",
           "settings": {
-            "icon": "shopify://shop_images/Group_106.png",
+            "icon": "shopify://shop_images/Design_uden_navn-28.png",
             "text": "Example feature text"
           }
         },
-        "feature_KRGn3R": {
+        "feature_PrFmRj": {
           "type": "feature",
           "settings": {
+            "icon": "shopify://shop_images/Design_uden_navn-28.png",
             "text": "Example feature text"
           }
         },
-        "feature_dkFqEL": {
+        "feature_H99dkC": {
           "type": "feature",
           "settings": {
+            "icon": "shopify://shop_images/Design_uden_navn-28.png",
             "text": "Example feature text"
           }
         },
@@ -454,8 +456,8 @@
         "custom_liquid_nTV3wH",
         "text_P9NwJk",
         "feature_Q8B6GG",
-        "feature_KRGn3R",
-        "feature_dkFqEL",
+        "feature_PrFmRj",
+        "feature_H99dkC",
         "custom_button_aNFWYF"
       ],
       "custom_css": [
