@@ -431,24 +431,16 @@
             "icon_3": "truck",
             "heading_3": "Overskrift"
           }
-        },
-        "variant_picker_nEbjp6": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
         }
       },
       "block_order": [
         "custom_liquid_a4QcXp",
         "custom_liquid_nTV3wH",
         "text_P9NwJk",
-        "icon_with_text_jKDQdq",
-        "variant_picker_nEbjp6"
+        "icon_with_text_jKDQdq"
       ],
       "custom_css": [
-        ".product__tax.caption.rte,.link.product__view-details.animate-arrow, .slider-counter.caption {display: none;}",
+        ".product__tax.caption.rte,.link.product__view-details.animate-arrow,.slider-counter.caption {display: none;}",
         "p {text-align: center; color: #333333;}"
       ],
       "name": "t:sections.featured-product.presets.name",
