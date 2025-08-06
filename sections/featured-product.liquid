@@ -115,6 +115,16 @@
                   >
                     {{- block.settings.text -}}
                   </p>
+
+                  {%- when 'feature' -%} 
+              <div class="feature-item" {{ block.shopify_attributes }}>
+                    {% if block.settings.icon %}
+                      <img src="{{ block.settings.icon | image_url: width: 40, height: 40 }}" alt="Feature Icon" width="24" height="24" />
+                    {% endif %}
+                    <span>{{ block.settings.text }}</span>
+                  </div>
+
+
                   {%- when 'custom_button' -%}
   <div class="product__custom-button" {{ block.shopify_attributes }}>
     <a
@@ -543,6 +553,23 @@
           ],
           "default": "body",
           "label": "t:sections.featured-product.blocks.text.settings.text_style.label"
+        }
+      ]
+    },
+     {
+      "type": "feature",
+      "name": "Feature Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Example feature text"
         }
       ]
     },
