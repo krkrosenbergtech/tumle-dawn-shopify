@@ -144,6 +144,7 @@
       "custom_css": [
         "h1 {font-size: 28px;}",
         ".product__tax.caption.rte {display: none;}",
+        ".product-form__buttons{max-width: 100%;}",
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
         "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}"
