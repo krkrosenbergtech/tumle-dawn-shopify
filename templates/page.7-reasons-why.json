@@ -449,6 +449,12 @@
             "open_in_new_tab": false,
             "button_style": "primary"
           }
+        },
+        "custom_liquid_WJi8iD": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<style>\n.footer1-section {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  margin-top: 0px;\n}\n.payment-icons1 {\n  list-style-type: none;\n  display: flex;\n  gap: 12px;\n  padding: 0;\n  margin: 0px 0 0px 0;\n  justify-content: center;\n}\n.icon--payment1 {\n  display: inline-block;\n  transform: scale(1);\n  margin-left: -4px !important;\n}\n.trustpilot-logo img {\n  max-width: 120px;\n  display: block;\n  margin: 0 auto;\n}\n.viabill-logo {\n  display: inline-block;\n  margin-left: -4px !important;\n  width: 38px;\n  height: 24px;\n}\n@media screen and (max-width: 900px) {\n  .footer1-section {\n    margin-top: -18px;\n  }\n}\n</style>\n\n<div class=\"footer1-section\">\n  <ul class=\"inline-list payment-icons1\">\n    {% assign enabled_payment_types = 'mobilepay,visa,dankort,master,apple_pay, klarna' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n      <li class=\"icon--payment1\">\n        {{ type | payment_type_svg_tag }}\n      </li>\n    {% endfor %}\n  </ul>\n</div>"
+          }
         }
       },
       "block_order": [
@@ -458,10 +464,11 @@
         "feature_Q8B6GG",
         "feature_PrFmRj",
         "feature_H99dkC",
-        "custom_button_aNFWYF"
+        "custom_button_aNFWYF",
+        "custom_liquid_WJi8iD"
       ],
       "custom_css": [
-        "p {text-align: center; color: #333333;}",
+        "p {text-align: center; color: #333333; margin-bottom: 12px;}",
         "li {margin: 0px;}",
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 45%;}",
         ".product.grid {gap: 60px;}",
