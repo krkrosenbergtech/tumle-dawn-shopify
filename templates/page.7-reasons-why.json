@@ -438,10 +438,6 @@
             "picker_type": "button",
             "swatch_shape": "circle"
           }
-        },
-        "quantity_selector_a84hpa": {
-          "type": "quantity_selector",
-          "settings": {}
         }
       },
       "block_order": [
@@ -449,8 +445,7 @@
         "custom_liquid_nTV3wH",
         "text_P9NwJk",
         "icon_with_text_jKDQdq",
-        "variant_picker_nEbjp6",
-        "quantity_selector_a84hpa"
+        "variant_picker_nEbjp6"
       ],
       "custom_css": [
         ".h1 {font-size: 28px;}",
