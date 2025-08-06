@@ -1,0 +1,243 @@
+{% assign section_id = section.id %}
+
+<div class="tumle-presell-box section-{{ section_id }}">
+  <div class="tumle-presell-box__container">
+    <div class="tumle-presell-box__image">
+      {% if section.settings.image %}
+        <img src="{{ section.settings.image | image_url: width: 800 }}" alt="Buy box image" loading="lazy">
+      {% else %}
+        <div class="tumle-presell-box__image--placeholder">Upload billede i Theme Editor</div>
+      {% endif %}
+    </div>
+    <div class="tumle-presell-box__content">
+      <h2 class="tumle-presell-box__headline">{{ section.settings.headline }}</h2>
+      <p class="tumle-presell-box__subtext">{{ section.settings.subtext }}</p>
+
+      <div class="tumle-presell-box__bullets">
+        {% for block in section.blocks %}
+          {% if block.type == 'trust_bullet' %}
+            <div class="tumle-presell-box__bullet">
+              {% if block.settings.icon %}
+                <img src="{{ block.settings.icon | image_url: width: 64 }}" alt="Icon" loading="lazy">
+              {% endif %}
+              <span>{{ block.settings.label }}</span>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      {% if section.settings.enable_timer and section.settings.timer_deadline != blank %}
+        <div class="tumle-presell-box__timer" data-deadline="{{ section.settings.timer_deadline }}"></div>
+      {% endif %}
+
+      {% if section.settings.cta_label != blank and section.settings.cta_link != blank %}
+        <a href="{{ section.settings.cta_link }}" class="tumle-presell-box__cta">
+          {{ section.settings.cta_label }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Pre-sell Buy Box",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Venstre billede"
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "label": "Overskrift",
+      "default": "Prøv vores bestseller i dag"
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Undertekst",
+      "default": "Få fordelene ved vores naturlige kosttilskud – uden risiko."
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Knaptekst",
+      "default": "Se tilbud"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Knaplink"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_timer",
+      "label": "Vis nedtælling",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "timer_deadline",
+      "label": "Deadline (YYYY-MM-DDTHH:MM:SS)",
+      "info": "Angiv ISO-format: f.eks. 2025-12-31T23:59:59"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "trust_bullet",
+      "name": "Trust bullet",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Ikon"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Tekst",
+          "default": "Fri fragt"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "Pre-sell Buy Box",
+      "category": "Call to action"
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+  .tumle-presell-box {
+    background: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding: 2rem 1rem;
+  }
+
+  .tumle-presell-box__container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  @media screen and (min-width: 768px) {
+    .tumle-presell-box__container {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+
+  .tumle-presell-box__image {
+    flex: 1;
+    text-align: center;
+  }
+
+  .tumle-presell-box__image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .tumle-presell-box__image--placeholder {
+    background: #f3f3f3;
+    color: #999;
+    padding: 2rem;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+  }
+
+  .tumle-presell-box__content {
+    flex: 1;
+  }
+
+  .tumle-presell-box__headline {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 0.5rem;
+  }
+
+  .tumle-presell-box__subtext {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+
+  .tumle-presell-box__bullets {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tumle-presell-box__bullet {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 500;
+    color: #003366;
+  }
+
+  .tumle-presell-box__bullet img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .tumle-presell-box__cta {
+    display: inline-block;
+    background-color: #ff6a00;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+
+  .tumle-presell-box__cta:hover {
+    background-color: #e65c00;
+  }
+
+  .tumle-presell-box__timer {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: #ff6a00;
+    margin-bottom: 1rem;
+  }
+</style>
+
+<script defer>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.tumle-presell-box__timer').forEach(function (timerEl) {
+      const deadline = new Date(timerEl.dataset.deadline).getTime();
+
+      function updateTimer() {
+        const now = new Date().getTime();
+        const distance = deadline - now;
+
+        if (distance < 0) {
+          timerEl.innerHTML = 'Tilbud udløbet';
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        timerEl.innerHTML = `Tilbud slutter om ${days}d ${hours}t ${minutes}m ${seconds}s`;
+      }
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    });
+  });
+</script>
