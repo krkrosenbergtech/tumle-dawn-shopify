@@ -82,7 +82,7 @@
         "text_GxRbmC": {
           "type": "text",
           "settings": {
-            "text": "Tumle Sten forvandler almindelig leg til motorisk udvikling, sanseleg og læring – alt imens dine børn har det sjovt. Her er hvorfor tusindvis af forældre siger, det er deres bedste køb i 2025.",
+            "text": "Tumle trædesten forvandler almindelig leg til motorisk udvikling, sanseleg og læring – alt imens dine børn har det sjovt. Her er hvorfor tusindvis af forældre siger, det er deres bedste køb i 2025.",
             "text_style": "body"
           }
         },
@@ -104,7 +104,7 @@
         "buttons_qUQPxr"
       ],
       "custom_css": [
-        ".banner__content {align-items: flex-start; justify-content: flex-start; }",
+        ".banner__content {align-items: flex-start; justify-content: flex-start;}",
         "@media screen and (min-width: 900px) {div {display: none !important; }}"
       ],
       "name": "t:sections.image-banner.presets.name",
