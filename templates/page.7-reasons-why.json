@@ -24,7 +24,7 @@
           "type": "heading",
           "settings": {
             "heading": "7 GRUNDE TIL AT DANSKE FORÆLDRE ELSKER TRÆDESTENEN FRA TUMLE",
-            "heading_size": "h2"
+            "heading_size": "h1"
           }
         },
         "text_FBh8zK": {
@@ -53,12 +53,13 @@
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
+        "image": "shopify://shop_images/ELSKET_AF_1.000_BORN-2.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
-        "desktop_content_position": "top-left",
+        "desktop_content_position": "middle-left",
         "show_text_box": false,
         "desktop_content_alignment": "left",
-        "color_scheme": "",
+        "color_scheme": "scheme-3",
         "image_behavior": "none",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": true,
