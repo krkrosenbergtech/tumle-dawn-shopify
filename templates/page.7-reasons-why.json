@@ -404,13 +404,13 @@
         "custom_liquid_a4QcXp": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<h3>🎁 GRATIS GAVER MED I DAG</h3>"
+            "custom_liquid": "<h3>🎁 GRATIS GAVER MED I DAG</h3>\n\n<style>\nh3 {\n  font-size: 14px;\n  text-align: center;\n}\n</style>"
           }
         },
         "custom_liquid_nTV3wH": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<h1>SPAR OP TIL 350 KR – KUN I DAG!</h1>\n\n<style>\nh1 {\n  font-size: 28px;\n}\n</style>"
+            "custom_liquid": "<h1>SPAR OP TIL 350 KR – KUN I DAG!</h1>\n\n<style>\nh1 {\n  font-size: 28px;\n  text-align: center;\n}\n</style>"
           }
         },
         "text_P9NwJk": {
