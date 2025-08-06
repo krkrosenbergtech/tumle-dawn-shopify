@@ -106,12 +106,13 @@
       ],
       "custom_css": [
         ".banner__content {align-items: flex-start; justify-content: flex-start;}",
+        ".h1 {font-size: 24px;}",
         "p {color: #ffffff;}",
         "@media screen and (min-width: 900px) {div {display: none !important; }}"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify://shop_images/Design_uden_navn-162.jpg",
+        "image": "shopify://shop_images/Design_uden_navn-163.jpg",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "desktop_content_position": "top-center",
