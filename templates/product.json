@@ -40,11 +40,11 @@
             "text_style": "body"
           }
         },
-        "feature_RgNfjz": {
+        "feature_DBr33V": {
           "type": "feature",
           "settings": {
             "icon": "shopify://shop_images/Design_uden_navn-28.png",
-            "text": "Farvel til fald"
+            "text": "Børn i alderen 0-6 år"
           }
         },
         "feature_FtrMnw": {
@@ -59,13 +59,6 @@
           "settings": {
             "icon": "shopify://shop_images/Design_uden_navn-28.png",
             "text": "PBA-fri og CE-mærket"
-          }
-        },
-        "feature_DBr33V": {
-          "type": "feature",
-          "settings": {
-            "icon": "shopify://shop_images/Design_uden_navn-28.png",
-            "text": "Børn i alderen 0-6 år"
           }
         },
         "buy_buttons": {
@@ -87,7 +80,7 @@
           "type": "feature",
           "settings": {
             "icon": "shopify://shop_images/3.png",
-            "text": "Levering 1-3 dage"
+            "text": "GRATIS levering 1-3 dage"
           }
         },
         "feature_Vr9y4j": {
@@ -101,7 +94,7 @@
           "type": "feature",
           "settings": {
             "icon": "shopify://shop_images/Group_106.png",
-            "text": "Gratis returnering"
+            "text": "GRATIS returnering"
           }
         },
         "custom_liquid_E6dpKm": {
@@ -150,10 +143,9 @@
         "price",
         "custom_liquid_jwJ7BW",
         "text_DJtgMk",
-        "feature_RgNfjz",
+        "feature_DBr33V",
         "feature_FtrMnw",
         "feature_wE774N",
-        "feature_DBr33V",
         "buy_buttons",
         "feature_iGgCir",
         "feature_UHqzWj",
