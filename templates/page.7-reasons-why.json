@@ -404,29 +404,19 @@
         "custom_liquid_a4QcXp": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<h3>🎁 Gratis gaver med i din ordre</h3>"
+            "custom_liquid": "<h3>🎁 GRATIS GAVER MED I DAG</h3>"
           }
         },
         "custom_liquid_nTV3wH": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<h1>🎁 Gratis gaver med i din ordre</h1>"
+            "custom_liquid": "<h1>SPAR OP TIL 350 KR – KUN I DAG!</h1>"
           }
-        },
-        "title_NUakqF": {
-          "type": "title",
-          "settings": {
-            "heading_size": "h1"
-          }
-        },
-        "price_iK9VLN": {
-          "type": "price",
-          "settings": {}
         },
         "text_P9NwJk": {
           "type": "text",
           "settings": {
-            "text": "Tekstblok",
+            "text": "Lige nu får du et komplet Tumle-sæt med 5 farverige trædesten – inkl. GRATIS Tumle Spinner og opbevaringspose.",
             "text_style": "body"
           }
         },
@@ -457,8 +447,6 @@
       "block_order": [
         "custom_liquid_a4QcXp",
         "custom_liquid_nTV3wH",
-        "title_NUakqF",
-        "price_iK9VLN",
         "text_P9NwJk",
         "icon_with_text_jKDQdq",
         "variant_picker_nEbjp6",
