@@ -102,6 +102,16 @@
                   >
                     {{- block.settings.text -}}
                   </p>
+                  {%- when 'custom_button' -%}
+  <div class="product__custom-button" {{ block.shopify_attributes }}>
+    <a
+      href="{{ block.settings.button_link | escape }}"
+      class="button{% if block.settings.button_style == 'secondary' %} button--secondary{% endif %}"
+      {% if block.settings.open_in_new_tab %}target="_blank" rel="noopener noreferrer"{% endif %}
+    >
+      {{ block.settings.button_text | escape }}
+    </a>
+  </div>
                 {%- when 'title' -%}
                   <h2 class="product__title {{ block.settings.heading_size }}" {{ block.shopify_attributes }}>
                     {%- if product.title != blank -%}
@@ -523,6 +533,46 @@
         }
       ]
     },
+    {
+  "type": "custom_button",
+  "name": "Custom Button",
+  "settings": [
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Learn more"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "open_in_new_tab",
+      "label": "Open link in new tab",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "Button style",
+      "options": [
+        {
+          "value": "primary",
+          "label": "Primary"
+        },
+        {
+          "value": "secondary",
+          "label": "Secondary"
+        }
+      ],
+      "default": "secondary"
+    }
+  ]
+}
+,
     {
       "type": "title",
       "name": "t:sections.featured-product.blocks.title.name",
