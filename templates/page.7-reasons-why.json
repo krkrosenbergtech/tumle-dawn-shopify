@@ -401,13 +401,6 @@
     "featured_product_4HnGcE": {
       "type": "featured-product",
       "blocks": {
-        "text_jVJfY6": {
-          "type": "text",
-          "settings": {
-            "text": "{{ section.settings.product.vendor }}",
-            "text_style": "uppercase"
-          }
-        },
         "title_NUakqF": {
           "type": "title",
           "settings": {
@@ -428,29 +421,13 @@
         "quantity_selector_a84hpa": {
           "type": "quantity_selector",
           "settings": {}
-        },
-        "buy_buttons_iKhrJF": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
-        },
-        "share_cfWmYB": {
-          "type": "share",
-          "settings": {
-            "share_label": "Del"
-          }
         }
       },
       "block_order": [
-        "text_jVJfY6",
         "title_NUakqF",
         "price_iK9VLN",
         "variant_picker_nEbjp6",
-        "quantity_selector_a84hpa",
-        "buy_buttons_iKhrJF",
-        "share_cfWmYB"
+        "quantity_selector_a84hpa"
       ],
       "name": "t:sections.featured-product.presets.name",
       "settings": {
