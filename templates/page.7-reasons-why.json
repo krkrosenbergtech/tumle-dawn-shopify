@@ -450,11 +450,11 @@
         "custom_button_aNFWYF"
       ],
       "custom_css": [
-        ".product__tax.caption.rte,.link.product__view-details.animate-arrow,.slider-counter.caption {display: none;}",
         "p {text-align: center; color: #333333;}",
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 45%;}",
         ".product.grid {gap: 60px;}",
-        ".grid__item.product__media-wrapper {max-width: 50%;}"
+        ".grid__item.product__media-wrapper {max-width: 50%;}",
+        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
       ],
       "name": "t:sections.featured-product.presets.name",
       "settings": {
