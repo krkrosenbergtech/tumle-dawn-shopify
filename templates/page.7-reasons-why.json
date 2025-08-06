@@ -1,0 +1,413 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_xQQccY": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_N3eXLt": {
+          "type": "heading",
+          "settings": {
+            "heading": "7 GRUNDE TIL AT DANSKE FORÆLDRE ELSKER TRÆDESTENEN FRA TUMLE",
+            "heading_size": "h1"
+          }
+        },
+        "text_FBh8zK": {
+          "type": "text",
+          "settings": {
+            "text": "Tumle Sten forvandler almindelig leg til motorisk udvikling, sanseleg og læring – alt imens dine børn har det sjovt. Her er hvorfor tusindvis af forældre siger, det er deres bedste køb i 2025.",
+            "text_style": "body"
+          }
+        },
+        "buttons_kYgeh3": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "FÅ DIT SÆT + GRATIS GAVER",
+            "button_link_1": "shopify://products/stepping-stones-for-kids",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_N3eXLt",
+        "text_FBh8zK",
+        "buttons_kYgeh3"
+      ],
+      "custom_css": [
+        "@media screen and (max-width: 899px) {div {display: none !important; }}",
+        "p {color: #ffffff;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ELSKET_AF_1.000_BORN-2.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_AYpCmc": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_gg6DT3": {
+          "type": "heading",
+          "settings": {
+            "heading": "7 GRUNDE TIL AT DANSKE FORÆLDRE ELSKER TRÆDESTENEN FRA TUMLE",
+            "heading_size": "h1"
+          }
+        },
+        "text_GxRbmC": {
+          "type": "text",
+          "settings": {
+            "text": "Tumle trædesten forvandler almindelig leg til motorisk udvikling, sanseleg og læring – alt imens dine børn har det sjovt. Her er hvorfor tusindvis af forældre siger, det er deres bedste køb i 2025.",
+            "text_style": "body"
+          }
+        },
+        "buttons_qUQPxr": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "FÅ DIT SÆT + GRATIS GAVER",
+            "button_link_1": "shopify://products/stepping-stones-for-kids",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_gg6DT3",
+        "text_GxRbmC",
+        "buttons_qUQPxr"
+      ],
+      "custom_css": [
+        ".banner__content {align-items: flex-start; justify-content: flex-start;}",
+        "p {color: #ffffff;}",
+        "@media screen and (min-width: 900px) {div {display: none !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Design_uden_navn-162.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "top-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "image_with_text_nUK49W": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LdkCXb": {
+          "type": "heading",
+          "settings": {
+            "heading": "1. Gør motorisk udvikling til en leg (bogstaveligt talt)",
+            "heading_size": "h2"
+          }
+        },
+        "text_7fDk7G": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Børn i 2–6-årsalderen har brug for at styrke deres balance, koordination og kropsbevidsthed – men det sker ikke af sig selv. Tumle Sten skaber en tryg og sjov ramme, hvor børn leger sig til stærkere motorik, uden at de opdager, at de faktisk “træner”.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LdkCXb",
+        "text_7fDk7G"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_H8wEF8": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_F7cDND": {
+          "type": "heading",
+          "settings": {
+            "heading": "2. Skærm-fri leg, der holder dit barn engageret i timevis",
+            "heading_size": "h2"
+          }
+        },
+        "text_awJfiy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>De fleste forældre kæmper med at finde legetøj, der ikke kræver en skærm. Tumle Sten inviterer til aktiv leg, hvor børn bruger kroppen, fantasien og samarbejder med søskende eller venner – helt uden iPad.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_F7cDND",
+        "text_awJfiy"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_f8d3NE": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_wKL7W9": {
+          "type": "heading",
+          "settings": {
+            "heading": "3. Styrker selvtillid og initiativ",
+            "heading_size": "h2"
+          }
+        },
+        "text_ryxJPj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Når barnet mestrer at balancere, hoppe og “nå målet”, udløses en følelse af stolthed og selvtillid. Tumle Sten er designet til at tilpasse sig barnets niveau, så de hele tiden oplever små succeser, der motiverer dem til at fortsætte.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wKL7W9",
+        "text_ryxJPj"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_WMjYQT": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WCrDcN": {
+          "type": "heading",
+          "settings": {
+            "heading": "4. Leg som hele familien kan være med til",
+            "heading_size": "h2"
+          }
+        },
+        "text_nVTq9h": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tumle Sten inviterer ikke kun til individuel leg – det bliver hurtigt til et fælles ritual. Brug spinneren til at vælge farver på skift, lav konkurrencer, eller lad barnet føre an som “legeinstruktør”. En nem måde at skabe nærvær og bevægelse for hele familien.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WCrDcN",
+        "text_nVTq9h"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_rkPWpq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_H8eEck": {
+          "type": "heading",
+          "settings": {
+            "heading": "5. Fra sofa til aktivitet på under ét minut",
+            "heading_size": "h2"
+          }
+        },
+        "text_HHdXHb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Mange forældre elsker, hvor hurtigt Tumle aktiverer børn. Det kræver ingen opsætning, ingen instruktioner – bare læg stenene ud, drej spinneren, og legen går i gang. Det er fysisk aktivitet gjort nemt og sjovt.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_H8eEck",
+        "text_HHdXHb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_6p6aYD": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_JcbgCf": {
+          "type": "heading",
+          "settings": {
+            "heading": "6. Gratis gaver der forstærker legen og oplevelsen",
+            "heading_size": "h2"
+          }
+        },
+        "text_fd6K8q": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Når du køber et sæt Tumle trædesten lige nu, får du vores eksklusive farve-spinner og opbevaringspose med gratis. Spinneren gør legen interaktiv og uforudsigelig – og posen gør det let at rydde op og tage Tumle med til bedsteforældre, legeaftaler eller ferier.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JcbgCf",
+        "text_fd6K8q"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_xqypnm": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ttFftL": {
+          "type": "heading",
+          "settings": {
+            "heading": "7. Mere bevægelse, mindre rod – designet til hverdagen",
+            "heading_size": "h2"
+          }
+        },
+        "text_bVK9Qr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tumle Sten er skridsikre, stabile og nemme at stable efter brug. De fylder minimalt og er lavet i slidstærkt, børnesikkert materiale. Og med livstidsgaranti og CE-certificering får du ro i maven.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ttFftL",
+        "text_bVK9Qr"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tumle_Blog_Images_3_images_15.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_xQQccY",
+    "image_banner_AYpCmc",
+    "image_with_text_nUK49W",
+    "image_with_text_H8wEF8",
+    "image_with_text_f8d3NE",
+    "image_with_text_WMjYQT",
+    "image_with_text_rkPWpq",
+    "image_with_text_6p6aYD",
+    "image_with_text_xqypnm"
+  ]
+}
