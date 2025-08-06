@@ -448,7 +448,7 @@
         "variant_picker_nEbjp6"
       ],
       "custom_css": [
-        ".product__tax.caption.rte,.link.product__view-details.animate-arrow {display: none;}",
+        ".product__tax.caption.rte,.link.product__view-details.animate-arrow, .slider-counter.caption {display: none;}",
         "p {text-align: center; color: #333333;}"
       ],
       "name": "t:sections.featured-product.presets.name",
