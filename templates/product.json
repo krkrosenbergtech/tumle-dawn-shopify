@@ -83,6 +83,27 @@
             "text": "NB! Levering fra 6/6!"
           }
         },
+        "feature_UHqzWj": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/3.png",
+            "text": "Levering 1-3 dage"
+          }
+        },
+        "feature_Vr9y4j": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/2-kopi.png",
+            "text": "100 dages returret/livstidsgaranti"
+          }
+        },
+        "feature_CXLAcE": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_106.png",
+            "text": "Gratis returnering"
+          }
+        },
         "custom_liquid_E6dpKm": {
           "type": "custom_liquid",
           "settings": {
@@ -135,6 +156,9 @@
         "feature_DBr33V",
         "buy_buttons",
         "feature_iGgCir",
+        "feature_UHqzWj",
+        "feature_Vr9y4j",
+        "feature_CXLAcE",
         "custom_liquid_E6dpKm",
         "custom_liquid_zMFWMY",
         "collapsible_tab_46fXVQ",
@@ -144,7 +168,7 @@
       "custom_css": [
         "h1 {font-size: 28px;}",
         ".product__tax.caption.rte {display: none;}",
-        ".product-form__buttons{max-width: 100%;}",
+        ".product-form__buttons {max-width: 100%;}",
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
         "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}"
