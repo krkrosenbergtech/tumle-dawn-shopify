@@ -448,10 +448,7 @@
         "variant_picker_nEbjp6"
       ],
       "custom_css": [
-        ".product__tax.caption.rte,.link.product__view-details.animate-arrow {display: none;}",
-        ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
-        ".price-item.price-item--regular {color: #666666;}",
-        "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}"
+        ".product__tax.caption.rte,.link.product__view-details.animate-arrow {display: none;}"
       ],
       "name": "t:sections.featured-product.presets.name",
       "settings": {
@@ -462,7 +459,7 @@
         "constrain_to_viewport": true,
         "media_fit": "contain",
         "media_position": "left",
-        "image_zoom": "lightbox",
+        "image_zoom": "none",
         "hide_variants": false,
         "enable_video_looping": false,
         "padding_top": 36,
