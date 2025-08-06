@@ -451,6 +451,7 @@
       ],
       "custom_css": [
         "p {text-align: center; color: #333333;}",
+        "li {margin: 0px;}",
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 45%;}",
         ".product.grid {gap: 60px;}",
         ".grid__item.product__media-wrapper {max-width: 50%;}",
