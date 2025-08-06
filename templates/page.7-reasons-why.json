@@ -104,6 +104,7 @@
         "buttons_qUQPxr"
       ],
       "custom_css": [
+        ".banner__content {align-items: flex-start; justify-content: flex-start; }",
         "@media screen and (min-width: 900px) {div {display: none !important; }}"
       ],
       "name": "t:sections.image-banner.presets.name",
