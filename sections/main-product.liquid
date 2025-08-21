@@ -104,6 +104,14 @@
     .product-rating-badge .star { width: 16px; height: 16px; }
   }
 
+    .product-rating-badge { position: relative; }
+  .product-rating-badge__wrapper { position: relative; z-index: 2; }
+  .product-rating-badge__link {
+    display: inline-flex; align-items: center; gap: .6rem;
+    text-decoration: none; color: inherit; pointer-events: auto;
+  }
+  .product-rating-badge, .product-rating-badge * { pointer-events: auto; }
+
 </style>
 
 <product-info
