@@ -21,7 +21,6 @@
         },
         "rating_badge_YT8bqm": {
           "type": "rating_badge",
-          "disabled": true,
           "settings": {
             "rating": 5,
             "label_text": "4.8 (100+ Trustpilot anmeldelser)",
