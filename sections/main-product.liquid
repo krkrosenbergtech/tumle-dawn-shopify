@@ -216,6 +216,91 @@
                   </div>
               {%- when '@app' -%}
                 {% render block %}
+
+
+
+
+
+                {% when 'rating_badge' %}
+  <div class="product-rating-badge" {{ block.shopify_attributes }}>
+    {%- assign rating_value = block.settings.rating | default: 5 | at_most: 5 | at_least: 0 -%}
+    {%- assign label_text   = block.settings.label_text | default: '' -%}
+    {%- assign link_url     = block.settings.link_url -%}
+    {%- assign aria_label   = block.settings.aria_label | default: 'Read reviews (opens in a new tab)' -%}
+
+    {%- capture stars -%}
+      {%- assign full_stars = rating_value | floor -%}
+      {%- assign remainder  = rating_value | minus: full_stars -%}
+
+      {%- comment %} Determine if we should show a half star (0.25–0.74) {% endcomment -%}
+      {%- assign has_half = false -%}
+      {% if remainder >= 0.25 and remainder < 0.75 %}
+        {%- assign has_half = true -%}
+      {% endif %}
+
+      {%- assign printed = 0 -%}
+
+      <span class="product-rating-badge__stars" aria-hidden="true">
+        {%- comment -%} Full stars {% endcomment -%}
+        {% for i in (1..full_stars) %}
+          <svg class="star star--full" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+          {%- assign printed = printed | plus: 1 -%}
+        {% endfor %}
+
+        {%- comment -%} Half star {% endcomment -%}
+        {% if has_half and printed < 5 %}
+          <svg class="star star--half" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+            <defs>
+              <clipPath id="half-clip-{{ block.id }}">
+                <rect x="0" y="0" width="12" height="24"></rect>
+              </clipPath>
+            </defs>
+            <path class="star__bg" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+            <path class="star__fill" clip-path="url(#half-clip-{{ block.id }})" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+          {%- assign printed = printed | plus: 1 -%}
+        {% endif %}
+
+        {%- comment -%} Empty stars to reach 5 {% endcomment -%}
+        {%- assign empty_count = 5 | minus: printed -%}
+        {% for i in (1..empty_count) %}
+          <svg class="star star--empty" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+        {% endfor %}
+      </span>
+    {%- endcapture -%}
+
+    {%- if link_url != blank -%}
+      <a class="product-rating-badge__link"
+         href="{{ link_url }}"
+         target="_blank"
+         rel="noopener"
+         aria-label="{{ aria_label | escape }}">
+        {{ stars }}
+        {%- if label_text != blank -%}
+          <span class="product-rating-badge__text">{{ label_text }}</span>
+        {%- endif -%}
+      </a>
+    {%- else -%}
+      <span class="product-rating-badge__link" role="group" aria-label="{{ aria_label | escape }}">
+        {{ stars }}
+        {%- if label_text != blank -%}
+          <span class="product-rating-badge__text">{{ label_text }}</span>
+        {%- endif -%}
+      </span>
+    {%- endif -%}
+
+    <span class="visually-hidden">
+      {{ rating_value }} out of 5 stars
+    </span>
+  </div>
+
+
+
+  
               {%- when 'text' -%}
                 <p
                   class="product__text inline-richtext{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}"
