@@ -273,30 +273,48 @@
       </span>
     {%- endcapture -%}
 
-    {%- if link_url != blank -%}
-      <a class="product-rating-badge__link"
-         href="{{ link_url }}"
-         target="_blank"
-         rel="noopener"
-         aria-label="{{ aria_label | escape }}">
-        {{ stars }}
-        {%- if label_text != blank -%}
-          <span class="product-rating-badge__text">{{ label_text }}</span>
-        {%- endif -%}
-      </a>
-    {%- else -%}
-      <span class="product-rating-badge__link" role="group" aria-label="{{ aria_label | escape }}">
-        {{ stars }}
-        {%- if label_text != blank -%}
-          <span class="product-rating-badge__text">{{ label_text }}</span>
-        {%- endif -%}
-      </span>
-    {%- endif -%}
-
-    <span class="visually-hidden">
-      {{ rating_value }} out of 5 stars
+ {%- comment -%} CLICKABLE WRAPPER + <a> + FALLBACK {%- endcomment -%}
+<span class="product-rating-badge__wrapper"
+      {% if link_url != blank %}data-url="{{ link_url }}"{% endif %}>
+  {%- if link_url != blank -%}
+    <a class="product-rating-badge__link"
+       href="{{ link_url }}"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="{{ aria_label | escape }}">
+      {{ stars }}
+      {%- if label_text != blank -%}
+        <span class="product-rating-badge__text">{{ label_text }}</span>
+      {%- endif -%}
+    </a>
+  {%- else -%}
+    <span class="product-rating-badge__link" role="group" aria-label="{{ aria_label | escape }}">
+      {{ stars }}
+      {%- if label_text != blank -%}
+        <span class="product-rating-badge__text">{{ label_text }}</span>
+      {%- endif -%}
     </span>
-  </div>
+  {%- endif -%}
+
+  <span class="visually-hidden">{{ rating_value }} out of 5 stars</span>
+</span>
+
+{%- comment -%} Fallback: opens link even if nested inside another <a> or overlapped {%- endcomment -%}
+<script defer>
+  document.addEventListener('click', function(e){
+    var wrap = e.target.closest && e.target.closest('.product-rating-badge__wrapper[data-url]');
+    if (!wrap) return;
+
+    var anchor = wrap.querySelector('a.product-rating-badge__link[href]');
+    // If anchor can't receive clicks (nested/covered), open explicitly:
+    if (!anchor || getComputedStyle(anchor).pointerEvents === 'none') {
+      var url = wrap.getAttribute('data-url');
+      if (url) window.open(url, '_blank', 'noopener');
+    }
+  }, { passive: true });
+</script>
+</div>
+
 
 
 
