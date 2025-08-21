@@ -300,7 +300,7 @@
 
 
 
-  
+
               {%- when 'text' -%}
                 <p
                   class="product__text inline-richtext{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}"
@@ -982,6 +982,45 @@
     {
       "type": "@app"
     },
+
+
+
+    
+    {
+  "type": "rating_badge",
+  "name": "Rating badge",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "range",
+      "id": "rating",
+      "label": "Rating (0–5)",
+      "min": 0,
+      "max": 5,
+      "step": 0.5,
+      "default": 4.5
+    },
+    {
+      "type": "text",
+      "id": "label_text",
+      "label": "Text",
+      "default": "4.6 (500+ Trustpilot anmeldelser)"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link URL",
+      "info": "The entire rating badge links here and opens in a new tab."
+    },
+    {
+      "type": "text",
+      "id": "aria_label",
+      "label": "Accessible label",
+      "default": "Open reviews (opens in a new tab)"
+    }
+  ]
+},
+
     {
       "type": "text",
       "name": "t:sections.main-product.blocks.text.name",
