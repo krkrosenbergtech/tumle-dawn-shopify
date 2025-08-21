@@ -21,8 +21,9 @@
         },
         "rating_badge_YT8bqm": {
           "type": "rating_badge",
+          "disabled": true,
           "settings": {
-            "rating": 4.5,
+            "rating": 5,
             "label_text": "4.8 (100+ Trustpilot anmeldelser)",
             "link_url": "https://dk.trustpilot.com/review/tumler.dk",
             "aria_label": "Open reviews (opens in a new tab)"
