@@ -19,6 +19,15 @@
             "custom_liquid": "<style>\n    .random-full-section-uvw901 {\n        display: flex;\n        align-items: center;\n        justify-content: flex-start;\n        width: 100%;\n        padding: 0;\n        margin-top: 0;\n        margin-bottom: 6px;\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n        font-size: 14px;\n    }\n\n    .random-full-text-container {\n        display: flex;\n        align-items: center;\n    }\n\n    .random-full-text-fremragende {\n        font-size: 14px;\n        font-weight: 500;\n        margin-right: 6px;\n    }\n\n    .random-full-text-rating {\n        font-size: 12px;\n        font-weight: 300;\n        margin-right: 6px;\n        margin-bottom: -2px;\n    }\n\n    .random-full-section-uvw901 img {\n        height: 20px; \n        width: auto; \n    }\n\n    .custom-review-link {\n        display: flex;\n        align-items: center;\n        text-decoration: none !important;\n        color: inherit !important;\n        all: unset; /* Optional: resets most link styles */\n        display: flex;\n        align-items: center;\n        cursor: pointer;\n    }\n\n    @media (max-width: 900px) {\n        .random-full-section-uvw901 {\n            margin-bottom: -6px;\n        }\n\n        .random-full-text-container {\n            font-size: 10px;\n        }\n\n        .random-full-section-uvw901 img {\n            height: 18px; \n            width: auto; \n            margin-bottom: -2px;\n        }\n\n        .random-full-text-fremragende {\n            font-size: 13px;\n            font-weight: 500;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n\n        .random-full-text-rating {\n            font-size: 11px;\n            font-weight: 300;\n            margin-right: 6px;\n            margin-bottom: -2px;\n        }\n    }\n</style>\n\n\n<section class=\"random-full-section-uvw901\">\n    <a href=\"https://www.trustpilot.com/review/tumler.dk\" target=\"_blank\" class=\"custom-review-link\">\n        <div class=\"random-full-text-container\">\n            <span class=\"random-full-text-fremragende\">{{ 'custom.trustpilot_label' | t: default: 'Fremragende' }}</span>\n            <span class=\"random-full-text-rating\">{{ 'custom.trustpilot_score' | t: default: '4.8 ud af 5' }}</span>\n        </div>\n        <img src=\"https://cdn.shopify.com/s/files/1/0831/2949/9980/files/1.png?v=1744100587\" alt=\"Trustpilot Review\" class=\"custom-review-image\">\n    </a>\n</section>"
           }
         },
+        "rating_badge_YT8bqm": {
+          "type": "rating_badge",
+          "settings": {
+            "rating": 4.5,
+            "label_text": "4.8 (100+ Trustpilot anmeldelser)",
+            "link_url": "https://dk.trustpilot.com/review/tumler.dk",
+            "aria_label": "Open reviews (opens in a new tab)"
+          }
+        },
         "title": {
           "type": "title",
           "settings": {}
@@ -146,6 +155,7 @@
       },
       "block_order": [
         "custom_liquid_iHBtEa",
+        "rating_badge_YT8bqm",
         "title",
         "price",
         "custom_liquid_jwJ7BW",
