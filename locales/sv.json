@@ -138,7 +138,7 @@
     "product": {
       "add_to_cart": "LÄGG I VARUKORGEN",
       "description": "Beskrivning",
-      "on_sale": "SOMMARERBJUDANDE ☀️",
+      "on_sale": "SEPTEMBERERBJUDANDE ☀️",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
