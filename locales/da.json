@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "LÆG I KURV",
       "description": "Beskrivelse",
-      "on_sale": "SOMMERTILBUD ☀️",
+      "on_sale": "SEPTEMBERTILBUD ☀️",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
@@ -387,12 +387,9 @@
     "trustpilot_score": "4.8 ud af 5",
     "trustpilot": {
       "review_text": "Fremragende",
-            "link_label": "50+ anmeldelser på"
+      "link_label": "50+ anmeldelser på"
     }
   },
-
-  
-  
   "shipping_text": {
     "prefix": "Sendes",
     "free": "Gratis",
