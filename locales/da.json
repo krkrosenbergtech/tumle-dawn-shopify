@@ -117,7 +117,7 @@
     "product": {
       "add_to_cart": "LÆG I KURV",
       "description": "Beskrivelse",
-      "on_sale": "SEPTEMBERTILBUD ☀️",
+      "on_sale": "SEPTEMBERTILBUD",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
