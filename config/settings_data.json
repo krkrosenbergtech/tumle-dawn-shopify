@@ -174,11 +174,6 @@
         "disabled": false,
         "settings": {}
       },
-      "15351435345818755577": {
-        "type": "shopify://apps/pandectes-gdpr/blocks/banner/58c0baa2-6cc1-480c-9ea6-38d6d559556a",
-        "disabled": false,
-        "settings": {}
-      },
       "1732888969108105213": {
         "type": "shopify://apps/onskeskyen/blocks/serverside-tracking/be6e5a80-54ea-40af-aa80-5746282173b8",
         "disabled": false,
