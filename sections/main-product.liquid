@@ -565,6 +565,86 @@
                   section_id: section.id,
                   show_pickup_availability: true
                 -%}
+
+
+
+
+
+
+
+
+{%- when 'free_ebook' -%}
+  <style>
+    .free-ebook-offer-{{ block.id }} {
+      border: 2px solid {{ block.settings.border_color }};
+      border-radius: 16px;
+      padding: 1rem;
+      margin-top: 1rem;
+      background: {{ block.settings.background_color }};
+    }
+    .free-ebook-offer-{{ block.id }}__inner {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .free-ebook-offer-{{ block.id }}__image img {
+      max-width: {{ block.settings.image_size }}px;
+      border-radius: 8px;
+    }
+    .free-ebook-offer-{{ block.id }}__title {
+      font-size: {{ block.settings.title_size }}px;
+      font-weight: 600;
+      margin: 0 0 0.25rem 0;
+      color: {{ block.settings.title_color }};
+    }
+    .free-ebook-offer-{{ block.id }}__text {
+      font-size: {{ block.settings.text_size }}px;
+      margin: 0;
+      color: {{ block.settings.text_color }};
+    }
+    @media (max-width: 768px) {
+      .free-ebook-offer-{{ block.id }}__inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .free-ebook-offer-{{ block.id }}__image img {
+        max-width: {{ block.settings.image_size | plus: 40 }}px;
+      }
+    }
+  </style>
+
+  <div class="free-ebook-offer-{{ block.id }}" {{ block.shopify_attributes }}>
+    <div class="free-ebook-offer-{{ block.id }}__inner">
+      {% if block.settings.image != blank %}
+        <div class="free-ebook-offer-{{ block.id }}__image">
+          <img 
+            src="{{ block.settings.image | image_url: width: 400 }}" 
+            alt="{{ block.settings.title | escape }}" 
+            loading="lazy"
+          >
+        </div>
+      {% endif %}
+      <div class="free-ebook-offer-{{ block.id }}__content">
+        <h3 class="free-ebook-offer-{{ block.id }}__title">{{ block.settings.title }}</h3>
+        <p class="free-ebook-offer-{{ block.id }}__text">{{ block.settings.text }}</p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
               {%- when 'rating' -%}
                 {%- if product.metafields.reviews.rating.value != blank -%}
                   <div class="rating-wrapper">
@@ -837,6 +917,88 @@
         }
       ]
     },
+
+
+
+
+    
+{
+  "type": "free_ebook",
+  "name": "Free eBook Offer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "🎁 Free Bonus eBook Included!"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Description",
+      "default": "Get our exclusive parenting & play ideas eBook (worth 199 kr) free with every order."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Ebook Image"
+    },
+    {
+      "type": "range",
+      "id": "image_size",
+      "label": "Image max width (px)",
+      "min": 50,
+      "max": 300,
+      "step": 10,
+      "default": 100
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title text color",
+      "default": "#5a3d78"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "label": "Title font size (px)",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 18
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Description text color",
+      "default": "#444444"
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Description font size (px)",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "default": 14
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border color",
+      "default": "#e8e1f0"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#faf9fc"
+    }
+  ]
+},
+
+
+
     {
       "type": "@app"
     },
@@ -1047,6 +1209,9 @@
         }
       ]
     },
+
+
+    
     {
       "type": "quantity_selector",
       "name": "t:sections.main-product.blocks.quantity_selector.name",
