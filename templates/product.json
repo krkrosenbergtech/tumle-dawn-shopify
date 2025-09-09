@@ -61,6 +61,21 @@
             "text": "PBA-fri og CE-mærket"
           }
         },
+        "free_ebook_P3AMHG": {
+          "type": "free_ebook",
+          "settings": {
+            "title": "🎁 GRATIS forældrevejledning med i købet!",
+            "text": "Med hver ordre får du vores illustrerede ebog “Tumle Trædesten™ – Forældrevejledning til motorisk udvikling”.",
+            "image": "shopify://shop_images/Skaermbillede_2025-09-09_kl._12.31.22.png",
+            "image_size": 60,
+            "title_color": "#121212",
+            "title_size": 14,
+            "text_color": "#444444",
+            "text_size": 12,
+            "border_color": "#e8e1f0",
+            "background_color": "#faf9fc"
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -153,6 +168,7 @@
         "feature_DBr33V",
         "feature_FtrMnw",
         "feature_wE774N",
+        "free_ebook_P3AMHG",
         "buy_buttons",
         "feature_iGgCir",
         "feature_UHqzWj",
