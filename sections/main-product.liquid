@@ -602,15 +602,23 @@
       margin: 0;
       color: {{ block.settings.text_color }};
     }
-    @media (max-width: 768px) {
-      .free-ebook-offer-{{ block.id }}__inner {
-        flex-direction: column;
-        text-align: center;
-      }
-      .free-ebook-offer-{{ block.id }}__image img {
-        max-width: {{ block.settings.image_size | plus: 40 }}px;
-      }
-    }
+@media (max-width: 768px) {
+  .free-ebook-offer-{{ block.id }}__inner {
+    flex-direction: row; /* keep row layout */
+    align-items: center;
+    text-align: left;
+  }
+  .free-ebook-offer-{{ block.id }}__image {
+    flex: 0 0 auto;
+  }
+  .free-ebook-offer-{{ block.id }}__content {
+    flex: 1;
+  }
+  .free-ebook-offer-{{ block.id }}__image img {
+    max-width: {{ block.settings.image_size | minus: 10 }}px; /* slightly smaller on mobile */
+  }
+}
+
   </style>
 
   <div class="free-ebook-offer-{{ block.id }}" {{ block.shopify_attributes }}>
