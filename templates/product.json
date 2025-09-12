@@ -799,6 +799,25 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "sticky_atc_converzion_hYeWKT": {
+      "type": "sticky-atc-converzion",
+      "name": "Sticky ATC - Converzion",
+      "settings": {
+        "button_label": "ADD TO CART",
+        "swatch_option": "Color",
+        "button_bg": "#111111",
+        "button_text": "#ffffff",
+        "thumb_size": 46,
+        "button_font_size": 16,
+        "button_radius": 14,
+        "price_color": "#222222",
+        "price_font_size": 18,
+        "compare_color": "#8A8A8A",
+        "compare_font_size": 12,
+        "show_on": "mobile",
+        "breakpoint": 880
+      }
     }
   },
   "order": [
@@ -810,6 +829,7 @@
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
-    "collapsible_content_4BYrjp"
+    "collapsible_content_4BYrjp",
+    "sticky_atc_converzion_hYeWKT"
   ]
 }
