@@ -810,10 +810,10 @@
         "button_text": "#ffffff",
         "thumb_size": 46,
         "button_font_size": 16,
-        "button_radius": 14,
+        "button_radius": 24,
         "price_color": "#222222",
         "price_font_size": 18,
-        "compare_color": "#8A8A8A",
+        "compare_color": "#8a8a8a",
         "compare_font_size": 12,
         "show_on": "mobile",
         "breakpoint": 880
