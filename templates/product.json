@@ -182,7 +182,7 @@
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
         "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}",
-        ".product-rating-badge__link:hover .product-rating-badge__text {text-decoration: none; }"
+        ".product-rating-badge__link:hover .product-rating-badge__text {text-decoration: none;}"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -794,6 +794,25 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "sticky_converzion_WP8kki": {
+      "type": "sticky-converzion",
+      "name": "Sticky ATC - Converzion",
+      "settings": {
+        "button_label": "ADD TO CART",
+        "swatch_option": "Color",
+        "button_bg": "#111111",
+        "button_text": "#ffffff",
+        "thumb_size": 46,
+        "button_font_size": 16,
+        "button_radius": 14,
+        "price_color": "#222222",
+        "price_font_size": 18,
+        "compare_color": "#8A8A8A",
+        "compare_font_size": 12,
+        "show_on": "mobile",
+        "breakpoint": 1000
+      }
     }
   },
   "order": [
@@ -805,6 +824,7 @@
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
-    "collapsible_content_4BYrjp"
+    "collapsible_content_4BYrjp",
+    "sticky_converzion_WP8kki"
   ]
 }
