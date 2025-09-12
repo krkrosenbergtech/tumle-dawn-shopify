@@ -816,7 +816,7 @@
         "compare_color": "#8a8a8a",
         "compare_font_size": 12,
         "show_on": "mobile",
-        "breakpoint": 880
+        "breakpoint": 1000
       }
     }
   },
