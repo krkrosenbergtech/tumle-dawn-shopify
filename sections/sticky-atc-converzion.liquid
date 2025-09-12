@@ -1,0 +1,280 @@
+{% comment %}
+  Sticky Add to Cart (Dawn • Modu style)
+  - Always visible on mobile, reveal on desktop after form
+  - Tight spacing: 499 kr. has same gap as compare price
+  - Full editor controls: price/compare font size & color, button styles, thumbnail size
+  - Localized suffix: DK → kr., SE → kr, else USD
+{% endcomment %}
+
+{% if request.page_type == 'product' and product %}
+{%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
+{%- assign color_index = nil -%}
+{%- for option in product.options_with_values -%}
+  {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+
+{%- assign show_swatches = false -%}
+{%- if color_index != nil -%}
+  {%- assign _seen = '' -%}{%- assign _count = 0 -%}
+  {%- for variant in product.variants -%}
+    {%- assign val = variant.options[color_index] | strip -%}
+    {%- unless _seen contains val -%}
+      {%- assign _seen = _seen | append: val | append: '|' -%}
+      {%- assign _count = _count | plus: 1 -%}
+    {%- endunless -%}
+  {%- endfor -%}
+  {%- if _count > 1 -%}{%- assign show_swatches = true -%}{%- endif -%}
+{%- endif -%}
+
+{%- assign country_code = localization.country.iso_code | default: shop.country | upcase -%}
+{%- assign suffix = 'USD' -%}
+{%- if country_code == 'DK' or shop.currency == 'DKK' -%}
+  {%- assign suffix = 'kr.' -%}
+{%- elsif country_code == 'SE' or shop.currency == 'SEK' -%}
+  {%- assign suffix = 'kr' -%}
+{%- endif -%}
+
+<section
+  class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
+  id="tum-sticky-atc-{{ section.id }}"
+  data-show-on="{{ section.settings.show_on }}"
+  data-breakpoint="{{ section.settings.breakpoint }}"
+  data-suffix="{{ suffix | escape }}"
+  data-country="{{ country_code }}"
+  style="
+    --btn-bg: {{ section.settings.button_bg }};
+    --btn-text: {{ section.settings.button_text }};
+    --btn-radius: {{ section.settings.button_radius }}px;
+    --btn-font: {{ section.settings.button_font_size }}px;
+    --thumb-size: {{ section.settings.thumb_size }}px;
+    --price-font: {{ section.settings.price_font_size }}px;
+    --price-color: {{ section.settings.price_color }};
+    --compare-font: {{ section.settings.compare_font_size }}px;
+    --compare-color: {{ section.settings.compare_color }};
+  "
+  aria-hidden="true"
+>
+  <div class="tum-sticky-atc__inner container">
+    <!-- Left: thumbnail + price -->
+    <div class="tum-sticky-atc__left">
+      <div class="tum-sticky-atc__thumb" aria-hidden="true">
+        {% assign v = product.selected_or_first_available_variant %}
+        {% if v and v.image %}
+          <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+        {% elsif product.featured_image %}
+          <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+        {% else %}
+          <div class="tum-sticky-atc__thumb--placeholder"></div>
+        {% endif %}
+      </div>
+
+      <div class="tum-sticky-atc__pricing">
+        {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
+        <span class="tum-sticky-atc__amount-wrap">
+          <span class="tum-sticky-atc__amount" data-price>
+            {{ pv.price | money_without_trailing_zeros }}
+          </span>
+          <span class="tum-sticky-atc__suffix" data-suffix>{{ suffix }}</span>
+        </span>
+        {% if pv.compare_at_price > pv.price %}
+          <span class="tum-sticky-atc__compare" data-compare>
+            {{ pv.compare_at_price | money_without_trailing_zeros }} {{ suffix }}
+          </span>
+        {% else %}
+          <span class="tum-sticky-atc__compare is-hidden" data-compare></span>
+        {% endif %}
+      </div>
+    </div>
+
+    <!-- Center: swatches only if >1 -->
+    <div class="tum-sticky-atc__center">
+      {% if show_swatches %}
+        <div class="tum-sticky-atc__swatches" role="radiogroup" aria-label="{{ swatch_option_name }}">
+          {% assign current_val = product.selected_or_first_available_variant.options[color_index] %}
+          {% assign seen_vals = '' %}
+          {% for variant in product.variants %}
+            {% assign this_val = variant.options[color_index] | strip %}
+            {% unless seen_vals contains this_val %}
+              {% assign seen_vals = seen_vals | append: this_val | append: '|' %}
+              {% capture input_id %}tum-sw-{{ section.id }}-{{ forloop.index }}{% endcapture %}
+              <label class="tum-swatch" data-swatch="{{ this_val | escape }}">
+                <input type="radio" class="tum-swatch__input" name="tum_swatch_{{ section.id }}" id="{{ input_id }}" value="{{ this_val }}" {% if this_val == current_val %}checked{% endif %} data-option-index="{{ color_index }}">
+                <span class="tum-swatch__dot"></span>
+                <span class="visually-hidden">{{ this_val }}</span>
+              </label>
+            {% endunless %}
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Right: CTA -->
+    <div class="tum-sticky-atc__right">
+      <button type="button" class="tum-sticky-atc__button" data-sticky-atc>
+        {{ section.settings.button_label }}
+      </button>
+    </div>
+  </div>
+
+  <script type="application/json" data-product-json>
+    {{ product | json }}
+  </script>
+</section>
+{% endif %}
+
+<style>
+  .tum-sticky-atc{
+    position: fixed; left:0; right:0; bottom:-140px;
+    background:#fff;
+    border-top:1px solid #e5e5e5;
+    box-shadow: 0 -10px 40px rgba(0,0,0,.06);
+    transition: transform .32s ease, bottom .32s ease;
+    transform: translateY(140px);
+    z-index: 50;
+  }
+  .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
+
+  .tum-sticky-atc .container{
+    max-width: var(--page-width, 1200px);
+    margin:0 auto;
+    padding: 14px;
+    display:grid; gap:12px; align-items:center;
+  }
+  .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
+  .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
+  .tum-sticky-atc.no-swatches .tum-sticky-atc__center{ display:none; }
+
+  .tum-sticky-atc__left{ display:flex; align-items:center; gap:12px; min-width:0; }
+  .tum-sticky-atc__thumb{ width:var(--thumb-size); height:var(--thumb-size); border-radius:999px; overflow:hidden; background:#f3f3f3; display:flex; align-items:center; justify-content:center; }
+  .tum-sticky-atc__thumb img{ width:100%; height:100%; object-fit:cover; }
+  .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
+
+  /* Price + suffix tightly grouped */
+  .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
+  .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
+  .tum-sticky-atc__amount,
+  .tum-sticky-atc__suffix{
+    font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
+  }
+  .tum-sticky-atc__compare{
+    font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a);
+    text-decoration:line-through; opacity:.6;
+  }
+  .is-hidden{ display:none; }
+
+  .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
+  .tum-swatch{ display:inline-flex; align-items:center; cursor:pointer; }
+  .tum-swatch__input{ position:absolute; opacity:0; }
+  .tum-swatch__dot{ width:28px; height:28px; border-radius:999px; border:2px solid #d7d7d7; background:#ddd; }
+  .tum-swatch__input:checked + .tum-swatch__dot{ border-color:#111; }
+
+  .tum-sticky-atc__right{ display:flex; justify-content:flex-end; }
+  .tum-sticky-atc__button{
+    width:100%; max-width:360px;
+    padding:16px 18px;
+    border-radius:var(--btn-radius,14px);
+    border:none; background:var(--btn-bg,#111); color:var(--btn-text,#fff);
+    font-weight:800; font-size:var(--btn-font,16px);
+    transition:filter .2s ease, transform .02s ease;
+  }
+  .tum-sticky-atc__button:hover{ filter:brightness(1.05); }
+  .tum-sticky-atc__button:active{ transform:translateY(1px); }
+  .tum-sticky-atc__button[disabled]{ opacity:.5; cursor:not-allowed; }
+
+  @media (max-width:480px){
+    .tum-sticky-atc .container{ padding:12px; gap:10px; }
+  }
+</style>
+
+<script defer>
+(function(){
+  const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
+  if(!root) return;
+  const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
+  if(!mainForm) return;
+  const productJsonEl=root.querySelector('[data-product-json]');
+  const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
+  if(!product) return;
+
+  const amountEl=root.querySelector('[data-price]');
+  const compareEl=root.querySelector('[data-compare]');
+  const suffixEl=root.querySelector('[data-suffix]');
+  const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
+  const stickyBtn=root.querySelector('[data-sticky-atc]');
+  const idField=mainForm.querySelector('input[name="id"]');
+
+  const suffix=root.dataset.suffix||'';
+  const country=root.dataset.country||'';
+  const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
+
+  function formatAmount(cents){
+    const amount=cents/100;
+    return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
+  }
+
+  function updateUI(variant){
+    if(!variant) return;
+    amountEl.textContent=formatAmount(variant.price);
+    suffixEl.textContent=suffix;
+    if(variant.compare_at_price&&variant.compare_at_price>variant.price){
+      compareEl.textContent=formatAmount(variant.compare_at_price)+' '+suffix;
+      compareEl.classList.remove('is-hidden');
+    }else{compareEl.classList.add('is-hidden');}
+    if(thumbImg&&variant.featured_image){
+      thumbImg.src=variant.featured_image.src+'&width=220';
+      thumbImg.alt=variant.featured_image.alt||'';
+    }
+    if(idField) idField.value=variant.id;
+    stickyBtn.disabled=!variant.available;
+  }
+
+  let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
+  updateUI(currentVariant);
+
+  document.addEventListener('variant:change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
+  document.addEventListener('product:variant-change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
+
+  stickyBtn.addEventListener('click',e=>{
+    e.preventDefault();
+    if(idField&&String(idField.value)!==String(currentVariant.id)) idField.value=currentVariant.id;
+    if(typeof mainForm.requestSubmit==='function') mainForm.requestSubmit();
+    else{const submitBtn=mainForm.querySelector('[type="submit"],button[name="add"]');if(submitBtn) submitBtn.click();else mainForm.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));}
+  });
+
+  const mqMobile=window.matchMedia('(max-width:989px)');
+  let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
+  function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
+  function mountVisibility(){if(mqMobile.matches){root.classList.add('is-visible');root.setAttribute('aria-hidden','false');window.removeEventListener('scroll',onScroll);}else{onScroll();window.addEventListener('scroll',onScroll,{passive:true});}}
+  mqMobile.addEventListener?mqMobile.addEventListener('change',mountVisibility):mqMobile.addListener(mountVisibility);
+  mountVisibility();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Sticky ATC - Converzion",
+  "templates": ["product"],
+  "settings": [
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "ADD TO CART" },
+    { "type": "text", "id": "swatch_option", "label": "Swatch option name", "default": "Color" },
+    { "type": "color", "id": "button_bg", "label": "Button background", "default": "#111111" },
+    { "type": "color", "id": "button_text", "label": "Button text color", "default": "#ffffff" },
+    { "type": "range", "id": "thumb_size", "label": "Thumbnail size (px)", "min": 32, "max": 96, "step": 2, "default": 46 },
+    { "type": "range", "id": "button_font_size", "label": "Button font size (px)", "min": 12, "max": 22, "step": 1, "default": 16 },
+    { "type": "range", "id": "button_radius", "label": "Button border radius (px)", "min": 0, "max": 24, "step": 1, "default": 14 },
+    { "type": "color", "id": "price_color", "label": "Price color", "default": "#222222" },
+    { "type": "range", "id": "price_font_size", "label": "Price font size (px)", "min": 14, "max": 28, "step": 1, "default": 18 },
+    { "type": "color", "id": "compare_color", "label": "Compare-at color", "default": "#8A8A8A" },
+    { "type": "range", "id": "compare_font_size", "label": "Compare-at font size (px)", "min": 10, "max": 18, "step": 1, "default": 12 },
+    { "type": "select", "id": "show_on", "label": "Show on", "default": "mobile", "options": [
+      { "value": "mobile", "label": "Mobile only (< 990px)" },
+      { "value": "desktop", "label": "Desktop only (≥ 990px)" },
+      { "value": "both", "label": "Both" },
+      { "value": "below-breakpoint", "label": "Below custom breakpoint" },
+      { "value": "above-breakpoint", "label": "Above custom breakpoint" }
+    ]},
+    { "type": "range", "id": "breakpoint", "label": "Custom breakpoint (px)", "min": 480, "max": 1600, "step": 20, "default": 1000 }
+  ],
+  "presets": [{ "name": "Sticky ATC - Converzion", "category": "Product" }]
+}
+{% endschema %}
