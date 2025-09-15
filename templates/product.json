@@ -799,7 +799,7 @@
       "type": "sticky-atc-bar",
       "name": "Sticky ATC - Converzion",
       "settings": {
-        "button_label": "ADD TO CART",
+        "button_label": "LÆG I KURV",
         "swatch_option": "Color",
         "button_bg": "#111111",
         "button_text": "#ffffff",
