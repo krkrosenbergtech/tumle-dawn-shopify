@@ -131,8 +131,7 @@
     transition: transform .32s ease, bottom .32s ease;
     transform: translateY(140px);
     z-index: 50;
-    height: 120px;
-    align-items: center;
+
   }
   .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
 
@@ -140,7 +139,10 @@
     max-width: var(--page-width, 1200px);
     margin:0 auto;
     padding: 14px;
-    display:grid; gap:12px; align-items:center;
+    display:grid; 
+    gap: 12px; 
+    align-items: center;
+        height: 100px;
   }
   .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
   .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
