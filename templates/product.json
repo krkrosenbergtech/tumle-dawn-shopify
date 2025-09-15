@@ -797,7 +797,6 @@
     },
     "sticky_converzion_V8fAtf": {
       "type": "sticky-atc-bar",
-      "disabled": true,
       "name": "Sticky ATC - Converzion",
       "settings": {
         "button_label": "ADD TO CART",
