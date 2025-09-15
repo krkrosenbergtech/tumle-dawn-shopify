@@ -397,5 +397,14 @@
 
 
 
+{% if request.page_type == 'product' %}
+  <style>
+    @media screen and (max-width: 900px) {
+      #shopify-chat, #ShopifyChat, shopify-chat { display: none !important; }
+    }
+  </style>
+{% endif %}
+
+
   </body>
 </html>
