@@ -202,12 +202,12 @@
         "disabled": false,
         "settings": {
           "button_color": "#a57ca5",
-          "secondary_color": "#FFFFFF",
-          "ternary_color": "#6A6A6A",
+          "secondary_color": "#ffffff",
+          "ternary_color": "#6a6a6a",
           "button_icon": "chat_bubble",
           "button_text": "no_text",
           "button_horizontal_position": "bottom_left",
-          "button_vertical_position": "lowest",
+          "button_vertical_position": "higher",
           "greeting_message": ""
         }
       }
