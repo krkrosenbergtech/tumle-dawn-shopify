@@ -140,6 +140,24 @@
         "settings": {
           "color_scheme": "scheme-1"
         }
+      },
+      "sticky-atc-bar": {
+        "type": "sticky-atc-bar",
+        "settings": {
+          "button_label": "LÆG I KURV",
+          "swatch_option": "Color",
+          "button_bg": "#111111",
+          "button_text": "#ffffff",
+          "thumb_size": 46,
+          "button_font_size": 16,
+          "button_radius": 14,
+          "price_color": "#222222",
+          "price_font_size": 18,
+          "compare_color": "#8a8a8a",
+          "compare_font_size": 12,
+          "show_on": "mobile",
+          "breakpoint": 1000
+        }
       }
     },
     "content_for_index": [],
@@ -192,11 +210,6 @@
           "button_vertical_position": "lowest",
           "greeting_message": ""
         }
-      },
-      "13672250894428551832": {
-        "type": "shopify://apps/qikify-slide-cart/blocks/app-embed/39da5d6e-3e04-4687-bc69-e23fafb93294",
-        "disabled": false,
-        "settings": {}
       }
     },
     "color_schemes": {
