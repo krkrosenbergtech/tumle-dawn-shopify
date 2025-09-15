@@ -146,7 +146,7 @@
         "settings": {
           "button_label": "LÆG I KURV",
           "swatch_option": "Color",
-          "button_bg": "#111111",
+          "button_bg": "#a57ca5",
           "button_text": "#ffffff",
           "thumb_size": 46,
           "button_font_size": 16,
