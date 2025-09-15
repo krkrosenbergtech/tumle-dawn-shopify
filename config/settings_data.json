@@ -566,7 +566,7 @@
       ".background-none .multicolumn-card__image-wrapper + .multicolumn-card__info {padding-top: 0;}",
       ".multicolumn-card__info > :nth-child(2) {margin-top: 0;}",
       "a.qsc2-watermark.qsc2-sb-watermark {display: none;}",
-      "@media screen and (max-width: 900px) {.chat-app {display: none; }}"
+      "@media screen and (max-width: 900px) {#shopify-chat {display: none !important; }}"
     ]
   }
 }
