@@ -814,16 +814,6 @@
         "show_on": "mobile",
         "breakpoint": 1000
       }
-    },
-    "custom_liquid_pqg4Fh": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
     }
   },
   "order": [
@@ -836,7 +826,6 @@
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
     "collapsible_content_4BYrjp",
-    "sticky_converzion_V8fAtf",
-    "custom_liquid_pqg4Fh"
+    "sticky_converzion_V8fAtf"
   ]
 }
