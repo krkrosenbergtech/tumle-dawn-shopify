@@ -9,11 +9,7 @@
 }
 
 
-@media screen and (max-width: 900px) {
-  body.template-product #shopify-chat {
-    display: none !important;
-  }
-}
+
 
 
 
