@@ -796,7 +796,7 @@
       }
     },
     "sticky_converzion_V8fAtf": {
-      "type": "sticky-converzion",
+      "type": "sticky-atc-bar",
       "disabled": true,
       "name": "Sticky ATC - Converzion",
       "settings": {
@@ -809,7 +809,7 @@
         "button_radius": 14,
         "price_color": "#222222",
         "price_font_size": 18,
-        "compare_color": "#8a8a8a",
+        "compare_color": "#8A8A8A",
         "compare_font_size": 12,
         "show_on": "mobile",
         "breakpoint": 1000
