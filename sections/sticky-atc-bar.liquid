@@ -34,6 +34,25 @@
   {%- assign suffix = 'kr' -%}
 {%- endif -%}
 
+
+{%- comment -%} Button label by domain & locale {%- endcomment -%}
+{%- assign host = request.host | downcase -%}
+{%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%} {# e.g. "en", "sv", "da" #}
+{%- assign country = localization.country.iso_code | upcase -%}
+
+{%- assign button_label = section.settings.button_label -%} {# default from customizer #}
+
+{%- if host contains 'tumler.se' or country == 'SE' or lang == 'sv' -%}
+  {%- assign button_label = 'KÖP NU' -%}
+{%- elsif host contains 'tumler.dk' or country == 'DK' or lang == 'da' -%}
+  {%- assign button_label = 'LÆG I KURV' -%}
+{%- else -%}
+  {%- assign button_label = 'ADD TO CART' -%}
+{%- endif -%}
+
+
+
+
 <section
   class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
   id="tum-sticky-atc-{{ section.id }}"
@@ -111,7 +130,7 @@
     <!-- Right: CTA -->
     <div class="tum-sticky-atc__right">
       <button type="button" class="tum-sticky-atc__button" data-sticky-atc>
-        {{ section.settings.button_label }}
+        {{ button_label }}
       </button>
     </div>
   </div>
