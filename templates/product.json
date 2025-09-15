@@ -819,7 +819,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<style>\n@media screen and (max-width: 900px) {\n#shopify-chat {\n    display: none !important;\n  }\n}\n</style>",
+        "custom_liquid": "<style>\n@media screen and (max-width: 900px) {\n#shopify-chat, .needsclick {\n    display: none !important;\n  }\n}\n</style>",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
