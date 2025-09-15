@@ -35,20 +35,19 @@
 {%- endif -%}
 
 
-{%- comment -%} Button label translation by language/market {%- endcomment -%}
+{%- comment -%} Button label translation by language {%- endcomment -%}
 {%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
-{%- assign country = localization.country.iso_code | upcase -%}
-{%- assign host = request.host | downcase -%}
 
 {%- assign button_label = section.settings.button_label -%} {# fallback #}
 
-{%- if lang == 'sv' or country == 'SE' or host contains 'tumler.se' -%}
+{%- if lang == 'sv' -%}
   {%- assign button_label = 'KÖP NU' -%}
-{%- elsif lang == 'da' or country == 'DK' or host contains 'tumler.dk' -%}
+{%- elsif lang == 'da' -%}
   {%- assign button_label = 'LÆG I KURV' -%}
 {%- else -%}
   {%- assign button_label = 'ADD TO CART' -%}
 {%- endif -%}
+
 
 
 
