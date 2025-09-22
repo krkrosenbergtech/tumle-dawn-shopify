@@ -131,6 +131,13 @@
             "custom_liquid": "<style>\n.footer1-section {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  margin-top: -16px;\n}\n.payment-icons1 {\n  list-style-type: none;\n  display: flex;\n  gap: 0px;\n  padding: 0;\n  margin: 0px 0 0px 0;\n  justify-content: center;\n}\n.icon--payment1 {\n  display: inline-block;\n  transform: scale(0.8);\n  margin-left: -4px !important;\n}\n.trustpilot-logo img {\n  max-width: 120px;\n  display: block;\n  margin: 0 auto;\n}\n.viabill-logo {\n  display: inline-block;\n  margin-left: -4px !important;\n  width: 38px;\n  height: 24px;\n}\n@media screen and (max-width: 900px) {\n  .footer1-section {\n    margin-top: -18px;\n  }\n}\n</style>\n\n<div class=\"footer1-section\">\n  <ul class=\"inline-list payment-icons1\">\n    {% assign enabled_payment_types = 'mobilepay,visa,dankort,master,apple_pay' | remove: ' ' | split: ',' %}\n    {% for type in enabled_payment_types %}\n      <li class=\"icon--payment1\">\n        {{ type | payment_type_svg_tag }}\n      </li>\n    {% endfor %}\n  </ul>\n</div>"
           }
         },
+        "popup_KxJLcn": {
+          "type": "popup",
+          "settings": {
+            "text": "Pop op-linktekst",
+            "page": "leveringstid"
+          }
+        },
         "collapsible_tab_46fXVQ": {
           "type": "collapsible_tab",
           "settings": {
@@ -177,6 +184,7 @@
         "feature_PTFJqL",
         "custom_liquid_E6dpKm",
         "custom_liquid_zMFWMY",
+        "popup_KxJLcn",
         "collapsible_tab_46fXVQ",
         "collapsible_tab_wt8cFB",
         "collapsible_tab_EXPbwP"
@@ -187,7 +195,8 @@
         ".product-form__buttons {max-width: 100%;}",
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
-        "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}"
+        "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}",
+        ".product-popup-modal__content {height: auto !important;}"
       ],
       "settings": {
         "enable_sticky_info": true,
