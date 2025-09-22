@@ -134,7 +134,7 @@
         "popup_KxJLcn": {
           "type": "popup",
           "settings": {
-            "text": "Pop op-linktekst",
+            "text": "Hvornår leveres min pakke?",
             "page": "leveringstid"
           }
         },
