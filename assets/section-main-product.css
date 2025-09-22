@@ -860,6 +860,10 @@ a.product__text {
   padding-right: 4.4rem;
 }
 
+.product-popup-modal__content-info .h2 {
+  display: none;
+}
+
 .product-popup-modal__content-info > * {
   height: auto;
   margin: 0 auto;
