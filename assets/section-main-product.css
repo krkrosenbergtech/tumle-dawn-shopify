@@ -856,9 +856,7 @@ a.product__text {
   text-decoration-thickness: 0.2rem;
 }
 
-.product-popup-modal__content-info {
-  padding-right: 4.4rem;
-}
+
 
 .product-popup-modal__content-info .h2 {
   display: none;
