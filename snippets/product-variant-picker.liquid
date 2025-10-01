@@ -15,34 +15,59 @@
     {{ block.shopify_attributes }}
   >
     {%- for option in product.options_with_values -%}
-
-
-{% if option.name == 'Farve' %}
-  
-{% else %}
-  {% render 'product-variant-options', product: product, option: option, product_form_id: product_form_id %}
-{% endif %}
-
-
       {%- liquid
         assign swatch_count = option.values | map: 'swatch' | compact | size
         assign picker_type = block.settings.picker_type
+        assign option_index = forloop.index0
 
+        # Use Shopify swatches if present
         if swatch_count > 0 and block.settings.swatch_shape != 'none'
           if block.settings.picker_type == 'dropdown'
             assign picker_type = 'swatch_dropdown'
           else
             assign picker_type = 'swatch'
           endif
+        else
+          # Auto-detect if this option maps to images (no need to be named "Color")
+          assign imageable_values = 0
+          for value in option.values
+            assign rep_media_id = blank
+            for v in product.variants
+              if v.options[option_index] == value and v.featured_media
+                assign rep_media_id = v.featured_media.id
+                break
+              endif
+            endfor
+            if rep_media_id
+              assign imageable_values = imageable_values | plus: 1
+            endif
+          endfor
+
+          if imageable_values > 0
+            assign picker_type = 'variant_image_swatch'
+          endif
         endif
       -%}
-      {%- if picker_type == 'swatch' -%}
+
+      {%- if picker_type == 'variant_image_swatch' -%}
+        <fieldset class="js product-form__input product-form__input--image-swatch">
+          <legend class="form__label">
+            {{ option.name }}:
+            <span data-selected-value>{{- option.selected_value -}}</span>
+          </legend>
+          {% render 'product-variant-options-image',
+            product: product,
+            option: option,
+            option_index: option_index,
+            product_form_id: product_form_id
+          %}
+        </fieldset>
+
+      {%- elsif picker_type == 'swatch' -%}
         <fieldset class="js product-form__input product-form__input--swatch">
           <legend class="form__label">
             {{ option.name }}:
-            <span data-selected-value>
-              {{- option.selected_value -}}
-            </span>
+            <span data-selected-value>{{- option.selected_value -}}</span>
           </legend>
           {% render 'product-variant-options',
             product: product,
@@ -51,6 +76,7 @@
             picker_type: picker_type
           %}
         </fieldset>
+
       {%- elsif picker_type == 'button' -%}
         <fieldset class="js product-form__input product-form__input--pill">
           <legend class="form__label">{{ option.name }}</legend>
@@ -61,6 +87,7 @@
             picker_type: picker_type
           %}
         </fieldset>
+
       {%- else -%}
         <div class="product-form__input product-form__input--dropdown">
           <label class="form__label" for="Option-{{ section.id }}-{{ forloop.index0 }}">
@@ -68,10 +95,7 @@
           </label>
           <div class="select">
             {%- if picker_type == 'swatch_dropdown' -%}
-              <span
-                data-selected-value
-                class="dropdown-swatch"
-              >
+              <span data-selected-value class="dropdown-swatch">
                 {% render 'swatch', swatch: option.selected_value.swatch, shape: block.settings.swatch_shape %}
               </span>
             {%- endif -%}
@@ -97,3 +121,4 @@
     <script type="application/json" data-selected-variant>{{ product.selected_or_first_available_variant | json }}</script>
   </variant-selects>
 {%- endunless -%}
+
