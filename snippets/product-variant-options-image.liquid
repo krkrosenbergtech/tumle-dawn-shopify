@@ -1,0 +1,62 @@
+{%- comment -%}
+  Renders image swatches for a given option.
+  Expects:
+    - product (Product)
+    - option (ProductOption with values)
+    - option_index (Number, 0-based)
+    - product_form_id (String) (optional but recommended)
+{%- endcomment -%}
+
+{%- assign name_attr = 'options[' | append: option.name | append: ']' -%}
+
+<div class="image-swatch__grid" role="group" aria-label="{{ option.name | escape }}">
+  {%- for value in option.values -%}
+    {%- liquid
+      assign representative_variant = blank
+      for v in product.variants
+        if v.options[option_index] == value
+          assign representative_variant = v
+          break
+        endif
+      endfor
+
+      assign featured = representative_variant.featured_media
+      assign input_id = option.name | append: '-' | append: value | handle | append: '-' | append: forloop.index0
+      assign selected = (option.selected_value == value)
+    -%}
+
+    <input
+      type="radio"
+      class="image-swatch__radio"
+      id="{{ input_id }}"
+      name="{{ name_attr }}"
+      value="{{ value | escape }}"
+      form="{{ product_form_id }}"
+      {% if selected %}checked{% endif %}
+    >
+
+    <label
+      for="{{ input_id }}"
+      class="image-swatch__item {% if selected %}is-selected{% endif %} {% if featured == blank %}is-empty{% endif %}"
+      title="{{ value | escape }}"
+      data-value="{{ value | escape }}"
+      aria-label="{{ value | escape }}"
+    >
+      {%- if featured -%}
+        <img
+          class="image-swatch__img"
+          src="{{ featured | image_url: width: 96 }}"
+          srcset="
+            {{ featured | image_url: width: 96 }} 96w,
+            {{ featured | image_url: width: 144 }} 144w
+          "
+          sizes="48px"
+          alt="{{ value | escape }}"
+          loading="lazy"
+        >
+      {%- else -%}
+        <span class="image-swatch__fallback">{{ value }}</span>
+      {%- endif -%}
+    </label>
+  {%- endfor -%}
+</div>
