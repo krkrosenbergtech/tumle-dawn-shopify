@@ -70,6 +70,13 @@
             "text": "PBA-fri og CE-mærket"
           }
         },
+        "variant_picker_fKkVey": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
@@ -163,6 +170,7 @@
         "feature_DBr33V",
         "feature_FtrMnw",
         "feature_wE774N",
+        "variant_picker_fKkVey",
         "buy_buttons",
         "feature_iGgCir",
         "feature_UHqzWj",
