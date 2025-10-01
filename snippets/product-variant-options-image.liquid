@@ -2,7 +2,7 @@
   Renders image swatches for a given option using variant featured images.
   Expects:
     - product
-    - option (with .values and .selected_value)
+    - option (has .values and .selected_value)
     - option_index (0-based)
     - product_form_id (optional)
 {%- endcomment -%}
@@ -22,7 +22,12 @@
 
       assign featured = representative_variant.featured_media
       assign input_id = option.name | append: '-' | append: value | handle | append: '-' | append: forloop.index0
-      assign is_selected = (option.selected_value == value)
+
+      # IMPORTANT: do the comparison in logic, not inside {{ }}
+      assign is_selected = false
+      if option.selected_value == value
+        assign is_selected = true
+      endif
     -%}
 
     <input
@@ -46,10 +51,7 @@
         <img
           class="image-swatch__img"
           src="{{ featured | image_url: width: 96 }}"
-          srcset="
-            {{ featured | image_url: width: 96 }} 96w,
-            {{ featured | image_url: width: 144 }} 144w
-          "
+          srcset="{{ featured | image_url: width: 96 }} 96w, {{ featured | image_url: width: 144 }} 144w"
           sizes="48px"
           alt="{{ value | escape }}"
           loading="lazy"
@@ -60,25 +62,3 @@
     </label>
   {%- endfor -%}
 </div>
-
-
-
-<style>
-
-.product-form__input--image-swatch .image-swatch__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
-  gap: 8px;
-}
-.product-form__input--image-swatch .image-swatch__radio { position: absolute; opacity: 0; pointer-events: none; }
-.product-form__input--image-swatch .image-swatch__item {
-  display: inline-flex; width: 48px; height: 48px; border-radius: 6px; overflow: hidden;
-  align-items: center; justify-content: center; border: 1px solid rgb(220 220 220); background: #fff; cursor: pointer;
-}
-.product-form__input--image-swatch .image-swatch__item.is-selected { outline: 2px solid currentColor; }
-.product-form__input--image-swatch .image-swatch__img { width: 100%; height: 100%; object-fit: cover; }
-.product-form__input--image-swatch .image-swatch__fallback { font-size: 12px; line-height: 1; padding: 4px; text-align: center; }
-
-
-
-</style>
