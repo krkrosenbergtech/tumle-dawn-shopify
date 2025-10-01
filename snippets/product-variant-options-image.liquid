@@ -1,10 +1,10 @@
 {%- comment -%}
-  Renders image swatches for a given option.
+  Renders image swatches for a given option using variant featured images.
   Expects:
-    - product (Product)
-    - option (ProductOption with values)
-    - option_index (Number, 0-based)
-    - product_form_id (String) (optional but recommended)
+    - product
+    - option (with .values and .selected_value)
+    - option_index (0-based)
+    - product_form_id (optional)
 {%- endcomment -%}
 
 {%- assign name_attr = 'options[' | append: option.name | append: ']' -%}
@@ -22,7 +22,7 @@
 
       assign featured = representative_variant.featured_media
       assign input_id = option.name | append: '-' | append: value | handle | append: '-' | append: forloop.index0
-      assign selected = (option.selected_value == value)
+      assign is_selected = (option.selected_value == value)
     -%}
 
     <input
@@ -32,12 +32,12 @@
       name="{{ name_attr }}"
       value="{{ value | escape }}"
       form="{{ product_form_id }}"
-      {% if selected %}checked{% endif %}
+      {% if is_selected %}checked{% endif %}
     >
 
     <label
       for="{{ input_id }}"
-      class="image-swatch__item {% if selected %}is-selected{% endif %} {% if featured == blank %}is-empty{% endif %}"
+      class="image-swatch__item{% if is_selected %} is-selected{% endif %}{% if featured == blank %} is-empty{% endif %}"
       title="{{ value | escape }}"
       data-value="{{ value | escape }}"
       aria-label="{{ value | escape }}"
