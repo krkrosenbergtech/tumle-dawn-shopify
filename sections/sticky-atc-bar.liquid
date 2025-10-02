@@ -159,23 +159,6 @@
 </div>
 
 
-{%- comment -%} Mobile-only native select for Farve/Color {%- endcomment -%}
-<div class="tum-sticky-atc__mobile-picker">
-  <label class="visually-hidden">{{ swatch_option_name }}</label>
-  <select class="tum-mobile-variant" aria-label="{{ swatch_option_name }}">
-    {%- assign current_val = product.selected_or_first_available_variant.options[color_index] -%}
-    {%- assign seen_vals = '' -%}
-    {%- for variant in product.variants -%}
-      {%- assign this_val = variant.options[color_index] | strip -%}
-      {%- unless seen_vals contains this_val -%}
-        {%- assign seen_vals = seen_vals | append: this_val | append: '|' -%}
-        <option value="{{ this_val | escape }}" {% if this_val == current_val %}selected{% endif %}>
-          {{ this_val }}
-        </option>
-      {%- endunless -%}
-    {%- endfor -%}
-  </select>
-</div>
 
 
 
