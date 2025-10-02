@@ -77,55 +77,80 @@
   <div class="tum-sticky-atc__inner container">
     <!-- Left: thumbnail + price -->
     <div class="tum-sticky-atc__left">
-      <div class="tum-sticky-atc__thumbs" role="radiogroup" aria-label="{{ swatch_option_name }}">
-  {%- assign current_val = product.selected_or_first_available_variant.options[color_index] -%}
-  {%- assign seen_vals = '' -%}
-  {%- for variant in product.variants -%}
-    {%- assign this_val = variant.options[color_index] | strip -%}
-    {%- unless seen_vals contains this_val -%}
-      {%- assign seen_vals = seen_vals | append: this_val | append: '|' -%}
-      {%- assign rep_img = nil -%}
-      {%- for v2 in product.variants -%}
-  {%- assign v2_opt = v2.options[color_index] | strip -%}
-  {%- if v2_opt == this_val and v2.image -%}
-    {%- assign rep_img = v2.image -%}
-    {%- break -%}
-  {%- endif -%}
-{%- endfor -%}
+  <div class="tum-sticky-atc__left-visual">
+  {%- comment -%} Single current-variant image (mobile only) {%- endcomment -%}
+  <div class="tum-sticky-atc__thumb--single" aria-hidden="true">
+    {% assign v = product.selected_or_first_available_variant %}
+    {% if v and v.image %}
+      <img loading="lazy"
+           src="{{ v.image | image_url: width: 220 }}"
+           alt="{{ v.image.alt | escape }}"
+           width="{{ section.settings.thumb_size }}"
+           height="{{ section.settings.thumb_size }}">
+    {% elsif product.featured_image %}
+      <img loading="lazy"
+           src="{{ product.featured_image | image_url: width: 220 }}"
+           alt="{{ product.title | escape }}"
+           width="{{ section.settings.thumb_size }}"
+           height="{{ section.settings.thumb_size }}">
+    {% else %}
+      <div class="tum-sticky-atc__thumb--placeholder"></div>
+    {% endif %}
+  </div>
 
-      {%- capture input_id -%}tum-sw-{{ section.id }}-left-{{ forloop.index }}{%- endcapture -%}
-      <label class="tum-swatch tum-swatch--img" data-swatch="{{ this_val | escape }}">
-        <input type="radio"
-               class="tum-swatch__input"
-               name="tum_swatch_{{ section.id }}"
-               id="{{ input_id }}"
-               value="{{ this_val }}"
-               {% if this_val == current_val %}checked{% endif %}
-               data-option-index="{{ color_index }}">
-        <span class="tum-swatch__dot" aria-hidden="true">
-          {%- if rep_img -%}
-            <img loading="lazy"
-                 class="tum-swatch__img"
-                 src="{{ rep_img | image_url: width: 160, height: 160, crop: 'center' }}"
-                 alt="{{ this_val | escape }}"
-                 width="{{ section.settings.thumb_size }}"
-                 height="{{ section.settings.thumb_size }}">
-          {%- elsif product.featured_image -%}
-            <img loading="lazy"
-                 class="tum-swatch__img"
-                 src="{{ product.featured_image | image_url: width: 160, height: 160, crop: 'center' }}"
-                 alt="{{ product.title | escape }}"
-                 width="{{ section.settings.thumb_size }}"
-                 height="{{ section.settings.thumb_size }}">
-          {%- else -%}
-            <span class="tum-swatch__fallback" aria-hidden="true"></span>
+  {%- comment -%} Image swatches (desktop only) {%- endcomment -%}
+  <div class="tum-sticky-atc__thumbs" role="radiogroup" aria-label="{{ swatch_option_name }}">
+    {%- assign current_val = product.selected_or_first_available_variant.options[color_index] -%}
+    {%- assign seen_vals = '' -%}
+    {%- for variant in product.variants -%}
+      {%- assign this_val = variant.options[color_index] | strip -%}
+      {%- unless seen_vals contains this_val -%}
+        {%- assign seen_vals = seen_vals | append: this_val | append: '|' -%}
+        {%- assign rep_img = nil -%}
+        {%- for v2 in product.variants -%}
+          {%- assign v2_opt = v2.options[color_index] | strip -%}
+          {%- if v2_opt == this_val and v2.image -%}
+            {%- assign rep_img = v2.image -%}
+            {%- break -%}
           {%- endif -%}
-        </span>
-        <span class="visually-hidden">{{ this_val }}</span>
-      </label>
-    {%- endunless -%}
-  {%- endfor -%}
+        {%- endfor -%}
+        {%- capture input_id -%}tum-sw-{{ section.id }}-left-{{ forloop.index }}{%- endcapture -%}
+        <label class="tum-swatch tum-swatch--img" data-swatch="{{ this_val | escape }}">
+          <input type="radio"
+                 class="tum-swatch__input"
+                 name="tum_swatch_{{ section.id }}"
+                 id="{{ input_id }}"
+                 value="{{ this_val }}"
+                 {% if this_val == current_val %}checked{% endif %}
+                 data-option-index="{{ color_index }}">
+          <span class="tum-swatch__dot" aria-hidden="true">
+            {%- if rep_img -%}
+              <img loading="lazy"
+                   class="tum-swatch__img"
+                   src="{{ rep_img | image_url: width: 160, height: 160, crop: 'center' }}"
+                   alt="{{ this_val | escape }}"
+                   width="{{ section.settings.thumb_size }}"
+                   height="{{ section.settings.thumb_size }}">
+            {%- elsif product.featured_image -%}
+              <img loading="lazy"
+                   class="tum-swatch__img"
+                   src="{{ product.featured_image | image_url: width: 160, height: 160, crop: 'center' }}"
+                   alt="{{ product.title | escape }}"
+                   width="{{ section.settings.thumb_size }}"
+                   height="{{ section.settings.thumb_size }}">
+            {%- else -%}
+              <span class="tum-swatch__fallback" aria-hidden="true"></span>
+            {%- endif -%}
+          </span>
+          <span class="visually-hidden">{{ this_val }}</span>
+        </label>
+      {%- endunless -%}
+    {%- endfor -%}
+  </div>
 </div>
+
+
+
 
 
       <div class="tum-sticky-atc__pricing">
@@ -306,7 +331,7 @@
   const amountEl=root.querySelector('[data-price]');
   const compareEl=root.querySelector('[data-compare]');
   const suffixEl=root.querySelector('[data-suffix]');
-  const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
+  const thumbImg = root.querySelector('.tum-sticky-atc__thumb--single img');
   const stickyBtn=root.querySelector('[data-sticky-atc]');
   const idField=mainForm.querySelector('input[name="id"]');
 
