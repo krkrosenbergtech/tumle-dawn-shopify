@@ -327,46 +327,14 @@ function syncFromIdField(){
 
 
 
-// Theme events (Dawn & friends)
-document.addEventListener('variant:change', e => {
-  const v = e.detail?.variant;
-  if(v){ currentVariant = v; updateUI(v); }
-});
-document.addEventListener('product:variant-change', e => {
-  const v = e.detail?.variant;
-  if(v){ currentVariant = v; updateUI(v); }
-});
+document.addEventListener('variant:change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
+document.addEventListener('product:variant-change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
 
-// Generic fallback: whenever an option control changes, recompute the variant
-mainForm.addEventListener('change', e => {
-  if(!e.target || !/^\s*options\[[^\]]+\]\s*$/i.test(e.target.name || '')) return;
-  const opts = getSelectedOptionsFromForm();
-  const v = findVariantByOptions(opts);
-  if(v){ currentVariant = v; updateUI(v); }
-});
-
-// Also sync if the hidden id is changed programmatically
-if(idField){
-  idField.addEventListener('change', syncFromIdField);
-  // Observe attribute changes for themes that set value via setAttribute
-  new MutationObserver(syncFromIdField).observe(idField, { attributes: true, attributeFilter: ['value'] });
-}
-
-// Submit: TRUST the form’s current id so we always add the correct variant
-stickyBtn.addEventListener('click', e => {
+stickyBtn.addEventListener('click',e=>{
   e.preventDefault();
-  const idFromForm = idField ? String(idField.value) : '';
-  if(idFromForm){
-    const v = product.variants.find(v => String(v.id) === idFromForm);
-    if(v) currentVariant = v; // keep UI aligned
-  }
-  if(typeof mainForm.requestSubmit === 'function'){
-    mainForm.requestSubmit();
-  }else{
-    const submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
-    if(submitBtn) submitBtn.click();
-    else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-  }
+  if(idField&&String(idField.value)!==String(currentVariant.id)) idField.value=currentVariant.id;
+  if(typeof mainForm.requestSubmit==='function') mainForm.requestSubmit();
+  else{const submitBtn=mainForm.querySelector('[type="submit"],button[name="add"]');if(submitBtn) submitBtn.click();else mainForm.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));}
 });
 
 
