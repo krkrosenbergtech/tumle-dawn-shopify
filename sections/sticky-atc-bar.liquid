@@ -327,15 +327,57 @@ function syncFromIdField(){
 
 
 
-document.addEventListener('variant:change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
-document.addEventListener('product:variant-change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
-
-stickyBtn.addEventListener('click',e=>{
-  e.preventDefault();
-  if(idField&&String(idField.value)!==String(currentVariant.id)) idField.value=currentVariant.id;
-  if(typeof mainForm.requestSubmit==='function') mainForm.requestSubmit();
-  else{const submitBtn=mainForm.querySelector('[type="submit"],button[name="add"]');if(submitBtn) submitBtn.click();else mainForm.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));}
+// Keep sticky UI in sync when the theme fires variant events
+document.addEventListener('variant:change', function (e) {
+  var v = e && e.detail && e.detail.variant;
+  if (v) { currentVariant = v; updateUI(v); }
 });
+document.addEventListener('product:variant-change', function (e) {
+  var v = e && e.detail && e.detail.variant;
+  if (v) { currentVariant = v; updateUI(v); }
+});
+
+// Fallback: whenever an option control in the main form changes,
+// wait a tick for the theme to compute the new variant id, then sync from the id field.
+mainForm.addEventListener('change', function (e) {
+  if (!e || !e.target) return;
+  var name = e.target.name || '';
+  if (name.indexOf('options[') === 0) {
+    setTimeout(function () {
+      if (!idField) return;
+      var id = String(idField.value || '');
+      var v = product.variants.find(function (x) { return String(x.id) === id; });
+      if (v) { currentVariant = v; updateUI(v); }
+    }, 0);
+  }
+});
+
+// Also sync when the hidden id field itself changes (some themes set this directly)
+if (idField) {
+  idField.addEventListener('change', function () {
+    var id = String(idField.value || '');
+    var v = product.variants.find(function (x) { return String(x.id) === id; });
+    if (v) { currentVariant = v; updateUI(v); }
+  });
+}
+
+// Submit: TRUST the form’s id so we always add the currently selected variant
+stickyBtn.addEventListener('click', function (e) {
+  e.preventDefault();
+  var idFromForm = idField ? String(idField.value || '') : '';
+  if (idFromForm) {
+    var v = product.variants.find(function (x) { return String(x.id) === idFromForm; });
+    if (v) currentVariant = v; // keep local state aligned
+  }
+  if (typeof mainForm.requestSubmit === 'function') {
+    mainForm.requestSubmit();
+  } else {
+    var submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
+    if (submitBtn) submitBtn.click();
+    else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+  }
+});
+
 
 
 
