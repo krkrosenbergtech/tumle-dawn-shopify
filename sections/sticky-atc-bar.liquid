@@ -219,6 +219,79 @@
   const country=root.dataset.country||'';
   const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
 
+
+
+
+
+
+
+
+
+
+
+// Map product option name -> index (so we can read the form reliably)
+const optionIndexByName = {};
+(product.options || []).forEach((name, idx) => { optionIndexByName[name] = idx; });
+
+// Build an options array from the main product form's current UI (selects/radios)
+function getSelectedOptionsFromForm(){
+  const opts = new Array(product.options?.length || 0);
+  // SELECT inputs: <select name="options[Color]">
+  mainForm.querySelectorAll('select[name^="options["]').forEach(sel => {
+    const name = sel.name.match(/^options\[(.*)\]$/)?.[1] || '';
+    const idx = optionIndexByName[name];
+    if(idx !== undefined) opts[idx] = (sel.value || '').trim();
+  });
+  // RADIO inputs: <input type="radio" name="options[Color]" checked>
+  mainForm.querySelectorAll('input[type="radio"][name^="options["]:checked').forEach(r => {
+    const name = r.name.match(/^options\[(.*)\]$/)?.[1] || '';
+    const idx = optionIndexByName[name];
+    if(idx !== undefined) opts[idx] = (r.value || '').trim();
+  });
+  // Fallback to currentVariant to fill any gaps
+  if(currentVariant && currentVariant.options){
+    for(let i=0;i<opts.length;i++){
+      if(!opts[i]) opts[i] = (currentVariant.options[i] || '').trim();
+    }
+  }
+  return opts;
+}
+
+// Find the variant that matches a given options array
+function findVariantByOptions(optionsArr){
+  return product.variants.find(v => {
+    if(!v || !v.options) return false;
+    for(let i=0;i<optionsArr.length;i++){
+      if((v.options[i]||'').trim() !== (optionsArr[i]||'').trim()) return false;
+    }
+    return true;
+  }) || null;
+}
+
+// Keep currentVariant in sync with the hidden id field
+function syncFromIdField(){
+  if(!idField) return;
+  const id = String(idField.value || '');
+  const v = product.variants.find(v => String(v.id) === id);
+  if(v){ currentVariant = v; updateUI(v); }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   function formatAmount(cents){
     const amount=cents/100;
     return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
