@@ -64,6 +64,7 @@
   class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
   id="tum-sticky-atc-{{ section.id }}"
   data-show-on="{{ section.settings.show_on }}"
+  data-swatch-name="{{ swatch_option_name }}"
   data-breakpoint="{{ section.settings.breakpoint }}"
   data-suffix="{{ suffix | escape }}"
   data-country="{{ country_code }}"
