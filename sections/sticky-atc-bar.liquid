@@ -316,16 +316,49 @@ function syncFromIdField(){
   let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
   updateUI(currentVariant);
 
-  document.addEventListener('variant:change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
-  document.addEventListener('product:variant-change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
 
+
+
+
+
+
+
+
+
+
+
+// Theme events (Dawn & friends)
+document.addEventListener('variant:change', e => {
+  const v = e.detail?.variant;
+  if(v){ currentVariant = v; updateUI(v); }
+});
+document.addEventListener('product:variant-change', e => {
+  const v = e.detail?.variant;
+  if(v){ currentVariant = v; updateUI(v); }
+});
+
+// Generic fallback: whenever an option control changes, recompute the variant
+mainForm.addEventListener('change', e => {
+  if(!e.target || !/^\s*options\[[^\]]+\]\s*$/i.test(e.target.name || '')) return;
+  const opts = getSelectedOptionsFromForm();
+  const v = findVariantByOptions(opts);
+  if(v){ currentVariant = v; updateUI(v); }
+});
+
+// Also sync if the hidden id is changed programmatically
+if(idField){
+  idField.addEventListener('change', syncFromIdField);
+  // Observe attribute changes for themes that set value via setAttribute
+  new MutationObserver(syncFromIdField).observe(idField, { attributes: true, attributeFilter: ['value'] });
+}
+
+// Submit: TRUST the form’s current id so we always add the correct variant
 stickyBtn.addEventListener('click', e => {
   e.preventDefault();
-  // Trust the main product form's current variant id
   const idFromForm = idField ? String(idField.value) : '';
   if(idFromForm){
     const v = product.variants.find(v => String(v.id) === idFromForm);
-    if(v) currentVariant = v; // keep UI/state aligned
+    if(v) currentVariant = v; // keep UI aligned
   }
   if(typeof mainForm.requestSubmit === 'function'){
     mainForm.requestSubmit();
@@ -335,6 +368,19 @@ stickyBtn.addEventListener('click', e => {
     else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
   }
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
   const mqMobile=window.matchMedia('(max-width:989px)');
