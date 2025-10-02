@@ -105,27 +105,15 @@
       </div>
     </div>
 
-    <!-- Center: swatches only if >1 -->
-    <div class="tum-sticky-atc__center">
-      {% if show_swatches %}
-        <div class="tum-sticky-atc__swatches" role="radiogroup" aria-label="{{ swatch_option_name }}">
-          {% assign current_val = product.selected_or_first_available_variant.options[color_index] %}
-          {% assign seen_vals = '' %}
-          {% for variant in product.variants %}
-            {% assign this_val = variant.options[color_index] | strip %}
-            {% unless seen_vals contains this_val %}
-              {% assign seen_vals = seen_vals | append: this_val | append: '|' %}
-              {% capture input_id %}tum-sw-{{ section.id }}-{{ forloop.index }}{% endcapture %}
-              <label class="tum-swatch" data-swatch="{{ this_val | escape }}">
-                <input type="radio" class="tum-swatch__input" name="tum_swatch_{{ section.id }}" id="{{ input_id }}" value="{{ this_val }}" {% if this_val == current_val %}checked{% endif %} data-option-index="{{ color_index }}">
-                <span class="tum-swatch__dot"></span>
-                <span class="visually-hidden">{{ this_val }}</span>
-              </label>
-            {% endunless %}
-          {% endfor %}
-        </div>
-      {% endif %}
-    </div>
+
+
+
+
+
+
+
+
+    
 
     <!-- Right: CTA -->
     <div class="tum-sticky-atc__right">
