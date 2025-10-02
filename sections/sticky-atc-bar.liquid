@@ -399,21 +399,6 @@ stickyBtn.addEventListener('click', function (e) {
 
 
 
-// Prevent Dawn from auto-scrolling the page when variant changes
-document.addEventListener('variant:change', function(e){
-  if (e && e.detail && e.detail.variant) {
-    // Cancel focus / scroll behavior if theme tries it
-    if (document.activeElement) {
-      document.activeElement.blur();
-    }
-    // Overwrite Shopify's scroll behavior
-    if (typeof e.preventDefault === 'function') {
-      e.preventDefault();
-    }
-    // Do not allow any hash or anchor scroll jumps
-    history.replaceState(null, '', window.location.href.split('#')[0]);
-  }
-}, true); // capture = true ensures we stop it before Dawn's listener
 
 
 
