@@ -272,16 +272,39 @@
 
 
 
-/* Left swatch list (replaces the single thumbnail) */
+/* Left visuals container (holds single image + desktop swatches) */
+.tum-sticky-atc__left-visual{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* Single current-variant thumb (mobile view) */
+.tum-sticky-atc__thumb--single{
+  width: var(--thumb-size);
+  height: var(--thumb-size);
+  border-radius: 999px;
+  overflow: hidden;
+  background: #f3f3f3;
+  display: none; /* hidden by default, enabled on mobile below */
+  align-items: center;
+  justify-content: center;
+}
+.tum-sticky-atc__thumb--single img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* Desktop image swatches */
 .tum-sticky-atc__thumbs{
   display:flex;
   gap:10px;
   align-items:center;
   overflow:auto;
-  max-width: calc(2 * var(--thumb-size) + 40px); /* show a couple of swatches */
 }
 
-/* Image swatches */
+/* Image swatches visuals */
 .tum-swatch--img .tum-swatch__dot{
   width: var(--thumb-size);
   height: var(--thumb-size);
@@ -293,26 +316,28 @@
   overflow: hidden;
   background: #f3f3f3;
 }
-
 .tum-swatch__img{
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
+.tum-swatch__input:checked + .tum-swatch__dot{ border-color: #111; }
+.tum-swatch__fallback{ width:100%; height:100%; background:#eaeaea; border-radius:inherit; }
 
-/* Selected ring */
-.tum-swatch__input:checked + .tum-swatch__dot{
-  border-color: #111;
+/* Mobile (< 990px): show ONE image, hide desktop swatches */
+@media (max-width: 989px){
+  .tum-sticky-atc__thumb--single{ display:flex; }
+  .tum-sticky-atc__thumbs{ display:none; }
+  .tum-sticky-atc__center{ display:none; } /* optional: saves space */
 }
 
-/* Optional small placeholder */
-.tum-swatch__fallback{
-  width: 100%;
-  height: 100%;
-  background: #eaeaea;
-  border-radius: inherit;
+/* Desktop (>= 990px): show swatches, hide the single image */
+@media (min-width: 990px){
+  .tum-sticky-atc__thumb--single{ display:none; }
+  .tum-sticky-atc__thumbs{ display:flex; }
 }
+
 
 /* Desktop pointer cursor for the sticky ATC button */
 @media (hover:hover) and (pointer:fine){
