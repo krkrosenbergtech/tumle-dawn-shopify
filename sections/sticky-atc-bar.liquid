@@ -261,6 +261,50 @@
   document.addEventListener('variant:change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
   document.addEventListener('product:variant-change',e=>{const v=e.detail?.variant;if(v){currentVariant=v;updateUI(v);}});
 
+
+
+  
+/* Sticky swatch → select matching variant while preserving other options */
+const swatchInputs = root.querySelectorAll('.tum-swatch__input');
+if(swatchInputs.length && colorIndex !== null){
+  swatchInputs.forEach(input => {
+    input.addEventListener('change', () => {
+      const chosenColor = (input.value || '').trim();
+
+      // Keep current selections for other options, only swap the color option
+      const desiredOptions = currentVariant ? [...currentVariant.options] : (product.variants[0]?.options || []);
+      desiredOptions[colorIndex] = chosenColor;
+
+      // Exact match on all options; fallback to any variant with the chosen color
+      const next = product.variants.find(v => {
+        if(!v?.options) return false;
+        for(let i=0;i<desiredOptions.length;i++){
+          if((v.options[i]||'').trim() !== (desiredOptions[i]||'').trim()) return false;
+        }
+        return true;
+      }) || product.variants.find(v => (v.options?.[colorIndex]||'').trim() === chosenColor);
+
+      if(next){
+        currentVariant = next;
+
+        // Sync hidden id in the main product form so Add to Cart uses the selected variant
+        if(idField && String(idField.value) !== String(next.id)){
+          idField.value = next.id;
+          // Notify any theme listeners
+          const evt = new CustomEvent('variant:change', { bubbles: true, detail: { variant: next } });
+          document.dispatchEvent(evt);
+        }
+
+        updateUI(next);
+      }
+    });
+  });
+}
+
+
+
+
+
   stickyBtn.addEventListener('click',e=>{
     e.preventDefault();
     if(idField&&String(idField.value)!==String(currentVariant.id)) idField.value=currentVariant.id;
