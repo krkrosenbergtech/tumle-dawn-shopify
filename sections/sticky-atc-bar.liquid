@@ -446,12 +446,23 @@ if(swatchInputs.length && colorIndex !== null){
 
 
 
-  stickyBtn.addEventListener('click',e=>{
-    e.preventDefault();
-    if(idField&&String(idField.value)!==String(currentVariant.id)) idField.value=currentVariant.id;
-    if(typeof mainForm.requestSubmit==='function') mainForm.requestSubmit();
-    else{const submitBtn=mainForm.querySelector('[type="submit"],button[name="add"]');if(submitBtn) submitBtn.click();else mainForm.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));}
-  });
+ stickyBtn.addEventListener('click', e => {
+  e.preventDefault();
+  // Always trust the product form's current variant id
+  const idFromForm = idField ? String(idField.value) : '';
+  if(idFromForm){
+    const v = product.variants.find(v => String(v.id) === idFromForm);
+    if(v) currentVariant = v; // keep local state aligned
+  }
+  if(typeof mainForm.requestSubmit === 'function'){
+    mainForm.requestSubmit();
+  }else{
+    const submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
+    if(submitBtn) submitBtn.click();
+    else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+  }
+});
+
 
   const mqMobile=window.matchMedia('(max-width:989px)');
   let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
