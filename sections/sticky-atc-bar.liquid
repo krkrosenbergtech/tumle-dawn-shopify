@@ -381,18 +381,6 @@ stickyBtn.addEventListener('click', function (e) {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
   const mqMobile=window.matchMedia('(max-width:989px)');
   let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
   function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
@@ -400,6 +388,38 @@ stickyBtn.addEventListener('click', function (e) {
   mqMobile.addEventListener?mqMobile.addEventListener('change',mountVisibility):mqMobile.addListener(mountVisibility);
   mountVisibility();
 })();
+
+
+
+
+
+
+
+
+
+
+
+// Prevent Dawn from auto-scrolling the page when variant changes
+document.addEventListener('variant:change', function(e){
+  if (e && e.detail && e.detail.variant) {
+    // Cancel focus / scroll behavior if theme tries it
+    if (document.activeElement) {
+      document.activeElement.blur();
+    }
+    // Overwrite Shopify's scroll behavior
+    if (typeof e.preventDefault === 'function') {
+      e.preventDefault();
+    }
+    // Do not allow any hash or anchor scroll jumps
+    history.replaceState(null, '', window.location.href.split('#')[0]);
+  }
+}, true); // capture = true ensures we stop it before Dawn's listener
+
+
+
+
+
+
 </script>
 
 {% schema %}
