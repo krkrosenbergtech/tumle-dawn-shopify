@@ -8,10 +8,16 @@
 
 {% if request.page_type == 'product' and product %}
 {%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
+
+{%- assign swatch_option_name_down = swatch_option_name | strip | downcase -%}
 {%- assign color_index = nil -%}
 {%- for option in product.options_with_values -%}
-  {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
+  {%- assign opt_name_down = option.name | strip | downcase -%}
+  {%- if opt_name_down == swatch_option_name_down -%}
+    {%- assign color_index = forloop.index0 -%}
+  {%- endif -%}
 {%- endfor -%}
+
 
 {%- assign show_swatches = false -%}
 {%- if color_index != nil -%}
