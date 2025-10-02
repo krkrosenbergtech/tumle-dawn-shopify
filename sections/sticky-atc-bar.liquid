@@ -231,6 +231,8 @@
   const suffix=root.dataset.suffix||'';
   const country=root.dataset.country||'';
   const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
+  const colorIndex = root.dataset.colorIndex ? parseInt(root.dataset.colorIndex, 10) : null;
+
 
   function formatAmount(cents){
     const amount=cents/100;
