@@ -60,13 +60,8 @@
 
 
 <section
-  class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
-  id="tum-sticky-atc-{{ section.id }}"
-  data-show-on="{{ section.settings.show_on }}"
-  data-breakpoint="{{ section.settings.breakpoint }}"
-  data-suffix="{{ suffix | escape }}"
-  data-country="{{ country_code }}"
-  style="
+  <section class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}" id="tum-sticky-atc-{{ section.id }}" data-show-on="{{ section.settings.show_on }}" data-breakpoint="{{ section.settings.breakpoint }}" data-suffix="{{ suffix | escape }}" data-country="{{ country_code }}" data-color-index="{{ color_index }}" style="
+
     --btn-bg: {{ section.settings.button_bg }};
     --btn-text: {{ section.settings.button_text }};
     --btn-radius: {{ section.settings.button_radius }}px;
