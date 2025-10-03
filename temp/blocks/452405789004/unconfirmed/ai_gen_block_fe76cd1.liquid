@@ -1,6 +1,487 @@
+{% doc %}
+  @prompt
+    BUild a section where we have rows on the left side and a video auto-playing on the right side, Looks good, now I would like to add 5 features and the section should follow the theme padding. THe video is dimensions 1080 × 1440
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-content-video-section-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    gap: {{ block.settings.gap }}px;
+    padding: 0 {{ settings.spacing_grid_horizontal }}px;
+    margin: {{ settings.spacing_sections }}px 0;
+    background-color: {{ block.settings.background_color }};
+    border-radius: {{ block.settings.border_radius }}px;
+    min-height: {{ block.settings.min_height }}px;
+    max-width: {{ settings.page_width }}px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ai-content-video-content-{{ ai_gen_id }} {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: {{ block.settings.row_gap }}px;
+    padding: {{ block.settings.content_padding }}px;
+  }
+
+  .ai-content-video-row-{{ ai_gen_id }} {
+    padding: {{ block.settings.row_padding }}px;
+    background-color: {{ block.settings.row_background_color }};
+    border-radius: {{ block.settings.row_border_radius }}px;
+    border: {{ block.settings.row_border_width }}px solid {{ block.settings.row_border_color }};
+  }
+
+  .ai-content-video-row-title-{{ ai_gen_id }} {
+    font-size: {{ block.settings.title_font_size }}px;
+    font-weight: 600;
+    color: {{ block.settings.title_color }};
+    margin: 0 0 8px 0;
+    font-family: {{ settings.type_header_font.family }}, {{ settings.type_header_font.fallback_families }};
+  }
+
+  .ai-content-video-row-text-{{ ai_gen_id }} {
+    font-size: {{ block.settings.text_font_size }}px;
+    color: {{ block.settings.text_color }};
+    margin: 0;
+    line-height: 1.5;
+    font-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
+  }
+
+  .ai-content-video-video-container-{{ ai_gen_id }} {
+    flex: 1;
+    position: relative;
+    border-radius: {{ block.settings.video_border_radius }}px;
+    overflow: hidden;
+    background-color: #f4f4f4;
+    aspect-ratio: 1080 / 1440;
+    max-width: 400px;
+  }
+
+  .ai-content-video-video-{{ ai_gen_id }} {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: {{ block.settings.video_border_radius }}px;
+  }
+
+  .ai-content-video-placeholder-{{ ai_gen_id }} {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f4;
+    border-radius: {{ block.settings.video_border_radius }}px;
+    position: relative;
+  }
+
+  .ai-content-video-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    max-width: 200px;
+    max-height: 200px;
+    opacity: 0.5;
+  }
+
+  .ai-content-video-empty-state-{{ ai_gen_id }} {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 20px;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-content-video-section-{{ ai_gen_id }} {
+      flex-direction: {{ block.settings.mobile_layout }};
+      gap: {{ block.settings.gap | times: 0.75 }}px;
+      padding: 0 {{ settings.spacing_grid_horizontal | times: 0.75 }}px;
+    }
+
+    .ai-content-video-content-{{ ai_gen_id }} {
+      padding: {{ block.settings.content_padding | times: 0.75 }}px;
+    }
+
+    .ai-content-video-row-title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.title_font_size | times: 0.9 }}px;
+    }
+
+    .ai-content-video-row-text-{{ ai_gen_id }} {
+      font-size: {{ block.settings.text_font_size | times: 0.9 }}px;
+    }
+
+    .ai-content-video-video-container-{{ ai_gen_id }} {
+      max-width: 100%;
+      aspect-ratio: 1080 / 1440;
+    }
+  }
+{% endstyle %}
+
+<div
+  class="ai-content-video-section-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-content-video-content-{{ ai_gen_id }}">
+    {% for i in (1..5) %}
+      {% liquid
+        assign title_key = 'row_' | append: i | append: '_title'
+        assign text_key = 'row_' | append: i | append: '_text'
+        assign enabled_key = 'row_' | append: i | append: '_enabled'
+        
+        assign row_title = block.settings[title_key]
+        assign row_text = block.settings[text_key]
+        assign row_enabled = block.settings[enabled_key]
+      %}
+      
+      {% if row_enabled and row_title != blank %}
+        <div class="ai-content-video-row-{{ ai_gen_id }}">
+          <h3 class="ai-content-video-row-title-{{ ai_gen_id }}">{{ row_title }}</h3>
+          {% if row_text != blank %}
+            <div class="ai-content-video-row-text-{{ ai_gen_id }}">{{ row_text }}</div>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="ai-content-video-video-container-{{ ai_gen_id }}">
+    {% if block.settings.video %}
+      <video
+        class="ai-content-video-video-{{ ai_gen_id }}"
+        autoplay
+        muted
+        loop
+        playsinline
+        {% if block.settings.video_controls %}controls{% endif %}
+      >
+        <source src="{{ block.settings.video }}" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    {% else %}
+      <div class="ai-content-video-placeholder-{{ ai_gen_id }}">
+        {{ 'image' | placeholder_svg_tag }}
+        <div class="ai-content-video-empty-state-{{ ai_gen_id }}">
+          Next, add a video
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Content with video",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "mobile_layout",
+      "label": "Mobile layout",
+      "options": [
+        {
+          "value": "column",
+          "label": "Stack vertically"
+        },
+        {
+          "value": "column-reverse",
+          "label": "Video on top"
+        }
+      ],
+      "default": "column"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "min": 20,
+      "max": 80,
+      "step": 10,
+      "unit": "px",
+      "label": "Gap between content and video",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "content_padding",
+      "min": 20,
+      "max": 80,
+      "step": 10,
+      "unit": "px",
+      "label": "Content padding",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "min_height",
+      "min": 300,
+      "max": 800,
+      "step": 50,
+      "unit": "px",
+      "label": "Minimum height",
+      "default": 400
+    },
+    {
+      "type": "range",
+      "id": "border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Section border radius",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#635063"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "title_font_size",
+      "min": 16,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Title font size",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "text_font_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Text font size",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Row style"
+    },
+    {
+      "type": "range",
+      "id": "row_gap",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Gap between rows",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "row_padding",
+      "min": 10,
+      "max": 40,
+      "step": 5,
+      "unit": "px",
+      "label": "Row padding",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "row_background_color",
+      "label": "Row background color",
+      "default": "#f8f8f8"
+    },
+    {
+      "type": "range",
+      "id": "row_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Row border radius",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "row_border_width",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "unit": "px",
+      "label": "Row border width",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "row_border_color",
+      "label": "Row border color",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "header",
+      "content": "Video"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video"
+    },
+    {
+      "type": "checkbox",
+      "id": "video_controls",
+      "label": "Show video controls",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "video_border_radius",
+      "min": 0,
+      "max": 20,
+      "step": 2,
+      "unit": "px",
+      "label": "Video border radius",
+      "default": 8
+    },
+    {
+      "type": "header",
+      "content": "Feature 1"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_1_enabled",
+      "label": "Enable feature 1",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_1_title",
+      "label": "Title",
+      "default": "Feature One"
+    },
+    {
+      "type": "richtext",
+      "id": "row_1_text",
+      "label": "Text",
+      "default": "<p>Describe your first key feature or benefit here.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Feature 2"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_2_enabled",
+      "label": "Enable feature 2",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_2_title",
+      "label": "Title",
+      "default": "Feature Two"
+    },
+    {
+      "type": "richtext",
+      "id": "row_2_text",
+      "label": "Text",
+      "default": "<p>Describe your second key feature or benefit here.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Feature 3"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_3_enabled",
+      "label": "Enable feature 3",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_3_title",
+      "label": "Title",
+      "default": "Feature Three"
+    },
+    {
+      "type": "richtext",
+      "id": "row_3_text",
+      "label": "Text",
+      "default": "<p>Describe your third key feature or benefit here.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Feature 4"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_4_enabled",
+      "label": "Enable feature 4",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_4_title",
+      "label": "Title",
+      "default": "Feature Four"
+    },
+    {
+      "type": "richtext",
+      "id": "row_4_text",
+      "label": "Text",
+      "default": "<p>Describe your fourth key feature or benefit here.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Feature 5"
+    },
+    {
+      "type": "checkbox",
+      "id": "row_5_enabled",
+      "label": "Enable feature 5",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "row_5_title",
+      "label": "Title",
+      "default": "Feature Five"
+    },
+    {
+      "type": "richtext",
+      "id": "row_5_text",
+      "label": "Text",
+      "default": "<p>Describe your fifth key feature or benefit here.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Content with video"
+    }
+  ]
+}
 {% endschema %}
