@@ -374,6 +374,49 @@
         "include_margins": true
       }
     },
+    "rich_text_3gnUem": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nF7BEM": {
+          "type": "heading",
+          "settings": {
+            "heading": "Fortæl om dit brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_ekCnba": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Del oplysninger om dit brand med dine kunder. Beskriv et produkt, del meddelelser, eller byd velkommen til din butik.</p>"
+          }
+        },
+        "button_WMq67m": {
+          "type": "button",
+          "settings": {
+            "button_label": "Knaptekst",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_nF7BEM",
+        "text_ekCnba",
+        "button_WMq67m"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "ss_testimonial_8_c8RG8H": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -900,6 +943,7 @@
     "rich_text_rrbarX",
     "multirow_C8aPPW",
     "1737705978ee39b19b",
+    "rich_text_3gnUem",
     "ss_testimonial_8_c8RG8H",
     "multicolumn_cX97AV",
     "ss_scrolling_images_hzRnPp",
