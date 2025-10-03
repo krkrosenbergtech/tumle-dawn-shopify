@@ -7,405 +7,330 @@
 {% endcomment %}
 
 {% if request.page_type == 'product' and product %}
-{%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
-{%- assign color_index = nil -%}
-{%- for option in product.options_with_values -%}
-  {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
-{%- endfor -%}
-
-{%- assign show_swatches = false -%}
-{%- if color_index != nil -%}
-  {%- assign _seen = '' -%}{%- assign _count = 0 -%}
-  {%- for variant in product.variants -%}
-    {%- assign val = variant.options[color_index] | strip -%}
-    {%- unless _seen contains val -%}
-      {%- assign _seen = _seen | append: val | append: '|' -%}
-      {%- assign _count = _count | plus: 1 -%}
-    {%- endunless -%}
+  {%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
+  {%- assign color_index = nil -%}
+  {%- for option in product.options_with_values -%}
+    {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
   {%- endfor -%}
-  {%- if _count > 1 -%}{%- assign show_swatches = true -%}{%- endif -%}
-{%- endif -%}
 
-{%- assign country_code = localization.country.iso_code | default: shop.country | upcase -%}
-{%- assign suffix = 'USD' -%}
-{%- if country_code == 'DK' or shop.currency == 'DKK' -%}
-  {%- assign suffix = 'kr.' -%}
-{%- elsif country_code == 'SE' or shop.currency == 'SEK' -%}
-  {%- assign suffix = 'kr' -%}
-{%- endif -%}
+  {%- assign show_swatches = false -%}
+  {%- if color_index != nil -%}
+    {%- assign _seen = '' -%}{%- assign _count = 0 -%}
+    {%- for variant in product.variants -%}
+      {%- assign val = variant.options[color_index] | strip -%}
+      {%- unless _seen contains val -%}
+        {%- assign _seen = _seen | append: val | append: '|' -%}
+        {%- assign _count = _count | plus: 1 -%}
+      {%- endunless -%}
+    {%- endfor -%}
+    {%- if _count > 1 -%}{%- assign show_swatches = true -%}{%- endif -%}
+  {%- endif -%}
 
+  {%- assign country_code = localization.country.iso_code | default: shop.country | upcase -%}
+  {%- assign suffix = 'USD' -%}
+  {%- if country_code == 'DK' or shop.currency == 'DKK' -%}
+    {%- assign suffix = 'kr.' -%}
+  {%- elsif country_code == 'SE' or shop.currency == 'SEK' -%}
+    {%- assign suffix = 'kr' -%}
+  {%- endif -%}
 
-{%- comment -%} Button label translation by language {%- endcomment -%}
-{%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
+  {%- comment -%} Button label translation by language {%- endcomment -%}
+  {%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
 
-{%- assign button_label = section.settings.button_label -%} {# fallback #}
+  {%- assign button_label = section.settings.button_label -%} {%- comment -%}fallback{%- endcomment -%}
+  {%- if lang == 'sv' -%}
+    {%- assign button_label = 'KÖP NU' -%}
+  {%- elsif lang == 'da' -%}
+    {%- assign button_label = 'LÆG I KURV' -%}
+  {%- else -%}
+    {%- assign button_label = 'ADD TO CART' -%}
+  {%- endif -%}
 
-{%- if lang == 'sv' -%}
-  {%- assign button_label = 'KÖP NU' -%}
-{%- elsif lang == 'da' -%}
-  {%- assign button_label = 'LÆG I KURV' -%}
-{%- else -%}
-  {%- assign button_label = 'ADD TO CART' -%}
-{%- endif -%}
+  <section
+    class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
+    id="tum-sticky-atc-{{ section.id }}"
+    data-show-on="{{ section.settings.show_on }}"
+    data-breakpoint="{{ section.settings.breakpoint }}"
+    data-suffix="{{ suffix | escape }}"
+    data-country="{{ country_code }}"
+    style="
+      --btn-bg: {{ section.settings.button_bg }};
+      --btn-text: {{ section.settings.button_text }};
+      --btn-radius: {{ section.settings.button_radius }}px;
+      --btn-font: {{ section.settings.button_font_size }}px;
+      --thumb-size: {{ section.settings.thumb_size }}px;
+      --price-font: {{ section.settings.price_font_size }}px;
+      --price-color: {{ section.settings.price_color }};
+      --compare-font: {{ section.settings.compare_font_size }}px;
+      --compare-color: {{ section.settings.compare_color }};
+    "
+    aria-hidden="true"
+  >
+    <div class="tum-sticky-atc__inner container">
+      <!-- Left: thumbnail + price -->
+      <div class="tum-sticky-atc__left">
+        <div class="tum-sticky-atc__thumb" aria-hidden="true">
+          {% assign v = product.selected_or_first_available_variant %}
+          {% if v and v.image %}
+            <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+          {% elsif product.featured_image %}
+            <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+          {% else %}
+            <div class="tum-sticky-atc__thumb--placeholder"></div>
+          {% endif %}
+        </div>
 
-
-
-
-
-
-<section
-  class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
-  id="tum-sticky-atc-{{ section.id }}"
-  data-show-on="{{ section.settings.show_on }}"
-  data-breakpoint="{{ section.settings.breakpoint }}"
-  data-suffix="{{ suffix | escape }}"
-  data-country="{{ country_code }}"
-  style="
-    --btn-bg: {{ section.settings.button_bg }};
-    --btn-text: {{ section.settings.button_text }};
-    --btn-radius: {{ section.settings.button_radius }}px;
-    --btn-font: {{ section.settings.button_font_size }}px;
-    --thumb-size: {{ section.settings.thumb_size }}px;
-    --price-font: {{ section.settings.price_font_size }}px;
-    --price-color: {{ section.settings.price_color }};
-    --compare-font: {{ section.settings.compare_font_size }}px;
-    --compare-color: {{ section.settings.compare_color }};
-  "
-  aria-hidden="true"
->
-  <div class="tum-sticky-atc__inner container">
-    <!-- Left: thumbnail + price -->
-    <div class="tum-sticky-atc__left">
-      <div class="tum-sticky-atc__thumb" aria-hidden="true">
-        {% assign v = product.selected_or_first_available_variant %}
-        {% if v and v.image %}
-          <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-        {% elsif product.featured_image %}
-          <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-        {% else %}
-          <div class="tum-sticky-atc__thumb--placeholder"></div>
-        {% endif %}
+        <div class="tum-sticky-atc__pricing">
+          {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
+          <span class="tum-sticky-atc__amount-wrap">
+            <span class="tum-sticky-atc__amount" data-price>
+              {{ pv.price | money_without_trailing_zeros }}
+            </span>
+            <span class="tum-sticky-atc__suffix" data-suffix>{{ suffix }}</span>
+          </span>
+          {% if pv.compare_at_price > pv.price %}
+            <span class="tum-sticky-atc__compare" data-compare>
+              {{ pv.compare_at_price | money_without_trailing_zeros }} {{ suffix }}
+            </span>
+          {% else %}
+            <span class="tum-sticky-atc__compare is-hidden" data-compare></span>
+          {% endif %}
+        </div>
       </div>
 
-      <div class="tum-sticky-atc__pricing">
-        {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
-        <span class="tum-sticky-atc__amount-wrap">
-          <span class="tum-sticky-atc__amount" data-price>
-            {{ pv.price | money_without_trailing_zeros }}
-          </span>
-          <span class="tum-sticky-atc__suffix" data-suffix>{{ suffix }}</span>
-        </span>
-        {% if pv.compare_at_price > pv.price %}
-          <span class="tum-sticky-atc__compare" data-compare>
-            {{ pv.compare_at_price | money_without_trailing_zeros }} {{ suffix }}
-          </span>
-        {% else %}
-          <span class="tum-sticky-atc__compare is-hidden" data-compare></span>
-        {% endif %}
+      <!-- Right: CTA -->
+      <div class="tum-sticky-atc__right">
+        <button type="button" class="tum-sticky-atc__button" data-sticky-atc>
+          {{ button_label }}
+        </button>
       </div>
     </div>
 
+    <script type="application/json" data-product-json>
+      {{ product | json }}
+    </script>
+  </section>
 
-
-
-
-
-
-
-
-
-
-    <!-- Right: CTA -->
-    <div class="tum-sticky-atc__right">
-      <button type="button" class="tum-sticky-atc__button" data-sticky-atc>
-        {{ button_label }}
-      </button>
-    </div>
-  </div>
-
-  <script type="application/json" data-product-json>
-    {{ product | json }}
-  </script>
-</section>
-{% endif %}
-
-<style>
-  .tum-sticky-atc{
-    position: fixed; left:0; right:0; bottom:-140px;
-    background:#fff;
-    border-top:1px solid #e5e5e5;
-    box-shadow: 0 -10px 40px rgba(0,0,0,.06);
-    transition: transform .32s ease, bottom .32s ease;
-    transform: translateY(140px);
-    z-index: 50;
-
-  }
-  .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
-
-  .tum-sticky-atc .container{
-    max-width: var(--page-width, 1200px);
-    margin:0 auto;
-    padding: 14px;
-    display:grid; 
-    gap: 12px; 
-    align-items: center;
-        height: 96px;
-  }
-  .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
-  .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
-  .tum-sticky-atc.no-swatches .tum-sticky-atc__center{ display:none; }
-
-  .tum-sticky-atc__left{ display:flex; align-items:center; gap:12px; min-width:0; }
-  .tum-sticky-atc__thumb{ width:var(--thumb-size); height:var(--thumb-size); border-radius:999px; overflow:hidden; background:#f3f3f3; display:flex; align-items:center; justify-content:center; }
-  .tum-sticky-atc__thumb img{ width:100%; height:100%; object-fit:cover; }
-  .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
-
-  /* Price + suffix tightly grouped */
-  .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
-  .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
-  .tum-sticky-atc__amount,
-  .tum-sticky-atc__suffix{
-    font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
-  }
-  .tum-sticky-atc__compare{
-    font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a);
-    text-decoration:line-through; opacity:.6;
-  }
-  .is-hidden{ display:none; }
-
-  .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
-  .tum-swatch{ display:inline-flex; align-items:center; cursor:pointer; }
-  .tum-swatch__input{ position:absolute; opacity:0; }
-  .tum-swatch__dot{ width:28px; height:28px; border-radius:999px; border:2px solid #d7d7d7; background:#ddd; }
-  .tum-swatch__input:checked + .tum-swatch__dot{ border-color:#111; }
-
-  .tum-sticky-atc__right{ display:flex; justify-content:flex-end; }
-  .tum-sticky-atc__button{
-    width:100%; 
-    max-width: 360px;
-    padding:16px 32px;
-    border-radius:var(--btn-radius,14px);
-    border:none; background:var(--btn-bg,#111); color:var(--btn-text,#fff);
-    font-weight:400; font-size:var(--btn-font,16px);
-    transition:filter .2s ease, transform .02s ease;
-  }
-  .tum-sticky-atc__button:hover{ filter:brightness(1.05); }
-  .tum-sticky-atc__button:active{ transform:translateY(1px); }
-  .tum-sticky-atc__button[disabled]{ opacity:.5; cursor:not-allowed; }
-
-  @media (max-width:480px){
-    .tum-sticky-atc .container{ padding:12px; gap:10px; }
-  }
-</style>
-
-<script defer>
-(function(){
-  const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
-  if(!root) return;
-  const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
-  if(!mainForm) return;
-  const productJsonEl=root.querySelector('[data-product-json]');
-  const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
-  if(!product) return;
-
-  const amountEl=root.querySelector('[data-price]');
-  const compareEl=root.querySelector('[data-compare]');
-  const suffixEl=root.querySelector('[data-suffix]');
-  const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
-  const stickyBtn=root.querySelector('[data-sticky-atc]');
-  const idField=mainForm.querySelector('input[name="id"]');
-
-  const suffix=root.dataset.suffix||'';
-  const country=root.dataset.country||'';
-  const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
-
-
-
-
-
-
-
-
-
-
-
-// Map product option name -> index (so we can read the form reliably)
-const optionIndexByName = {};
-(product.options || []).forEach((name, idx) => { optionIndexByName[name] = idx; });
-
-// Build an options array from the main product form's current UI (selects/radios)
-function getSelectedOptionsFromForm(){
-  const opts = new Array(product.options?.length || 0);
-  // SELECT inputs: <select name="options[Color]">
-  mainForm.querySelectorAll('select[name^="options["]').forEach(sel => {
-    const name = sel.name.match(/^options\[(.*)\]$/)?.[1] || '';
-    const idx = optionIndexByName[name];
-    if(idx !== undefined) opts[idx] = (sel.value || '').trim();
-  });
-  // RADIO inputs: <input type="radio" name="options[Color]" checked>
-  mainForm.querySelectorAll('input[type="radio"][name^="options["]:checked').forEach(r => {
-    const name = r.name.match(/^options\[(.*)\]$/)?.[1] || '';
-    const idx = optionIndexByName[name];
-    if(idx !== undefined) opts[idx] = (r.value || '').trim();
-  });
-  // Fallback to currentVariant to fill any gaps
-  if(currentVariant && currentVariant.options){
-    for(let i=0;i<opts.length;i++){
-      if(!opts[i]) opts[i] = (currentVariant.options[i] || '').trim();
+  <style>
+    .tum-sticky-atc{
+      position: fixed; left:0; right:0; bottom:-140px;
+      background:#fff;
+      border-top:1px solid #e5e5e5;
+      box-shadow: 0 -10px 40px rgba(0,0,0,.06);
+      transition: transform .32s ease, bottom .32s ease;
+      transform: translateY(140px);
+      z-index: 50;
     }
-  }
-  return opts;
-}
+    .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
 
-// Find the variant that matches a given options array
-function findVariantByOptions(optionsArr){
-  return product.variants.find(v => {
-    if(!v || !v.options) return false;
-    for(let i=0;i<optionsArr.length;i++){
-      if((v.options[i]||'').trim() !== (optionsArr[i]||'').trim()) return false;
+    .tum-sticky-atc .container{
+      max-width: var(--page-width, 1200px);
+      margin:0 auto;
+      padding: 14px;
+      display:grid;
+      gap: 12px;
+      align-items: center;
+      height: 96px;
     }
-    return true;
-  }) || null;
-}
+    .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
+    .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
+    .tum-sticky-atc.no-swatches .tum-sticky-atc__center{ display:none; }
 
-// Keep currentVariant in sync with the hidden id field
-function syncFromIdField(){
-  if(!idField) return;
-  const id = String(idField.value || '');
-  const v = product.variants.find(v => String(v.id) === id);
-  if(v){ currentVariant = v; updateUI(v); }
-}
+    .tum-sticky-atc__left{ display:flex; align-items:center; gap:12px; min-width:0; }
+    .tum-sticky-atc__thumb{ width:var(--thumb-size); height:var(--thumb-size); border-radius:999px; overflow:hidden; background:#f3f3f3; display:flex; align-items:center; justify-content:center; }
+    .tum-sticky-atc__thumb img{ width:100%; height:100%; object-fit:cover; }
+    .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  function formatAmount(cents){
-    const amount=cents/100;
-    return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
-  }
-
-  function updateUI(variant){
-    if(!variant) return;
-    amountEl.textContent=formatAmount(variant.price);
-    suffixEl.textContent=suffix;
-    if(variant.compare_at_price&&variant.compare_at_price>variant.price){
-      compareEl.textContent=formatAmount(variant.compare_at_price)+' '+suffix;
-      compareEl.classList.remove('is-hidden');
-    }else{compareEl.classList.add('is-hidden');}
-    if(thumbImg&&variant.featured_image){
-      thumbImg.src=variant.featured_image.src+'&width=220';
-      thumbImg.alt=variant.featured_image.alt||'';
+    /* Price + suffix tightly grouped */
+    .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
+    .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
+    .tum-sticky-atc__amount,
+    .tum-sticky-atc__suffix{
+      font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
     }
-    if(idField) idField.value=variant.id;
-    stickyBtn.disabled=!variant.available;
-  }
+    .tum-sticky-atc__compare{
+      font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a);
+      text-decoration:line-through; opacity:.6;
+    }
+    .is-hidden{ display:none; }
 
-  let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
-  updateUI(currentVariant);
+    .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
+    .tum-swatch{ display:inline-flex; align-items:center; cursor:pointer; }
+    .tum-swatch__input{ position:absolute; opacity:0; }
+    .tum-swatch__dot{ width:28px; height:28px; border-radius:999px; border:2px solid #d7d7d7; background:#ddd; }
+    .tum-swatch__input:checked + .tum-swatch__dot{ border-color:#111; }
 
+    .tum-sticky-atc__right{ display:flex; justify-content:flex-end; }
+    .tum-sticky-atc__button{
+      width:100%;
+      max-width: 360px;
+      padding:16px 32px;
+      border-radius:var(--btn-radius,14px);
+      border:none; background:var(--btn-bg,#111); color:var(--btn-text,#fff);
+      font-weight:400; font-size:var(--btn-font,16px);
+      transition:filter .2s ease, transform .02s ease;
+    }
+    .tum-sticky-atc__button:hover{ filter:brightness(1.05); }
+    .tum-sticky-atc__button:active{ transform:translateY(1px); }
+    .tum-sticky-atc__button[disabled]{ opacity:.5; cursor:not-allowed; }
 
+    @media (max-width:480px){
+      .tum-sticky-atc .container{ padding:12px; gap:10px; }
+    }
+  </style>
 
+  <script defer>
+  (function(){
+    const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
+    if(!root) return;
+    const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
+    if(!mainForm) return;
+    const productJsonEl=root.querySelector('[data-product-json]');
+    const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
+    if(!product) return;
 
+    const amountEl=root.querySelector('[data-price]');
+    const compareEl=root.querySelector('[data-compare]');
+    const suffixEl=root.querySelector('[data-suffix]');
+    const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
+    const stickyBtn=root.querySelector('[data-sticky-atc]');
+    const idField=mainForm.querySelector('input[name="id"]');
 
+    const suffix=root.dataset.suffix||'';
+    const country=root.dataset.country||'';
+    const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
 
+    // Map product option name -> index (so we can read the form reliably)
+    const optionIndexByName = {};
+    (product.options || []).forEach((name, idx) => { optionIndexByName[name] = idx; });
 
+    // Build an options array from the main product form's current UI (selects/radios)
+    function getSelectedOptionsFromForm(){
+      const opts = new Array(product.options?.length || 0);
+      // SELECT inputs: <select name="options[Color]">
+      mainForm.querySelectorAll('select[name^="options["]').forEach(sel => {
+        const name = sel.name.match(/^options\[(.*)\]$/)?.[1] || '';
+        const idx = optionIndexByName[name];
+        if(idx !== undefined) opts[idx] = (sel.value || '').trim();
+      });
+      // RADIO inputs: <input type="radio" name="options[Color]" checked>
+      mainForm.querySelectorAll('input[type="radio"][name^="options["]:checked').forEach(r => {
+        const name = r.name.match(/^options\[(.*)\]$/)?.[1] || '';
+        const idx = optionIndexByName[name];
+        if(idx !== undefined) opts[idx] = (r.value || '').trim();
+      });
+      // Fallback to currentVariant to fill any gaps
+      if(currentVariant && currentVariant.options){
+        for(let i=0;i<opts.length;i++){
+          if(!opts[i]) opts[i] = (currentVariant.options[i] || '').trim();
+        }
+      }
+      return opts;
+    }
 
+    // Find the variant that matches a given options array
+    function findVariantByOptions(optionsArr){
+      return product.variants.find(v => {
+        if(!v || !v.options) return false;
+        for(let i=0;i<optionsArr.length;i++){
+          if((v.options[i]||'').trim() !== (optionsArr[i]||'').trim()) return false;
+        }
+        return true;
+      }) || null;
+    }
 
+    // Keep currentVariant in sync with the hidden id field
+    function syncFromIdField(){
+      if(!idField) return;
+      const id = String(idField.value || '');
+      const v = product.variants.find(v => String(v.id) === id);
+      if(v){ currentVariant = v; updateUI(v); }
+    }
 
+    function formatAmount(cents){
+      const amount=cents/100;
+      return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
+    }
 
+    function updateUI(variant){
+      if(!variant) return;
+      amountEl.textContent=formatAmount(variant.price);
+      suffixEl.textContent=suffix;
+      if(variant.compare_at_price&&variant.compare_at_price>variant.price){
+        compareEl.textContent=formatAmount(variant.compare_at_price)+' '+suffix;
+        compareEl.classList.remove('is-hidden');
+      }else{compareEl.classList.add('is-hidden');}
+      if(thumbImg&&variant.featured_image){
+        thumbImg.src=variant.featured_image.src+'&width=220';
+        thumbImg.alt=variant.featured_image.alt||'';
+      }
+      if(idField) idField.value=variant.id;
+      stickyBtn.disabled=!variant.available;
+    }
 
-// Keep sticky UI in sync when the theme fires variant events
-document.addEventListener('variant:change', function (e) {
-  var v = e && e.detail && e.detail.variant;
-  if (v) { currentVariant = v; updateUI(v); }
-});
-document.addEventListener('product:variant-change', function (e) {
-  var v = e && e.detail && e.detail.variant;
-  if (v) { currentVariant = v; updateUI(v); }
-});
+    let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
+    updateUI(currentVariant);
 
-// Fallback: whenever an option control in the main form changes,
-// wait a tick for the theme to compute the new variant id, then sync from the id field.
-mainForm.addEventListener('change', function (e) {
-  if (!e || !e.target) return;
-  var name = e.target.name || '';
-  if (name.indexOf('options[') === 0) {
-    setTimeout(function () {
-      if (!idField) return;
-      var id = String(idField.value || '');
-      var v = product.variants.find(function (x) { return String(x.id) === id; });
+    // Keep sticky UI in sync when the theme fires variant events
+    document.addEventListener('variant:change', function (e) {
+      var v = e && e.detail && e.detail.variant;
       if (v) { currentVariant = v; updateUI(v); }
-    }, 0);
-  }
-});
+    });
+    document.addEventListener('product:variant-change', function (e) {
+      var v = e && e.detail && e.detail.variant;
+      if (v) { currentVariant = v; updateUI(v); }
+    });
 
-// Also sync when the hidden id field itself changes (some themes set this directly)
-if (idField) {
-  idField.addEventListener('change', function () {
-    var id = String(idField.value || '');
-    var v = product.variants.find(function (x) { return String(x.id) === id; });
-    if (v) { currentVariant = v; updateUI(v); }
-  });
-}
+    // Fallback: whenever an option control in the main form changes,
+    // wait a tick for the theme to compute the new variant id, then sync from the id field.
+    mainForm.addEventListener('change', function (e) {
+      if (!e || !e.target) return;
+      var name = e.target.name || '';
+      if (name.indexOf('options[') === 0) {
+        setTimeout(function () {
+          if (!idField) return;
+          var id = String(idField.value || '');
+          var v = product.variants.find(function (x) { return String(x.id) === id; });
+          if (v) { currentVariant = v; updateUI(v); }
+        }, 0);
+      }
+    });
 
-// Submit: TRUST the form’s id so we always add the currently selected variant
-stickyBtn.addEventListener('click', function (e) {
-  e.preventDefault();
-  var idFromForm = idField ? String(idField.value || '') : '';
-  if (idFromForm) {
-    var v = product.variants.find(function (x) { return String(x.id) === idFromForm; });
-    if (v) currentVariant = v; // keep local state aligned
-  }
-  if (typeof mainForm.requestSubmit === 'function') {
-    mainForm.requestSubmit();
-  } else {
-    var submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
-    if (submitBtn) submitBtn.click();
-    else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-  }
-});
+    // Also sync when the hidden id field itself changes (some themes set this directly)
+    if (idField) {
+      idField.addEventListener('change', function () {
+        var id = String(idField.value || '');
+        var v = product.variants.find(function (x) { return String(x.id) === id; });
+        if (v) { currentVariant = v; updateUI(v); }
+      });
+    }
 
+    // Submit: TRUST the form’s id so we always add the currently selected variant
+    stickyBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var idFromForm = idField ? String(idField.value || '') : '';
+      if (idFromForm) {
+        var v = product.variants.find(function (x) { return String(x.id) === idFromForm; });
+        if (v) currentVariant = v; // keep local state aligned
+      }
+      if (typeof mainForm.requestSubmit === 'function') {
+        mainForm.requestSubmit();
+      } else {
+        var submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
+        if (submitBtn) submitBtn.click();
+        else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+      }
+    });
 
-
-
-  const mqMobile=window.matchMedia('(max-width:989px)');
-  let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
-  function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
-  function mountVisibility(){if(mqMobile.matches){root.classList.add('is-visible');root.setAttribute('aria-hidden','false');window.removeEventListener('scroll',onScroll);}else{onScroll();window.addEventListener('scroll',onScroll,{passive:true});}}
-  mqMobile.addEventListener?mqMobile.addEventListener('change',mountVisibility):mqMobile.addListener(mountVisibility);
-  mountVisibility();
-})();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-</script>
+    const mqMobile=window.matchMedia('(max-width:989px)');
+    let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
+    function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
+    function mountVisibility(){if(mqMobile.matches){root.classList.add('is-visible');root.setAttribute('aria-hidden','false');window.removeEventListener('scroll',onScroll);}else{onScroll();window.addEventListener('scroll',onScroll,{passive:true});}}
+    mqMobile.addEventListener?mqMobile.addEventListener('change',mountVisibility):mqMobile.addListener(mountVisibility);
+    mountVisibility();
+  })();
+  </script>
+{% endif %}
 
 {% schema %}
 {
