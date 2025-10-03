@@ -261,10 +261,10 @@
             "row_3_enabled": true,
             "row_3_title": "Feature Three",
             "row_3_text": "<p>Describe your third key feature or benefit here.</p>",
-            "row_4_enabled": true,
+            "row_4_enabled": false,
             "row_4_title": "Feature Four",
             "row_4_text": "<p>Describe your fourth key feature or benefit here.</p>",
-            "row_5_enabled": true,
+            "row_5_enabled": false,
             "row_5_title": "Feature Five",
             "row_5_text": "<p>Describe your fifth key feature or benefit here.</p>"
           },
