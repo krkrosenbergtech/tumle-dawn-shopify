@@ -227,54 +227,21 @@
         "padding_bottom": 28
       }
     },
-    "1759461465590ab1ad": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_fe76cd1_YXbAB3": {
-          "type": "ai_gen_block_fe76cd1",
-          "settings": {
-            "mobile_layout": "column-reverse",
-            "gap": 20,
-            "content_padding": 20,
-            "min_height": 400,
-            "border_radius": 8,
-            "background_color": "#ffffff",
-            "title_color": "#121212",
-            "text_color": "#635063",
-            "title_font_size": 20,
-            "text_font_size": 14,
-            "row_gap": 10,
-            "row_padding": 10,
-            "row_background_color": "#ffffff",
-            "row_border_radius": 8,
-            "row_border_width": 0,
-            "row_border_color": "#e0e0e0",
-            "video": "shopify://files/videos/ssn-comp.mp4",
-            "video_controls": true,
-            "video_border_radius": 8,
-            "row_1_enabled": true,
-            "row_1_title": "Feature One",
-            "row_1_text": "<p>Describe your first key feature or benefit here.</p>",
-            "row_2_enabled": true,
-            "row_2_title": "Feature Two",
-            "row_2_text": "<p>Describe your second key feature or benefit here.</p>",
-            "row_3_enabled": true,
-            "row_3_title": "Feature Three",
-            "row_3_text": "<p>Describe your third key feature or benefit here.</p>",
-            "row_4_enabled": false,
-            "row_4_title": "Feature Four",
-            "row_4_text": "<p>Describe your fourth key feature or benefit here.</p>",
-            "row_5_enabled": false,
-            "row_5_title": "Feature Five",
-            "row_5_text": "<p>Describe your fifth key feature or benefit here.</p>"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_fe76cd1_YXbAB3"
-      ],
-      "settings": {}
+    "video_ypYDnd": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": true,
+        "video": "shopify://files/videos/ssn-comp.mp4",
+        "video_url": "",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     },
     "multirow_C8aPPW": {
       "type": "multirow",
@@ -886,7 +853,7 @@
   "order": [
     "main",
     "related-products",
-    "1759461465590ab1ad",
+    "video_ypYDnd",
     "multirow_C8aPPW",
     "1737705978ee39b19b",
     "ss_testimonial_8_c8RG8H",
