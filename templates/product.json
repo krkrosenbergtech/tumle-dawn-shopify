@@ -250,7 +250,7 @@
             "row_border_width": 0,
             "row_border_color": "#e0e0e0",
             "video": "shopify://files/videos/ssn-comp.mp4",
-            "video_controls": false,
+            "video_controls": true,
             "video_border_radius": 8,
             "row_1_enabled": true,
             "row_1_title": "Feature One",
