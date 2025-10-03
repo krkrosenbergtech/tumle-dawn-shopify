@@ -234,7 +234,7 @@
           "type": "ai_gen_block_fe76cd1",
           "settings": {
             "mobile_layout": "column-reverse",
-            "gap": 40,
+            "gap": 20,
             "content_padding": 20,
             "min_height": 400,
             "border_radius": 8,
