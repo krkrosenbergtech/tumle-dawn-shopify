@@ -1,6 +1,887 @@
+{% doc %}
+  @prompt
+    Create a modern, clean product description section for a sustainable kids’ building toy set.
+    
+    Product name idea: Modular Play Blocks with Wheels
+    
+    Visual style: Minimal, playful, and family-friendly with soft pastel colors.
+    
+    Product image: (use uploaded picture — shows a person pushing a mint green wheeled platform)
+    
+    Key details to include:
+    
+    In the Box: 14 pcs (3x Blocks, 6x Pegs, 4x Swirly Wheels, 1x Inspiration Booklet)
+    
+    Toys to Build: More than 10 possibilities — encourage creativity and motor skills
+    
+    Ages: 0–6 years (but fun for the whole family)
+    
+    Load Capacity: Max. 50 kg
+    
+    Dimensions: 50 × 30 × 20 cm
+    
+    Care: Wipe clean, bath-safe, dishwasher safe
+    
+    Materials: 100% recyclable EPP foam (15% recycled ocean plastic) + food-grade ABS
+    
+    Production: Made in Lyon, France & Odense, Denmark
+    
+    Tone: Eco-conscious, safe for kids, versatile, and durable.
+    
+    Call to Action: “Build, roll, and play — endless creativity for your little one!”
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-product-description-{{ ai_gen_id }} {
+    padding: {{ block.settings.section_padding }}px 0;
+    background-color: {{ block.settings.background_color }};
+  }
+
+  .ai-product-description-container-{{ ai_gen_id }} {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .ai-product-description-grid-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .ai-product-description-image-wrapper-{{ ai_gen_id }} {
+    position: relative;
+    border-radius: {{ block.settings.image_border_radius }}px;
+    overflow: hidden;
+    background-color: #f8f9fa;
+  }
+
+  .ai-product-description-image-{{ ai_gen_id }} {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: {{ block.settings.image_border_radius }}px;
+  }
+
+  .ai-product-description-image-placeholder-{{ ai_gen_id }} {
+    aspect-ratio: 4/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: {{ block.settings.image_border_radius }}px;
+    position: relative;
+  }
+
+  .ai-product-description-image-placeholder-{{ ai_gen_id }} svg {
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+    max-height: 300px;
+    opacity: 0.3;
+  }
+
+  .ai-product-description-empty-state-{{ ai_gen_id }} {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .ai-product-description-content-{{ ai_gen_id }} {
+    color: {{ block.settings.text_color }};
+  }
+
+  .ai-product-description-title-{{ ai_gen_id }} {
+    font-size: {{ block.settings.title_size }}px;
+    font-weight: 700;
+    color: {{ block.settings.title_color }};
+    margin: 0 0 16px;
+    line-height: 1.2;
+  }
+
+  .ai-product-description-subtitle-{{ ai_gen_id }} {
+    font-size: {{ block.settings.subtitle_size }}px;
+    color: {{ block.settings.subtitle_color }};
+    margin: 0 0 24px;
+    line-height: 1.4;
+  }
+
+  .ai-product-description-features-{{ ai_gen_id }} {
+    margin: 32px 0;
+  }
+
+  .ai-product-description-feature-grid-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+
+  .ai-product-description-feature-{{ ai_gen_id }} {
+    background-color: {{ block.settings.feature_bg_color }};
+    padding: 20px;
+    border-radius: {{ block.settings.feature_border_radius }}px;
+    border: 1px solid {{ block.settings.feature_border_color }};
+  }
+
+  .ai-product-description-feature-label-{{ ai_gen_id }} {
+    font-size: 12px;
+    font-weight: 600;
+    color: {{ block.settings.feature_label_color }};
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+  }
+
+  .ai-product-description-feature-value-{{ ai_gen_id }} {
+    font-size: 16px;
+    font-weight: 500;
+    color: {{ block.settings.feature_value_color }};
+    line-height: 1.3;
+  }
+
+  .ai-product-description-specs-{{ ai_gen_id }} {
+    background-color: {{ block.settings.specs_bg_color }};
+    padding: 24px;
+    border-radius: {{ block.settings.specs_border_radius }}px;
+    border: 1px solid {{ block.settings.specs_border_color }};
+    margin: 24px 0;
+  }
+
+  .ai-product-description-specs-title-{{ ai_gen_id }} {
+    font-size: 18px;
+    font-weight: 600;
+    color: {{ block.settings.specs_title_color }};
+    margin: 0 0 16px;
+  }
+
+  .ai-product-description-specs-grid-{{ ai_gen_id }} {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .ai-product-description-spec-item-{{ ai_gen_id }} {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid {{ block.settings.specs_divider_color }};
+  }
+
+  .ai-product-description-spec-item-{{ ai_gen_id }}:last-child {
+    border-bottom: none;
+  }
+
+  .ai-product-description-spec-label-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: {{ block.settings.specs_label_color }};
+    font-weight: 500;
+  }
+
+  .ai-product-description-spec-value-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: {{ block.settings.specs_value_color }};
+    font-weight: 600;
+    text-align: right;
+  }
+
+  .ai-product-description-cta-{{ ai_gen_id }} {
+    margin-top: 32px;
+  }
+
+  .ai-product-description-cta-text-{{ ai_gen_id }} {
+    font-size: {{ block.settings.cta_size }}px;
+    font-weight: 600;
+    color: {{ block.settings.cta_color }};
+    margin: 0 0 20px;
+    line-height: 1.3;
+  }
+
+  .ai-product-description-button-{{ ai_gen_id }} {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 32px;
+    background-color: {{ block.settings.button_bg_color }};
+    color: {{ block.settings.button_text_color }};
+    text-decoration: none;
+    border-radius: {{ block.settings.button_border_radius }}px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: 2px solid {{ block.settings.button_bg_color }};
+  }
+
+  .ai-product-description-button-{{ ai_gen_id }}:hover {
+    background-color: {{ block.settings.button_hover_bg_color }};
+    color: {{ block.settings.button_hover_text_color }};
+    border-color: {{ block.settings.button_hover_bg_color }};
+    transform: translateY(-2px);
+  }
+
+  .ai-product-description-sustainability-{{ ai_gen_id }} {
+    background: linear-gradient(135deg, {{ block.settings.sustainability_bg_start }} 0%, {{ block.settings.sustainability_bg_end }} 100%);
+    padding: 20px;
+    border-radius: {{ block.settings.sustainability_border_radius }}px;
+    margin: 24px 0;
+    border: 1px solid {{ block.settings.sustainability_border_color }};
+  }
+
+  .ai-product-description-sustainability-title-{{ ai_gen_id }} {
+    font-size: 16px;
+    font-weight: 600;
+    color: {{ block.settings.sustainability_title_color }};
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ai-product-description-sustainability-text-{{ ai_gen_id }} {
+    font-size: 14px;
+    color: {{ block.settings.sustainability_text_color }};
+    line-height: 1.5;
+  }
+
+  .ai-product-description-eco-icon-{{ ai_gen_id }} {
+    width: 20px;
+    height: 20px;
+    fill: {{ block.settings.sustainability_title_color }};
+  }
+
+  @media screen and (max-width: 768px) {
+    .ai-product-description-grid-{{ ai_gen_id }} {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .ai-product-description-feature-grid-{{ ai_gen_id }} {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .ai-product-description-specs-grid-{{ ai_gen_id }} {
+      grid-template-columns: 1fr;
+    }
+
+    .ai-product-description-title-{{ ai_gen_id }} {
+      font-size: {{ block.settings.title_size | times: 0.8 }}px;
+    }
+
+    .ai-product-description-container-{{ ai_gen_id }} {
+      padding: 0 16px;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-product-description-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-product-description-container-{{ ai_gen_id }}">
+    <div class="ai-product-description-grid-{{ ai_gen_id }}">
+      <div class="ai-product-description-image-wrapper-{{ ai_gen_id }}">
+        {% if block.settings.product_image %}
+          <img
+            src="{{ block.settings.product_image | image_url: width: 800 }}"
+            alt="{{ block.settings.product_image.alt | escape }}"
+            class="ai-product-description-image-{{ ai_gen_id }}"
+            loading="lazy"
+            width="{{ block.settings.product_image.width }}"
+            height="{{ block.settings.product_image.height }}"
+          >
+        {% else %}
+          <div class="ai-product-description-image-placeholder-{{ ai_gen_id }}">
+            {{ 'product-apparel-1' | placeholder_svg_tag }}
+            <div class="ai-product-description-empty-state-{{ ai_gen_id }}">
+              Add your product image
+            </div>
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="ai-product-description-content-{{ ai_gen_id }}">
+        {% if block.settings.product_title != blank %}
+          <h2 class="ai-product-description-title-{{ ai_gen_id }}">{{ block.settings.product_title }}</h2>
+        {% endif %}
+
+        {% if block.settings.product_subtitle != blank %}
+          <p class="ai-product-description-subtitle-{{ ai_gen_id }}">{{ block.settings.product_subtitle }}</p>
+        {% endif %}
+
+        <div class="ai-product-description-features-{{ ai_gen_id }}">
+          <div class="ai-product-description-feature-grid-{{ ai_gen_id }}">
+            {% if block.settings.feature_1_label != blank %}
+              <div class="ai-product-description-feature-{{ ai_gen_id }}">
+                <div class="ai-product-description-feature-label-{{ ai_gen_id }}">{{ block.settings.feature_1_label }}</div>
+                <div class="ai-product-description-feature-value-{{ ai_gen_id }}">{{ block.settings.feature_1_value }}</div>
+              </div>
+            {% endif %}
+
+            {% if block.settings.feature_2_label != blank %}
+              <div class="ai-product-description-feature-{{ ai_gen_id }}">
+                <div class="ai-product-description-feature-label-{{ ai_gen_id }}">{{ block.settings.feature_2_label }}</div>
+                <div class="ai-product-description-feature-value-{{ ai_gen_id }}">{{ block.settings.feature_2_value }}</div>
+              </div>
+            {% endif %}
+
+            {% if block.settings.feature_3_label != blank %}
+              <div class="ai-product-description-feature-{{ ai_gen_id }}">
+                <div class="ai-product-description-feature-label-{{ ai_gen_id }}">{{ block.settings.feature_3_label }}</div>
+                <div class="ai-product-description-feature-value-{{ ai_gen_id }}">{{ block.settings.feature_3_value }}</div>
+              </div>
+            {% endif %}
+
+            {% if block.settings.feature_4_label != blank %}
+              <div class="ai-product-description-feature-{{ ai_gen_id }}">
+                <div class="ai-product-description-feature-label-{{ ai_gen_id }}">{{ block.settings.feature_4_label }}</div>
+                <div class="ai-product-description-feature-value-{{ ai_gen_id }}">{{ block.settings.feature_4_value }}</div>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+
+        {% if block.settings.show_sustainability_info %}
+          <div class="ai-product-description-sustainability-{{ ai_gen_id }}">
+            <div class="ai-product-description-sustainability-title-{{ ai_gen_id }}">
+              <svg class="ai-product-description-eco-icon-{{ ai_gen_id }}" viewBox="0 0 24 24">
+                <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z"/>
+                <path d="M12 16L10.91 22.26L4 23L10.91 23.74L12 30L13.09 23.74L20 23L13.09 22.26L12 16Z"/>
+              </svg>
+              {{ block.settings.sustainability_title }}
+            </div>
+            <div class="ai-product-description-sustainability-text-{{ ai_gen_id }}">
+              {{ block.settings.sustainability_text }}
+            </div>
+          </div>
+        {% endif %}
+
+        {% if block.settings.show_specifications %}
+          <div class="ai-product-description-specs-{{ ai_gen_id }}">
+            <h3 class="ai-product-description-specs-title-{{ ai_gen_id }}">{{ block.settings.specs_title }}</h3>
+            <div class="ai-product-description-specs-grid-{{ ai_gen_id }}">
+              {% if block.settings.spec_1_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_1_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_1_value }}</span>
+                </div>
+              {% endif %}
+
+              {% if block.settings.spec_2_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_2_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_2_value }}</span>
+                </div>
+              {% endif %}
+
+              {% if block.settings.spec_3_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_3_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_3_value }}</span>
+                </div>
+              {% endif %}
+
+              {% if block.settings.spec_4_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_4_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_4_value }}</span>
+                </div>
+              {% endif %}
+
+              {% if block.settings.spec_5_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_5_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_5_value }}</span>
+                </div>
+              {% endif %}
+
+              {% if block.settings.spec_6_label != blank %}
+                <div class="ai-product-description-spec-item-{{ ai_gen_id }}">
+                  <span class="ai-product-description-spec-label-{{ ai_gen_id }}">{{ block.settings.spec_6_label }}</span>
+                  <span class="ai-product-description-spec-value-{{ ai_gen_id }}">{{ block.settings.spec_6_value }}</span>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        {% endif %}
+
+        {% if block.settings.cta_text != blank %}
+          <div class="ai-product-description-cta-{{ ai_gen_id }}">
+            <p class="ai-product-description-cta-text-{{ ai_gen_id }}">{{ block.settings.cta_text }}</p>
+            {% if block.settings.button_text != blank and block.settings.button_link != blank %}
+              <a href="{{ block.settings.button_link }}" class="ai-product-description-button-{{ ai_gen_id }}">
+                {{ block.settings.button_text }}
+              </a>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Product description",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Product information"
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "product_title",
+      "label": "Product title",
+      "default": "Modular Play Blocks with Wheels"
+    },
+    {
+      "type": "textarea",
+      "id": "product_subtitle",
+      "label": "Product subtitle",
+      "default": "Sustainable building toys that inspire creativity and motor skills development for children aged 0-6 years."
+    },
+    {
+      "type": "header",
+      "content": "Key features"
+    },
+    {
+      "type": "text",
+      "id": "feature_1_label",
+      "label": "Feature 1 label",
+      "default": "In the Box"
+    },
+    {
+      "type": "text",
+      "id": "feature_1_value",
+      "label": "Feature 1 value",
+      "default": "14 pcs (3x Blocks, 6x Pegs, 4x Swirly Wheels, 1x Inspiration Booklet)"
+    },
+    {
+      "type": "text",
+      "id": "feature_2_label",
+      "label": "Feature 2 label",
+      "default": "Toys to Build"
+    },
+    {
+      "type": "text",
+      "id": "feature_2_value",
+      "label": "Feature 2 value",
+      "default": "More than 10 possibilities — encourage creativity and motor skills"
+    },
+    {
+      "type": "text",
+      "id": "feature_3_label",
+      "label": "Feature 3 label",
+      "default": "Ages"
+    },
+    {
+      "type": "text",
+      "id": "feature_3_value",
+      "label": "Feature 3 value",
+      "default": "0–6 years (but fun for the whole family)"
+    },
+    {
+      "type": "text",
+      "id": "feature_4_label",
+      "label": "Feature 4 label",
+      "default": "Load Capacity"
+    },
+    {
+      "type": "text",
+      "id": "feature_4_value",
+      "label": "Feature 4 value",
+      "default": "Max. 50 kg"
+    },
+    {
+      "type": "header",
+      "content": "Specifications"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_specifications",
+      "label": "Show specifications",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "specs_title",
+      "label": "Specifications title",
+      "default": "Product Details"
+    },
+    {
+      "type": "text",
+      "id": "spec_1_label",
+      "label": "Specification 1 label",
+      "default": "Dimensions"
+    },
+    {
+      "type": "text",
+      "id": "spec_1_value",
+      "label": "Specification 1 value",
+      "default": "50 × 30 × 20 cm"
+    },
+    {
+      "type": "text",
+      "id": "spec_2_label",
+      "label": "Specification 2 label",
+      "default": "Care"
+    },
+    {
+      "type": "text",
+      "id": "spec_2_value",
+      "label": "Specification 2 value",
+      "default": "Wipe clean, bath-safe, dishwasher safe"
+    },
+    {
+      "type": "text",
+      "id": "spec_3_label",
+      "label": "Specification 3 label",
+      "default": "Materials"
+    },
+    {
+      "type": "text",
+      "id": "spec_3_value",
+      "label": "Specification 3 value",
+      "default": "100% recyclable EPP foam + food-grade ABS"
+    },
+    {
+      "type": "text",
+      "id": "spec_4_label",
+      "label": "Specification 4 label",
+      "default": "Recycled Content"
+    },
+    {
+      "type": "text",
+      "id": "spec_4_value",
+      "label": "Specification 4 value",
+      "default": "15% recycled ocean plastic"
+    },
+    {
+      "type": "text",
+      "id": "spec_5_label",
+      "label": "Specification 5 label",
+      "default": "Production"
+    },
+    {
+      "type": "text",
+      "id": "spec_5_value",
+      "label": "Specification 5 value",
+      "default": "Made in Lyon, France & Odense, Denmark"
+    },
+    {
+      "type": "text",
+      "id": "spec_6_label",
+      "label": "Specification 6 label"
+    },
+    {
+      "type": "text",
+      "id": "spec_6_value",
+      "label": "Specification 6 value"
+    },
+    {
+      "type": "header",
+      "content": "Sustainability"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sustainability_info",
+      "label": "Show sustainability information",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "sustainability_title",
+      "label": "Sustainability title",
+      "default": "Eco-Conscious & Safe"
+    },
+    {
+      "type": "textarea",
+      "id": "sustainability_text",
+      "label": "Sustainability text",
+      "default": "Made from 100% recyclable materials with 15% recycled ocean plastic. Safe for kids, versatile, and built to last for generations of play."
+    },
+    {
+      "type": "header",
+      "content": "Call to action"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Call to action text",
+      "default": "Build, roll, and play — endless creativity for your little one!"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle color",
+      "default": "#635063"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "feature_bg_color",
+      "label": "Feature background color",
+      "default": "#f8f9fa"
+    },
+    {
+      "type": "color",
+      "id": "feature_border_color",
+      "label": "Feature border color",
+      "default": "#e6e6fa"
+    },
+    {
+      "type": "color",
+      "id": "feature_label_color",
+      "label": "Feature label color",
+      "default": "#a57ca5"
+    },
+    {
+      "type": "color",
+      "id": "feature_value_color",
+      "label": "Feature value color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "specs_bg_color",
+      "label": "Specifications background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "specs_border_color",
+      "label": "Specifications border color",
+      "default": "#e6e6fa"
+    },
+    {
+      "type": "color",
+      "id": "specs_title_color",
+      "label": "Specifications title color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "specs_label_color",
+      "label": "Specifications label color",
+      "default": "#635063"
+    },
+    {
+      "type": "color",
+      "id": "specs_value_color",
+      "label": "Specifications value color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "specs_divider_color",
+      "label": "Specifications divider color",
+      "default": "#f0f0f0"
+    },
+    {
+      "type": "color",
+      "id": "sustainability_bg_start",
+      "label": "Sustainability background start",
+      "default": "#e6e6fa"
+    },
+    {
+      "type": "color",
+      "id": "sustainability_bg_end",
+      "label": "Sustainability background end",
+      "default": "#f0f8ff"
+    },
+    {
+      "type": "color",
+      "id": "sustainability_border_color",
+      "label": "Sustainability border color",
+      "default": "#a57ca5"
+    },
+    {
+      "type": "color",
+      "id": "sustainability_title_color",
+      "label": "Sustainability title color",
+      "default": "#a57ca5"
+    },
+    {
+      "type": "color",
+      "id": "sustainability_text_color",
+      "label": "Sustainability text color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "cta_color",
+      "label": "Call to action color",
+      "default": "#121212"
+    },
+    {
+      "type": "color",
+      "id": "button_bg_color",
+      "label": "Button background color",
+      "default": "#a57ca5"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_bg_color",
+      "label": "Button hover background color",
+      "default": "#8a6b8a"
+    },
+    {
+      "type": "color",
+      "id": "button_hover_text_color",
+      "label": "Button hover text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "title_size",
+      "min": 24,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "label": "Title size",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "subtitle_size",
+      "min": 14,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Subtitle size",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "cta_size",
+      "min": 16,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Call to action size",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "range",
+      "id": "section_padding",
+      "min": 20,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Section padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "image_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Image border radius",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "feature_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Feature border radius",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "specs_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Specifications border radius",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "sustainability_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Sustainability border radius",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "button_border_radius",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "label": "Button border radius",
+      "default": 24
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product description"
+    }
+  ]
+}
 {% endschema %}
