@@ -46,25 +46,25 @@
             "text": "DANSK VIRKSOMHED"
           }
         },
+        "usp_fKDEV3": {
+          "type": "usp",
+          "settings": {
+            "icon": "shopify://shop_images/3_762d05ef-5eca-4115-81ad-70eab44150c4.png",
+            "text": "GRATIS LEVERING"
+          }
+        },
         "usp_mgirbA": {
           "type": "usp",
           "settings": {
             "icon": "shopify://shop_images/2-kopi_0fd0131f-9c88-4550-9c2d-ddea38ba10cb.png",
             "text": "LIVSTIDSGARANTI"
           }
-        },
-        "usp_fKDEV3": {
-          "type": "usp",
-          "settings": {
-            "icon": "shopify://shop_images/3_762d05ef-5eca-4115-81ad-70eab44150c4.png",
-            "text": "GRATIS LEVERING 1-3 HVERDAGE"
-          }
         }
       },
       "block_order": [
         "usp_6jjxkg",
-        "usp_mgirbA",
-        "usp_fKDEV3"
+        "usp_fKDEV3",
+        "usp_mgirbA"
       ],
       "settings": {
         "top_text": "GLADE OG TILFREDSE KUNDER PÅ",
