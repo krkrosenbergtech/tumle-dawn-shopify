@@ -599,54 +599,6 @@
         "lazy": true
       }
     },
-    "multicolumn_cX97AV": {
-      "type": "multicolumn",
-      "blocks": {
-        "column_Hxg77d": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/TUMLE_boernefys_sansefys.jpg",
-            "title": "",
-            "text": "",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column_gndVP4": {
-          "type": "column",
-          "settings": {
-            "title": "",
-            "text": "<p><em>\"Taktilsansen, muskel- og ledsansen bliver sat i spil, når man leger med tumlestenene. De træner aktivering af de små, lednære muskler omkring ankel, knæ og hofte, som skaber stabilitet.\"</em></p><p><strong>Julie Lade, børnefysioterapeut, Sansefys</strong></p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column_Hxg77d",
-        "column_gndVP4"
-      ],
-      "custom_css": [
-        "div {justify-content: center; text-align: center;}",
-        "li {align-content: center;}"
-      ],
-      "settings": {
-        "title": "Anbefalet af Børnefysioterapeut",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 2,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 0
-      }
-    },
     "custom_liquid_XyW38N": {
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
@@ -666,7 +618,6 @@
     "multirow_C8aPPW",
     "1737705978ee39b19b",
     "ss_testimonial_8_c8RG8H",
-    "multicolumn_cX97AV",
     "custom_liquid_XyW38N"
   ]
 }
