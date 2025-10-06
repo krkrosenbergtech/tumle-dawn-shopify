@@ -812,78 +812,6 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
-    },
-    "featured_collection_w3RajR": {
-      "type": "featured-collection",
-      "name": "t:sections.featured-collection.presets.name",
-      "settings": {
-        "title": "Udvalgt kollektion",
-        "heading_size": "h1",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "",
-        "products_to_show": 4,
-        "columns_desktop": 4,
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "color_scheme": "",
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "rich_text_UNfGxA": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_9rpTnB": {
-          "type": "heading",
-          "settings": {
-            "heading": "Fortæl om dit brand",
-            "heading_size": "h1"
-          }
-        },
-        "text_7gKcPU": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Del oplysninger om dit brand med dine kunder. Beskriv et produkt, del meddelelser, eller byd velkommen til din butik.</p>"
-          }
-        },
-        "button_7FcLYg": {
-          "type": "button",
-          "settings": {
-            "button_label": "Knaptekst",
-            "button_link": "",
-            "button_style_secondary": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "heading_9rpTnB",
-        "text_7gKcPU",
-        "button_7FcLYg"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
     }
   },
   "order": [
@@ -896,8 +824,6 @@
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
     "collapsible_content_4BYrjp",
-    "custom_liquid_XyW38N",
-    "featured_collection_w3RajR",
-    "rich_text_UNfGxA"
+    "custom_liquid_XyW38N"
   ]
 }
