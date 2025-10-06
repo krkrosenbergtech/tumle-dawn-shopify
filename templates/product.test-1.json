@@ -270,36 +270,6 @@
         "padding_bottom": 28
       }
     },
-    "1737705978ee39b19b": {
-      "type": "apps",
-      "blocks": {
-        "cevoid_ugc_platform_app_block_hGFgbK": {
-          "type": "shopify://apps/cevoid-ugc-platform/blocks/app-block/44625c47-58aa-469a-87b7-94b54862081d",
-          "settings": {
-            "id": "g-30w_p9cQ_01uC3OV4FX69",
-            "is_product_gallery": false,
-            "show_text": true,
-            "title": "TUMLE fra Rigtige Hjem",
-            "title_color": "#a57ca5",
-            "title_size": 24,
-            "paragraph": "",
-            "paragraph_color": "#000000",
-            "paragraph_size": 13,
-            "text_alignment": "center",
-            "text_margin": 30
-          }
-        }
-      },
-      "block_order": [
-        "cevoid_ugc_platform_app_block_hGFgbK"
-      ],
-      "custom_css": [
-        ".cevoid-section-block {padding-top: 40px;}"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
     "ss_testimonial_8_c8RG8H": {
       "type": "ss-testimonial-8",
       "blocks": {
@@ -498,14 +468,33 @@
         "lazy": true
       }
     },
-    "custom_liquid_XyW38N": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
+    "featured_collection_e3z4w6": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
       "settings": {
-        "custom_liquid": "<style>\n@media screen and (max-width: 900px) {\n#shopify-chat, .needsclick, #ShopifyChat {\n    display: none !important;\nwidth: 10px;\n  }\n}\n</style>",
+        "title": "Udvalgt kollektion",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
         "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     }
   },
@@ -513,8 +502,7 @@
     "rich_text_jL6ULU",
     "main",
     "related-products",
-    "1737705978ee39b19b",
     "ss_testimonial_8_c8RG8H",
-    "custom_liquid_XyW38N"
+    "featured_collection_e3z4w6"
   ]
 }
