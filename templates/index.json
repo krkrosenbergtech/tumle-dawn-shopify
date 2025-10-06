@@ -602,7 +602,6 @@
         "variant_picker_cmzW6W",
         "buy_buttons_3RBjfq"
       ],
-      "disabled": true,
       "custom_css": [
         ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 50%;}",
         ".product.grid {gap: 60px;}",
