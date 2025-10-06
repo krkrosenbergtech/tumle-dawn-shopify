@@ -34,17 +34,23 @@
     {%- assign suffix = 'kr' -%}
   {%- endif -%}
 
-  {%- comment -%} Button label translation by language {%- endcomment -%}
-  {%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
+  {%- comment -%} Button labels by language (add + sold out) {%- endcomment -%}
+{%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
 
-  {%- assign button_label = section.settings.button_label -%} {%- comment -%}fallback{%- endcomment -%}
-  {%- if lang == 'sv' -%}
-    {%- assign button_label = 'KÖP NU' -%}
-  {%- elsif lang == 'da' -%}
-    {%- assign button_label = 'LÆG I KURV' -%}
-  {%- else -%}
-    {%- assign button_label = 'ADD TO CART' -%}
-  {%- endif -%}
+{%- assign add_label = section.settings.button_label -%}
+{%- assign sold_label = 'SOLD OUT' -%}
+
+{%- if lang == 'sv' -%}
+  {%- assign add_label = 'KÖP NU' -%}
+  {%- assign sold_label = 'SLUTSÅLD' -%}
+{%- elsif lang == 'da' -%}
+  {%- assign add_label = 'LÆG I KURV' -%}
+  {%- assign sold_label = 'UDSOLGT' -%}
+{%- else -%}
+  {%- assign add_label = 'ADD TO CART' -%}
+  {%- assign sold_label = 'SOLD OUT' -%}
+{%- endif -%}
+
 
   <section
     class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
@@ -100,9 +106,15 @@
 
       <!-- Right: CTA -->
       <div class="tum-sticky-atc__right">
-        <button type="button" class="tum-sticky-atc__button" data-sticky-atc>
-          {{ button_label }}
-        </button>
+        <button
+  type="button"
+  class="tum-sticky-atc__button"
+  data-sticky-atc
+  data-label-add="{{ add_label | escape }}"
+  data-label-sold="{{ sold_label | escape }}"
+>
+  {{ add_label }}
+</button>
       </div>
     </div>
 
@@ -264,9 +276,18 @@
         thumbImg.src=variant.featured_image.src+'&width=220';
         thumbImg.alt=variant.featured_image.alt||'';
       }
-      if(idField) idField.value=variant.id;
-      stickyBtn.disabled=!variant.available;
-    }
+      if (idField) idField.value = variant.id;
+
+// NEW: dynamic button text
+const addLabel  = stickyBtn.getAttribute('data-label-add')  || 'Add to cart';
+const soldLabel = stickyBtn.getAttribute('data-label-sold') || 'Sold out';
+const available = !!variant.available;
+
+stickyBtn.textContent = available ? addLabel : soldLabel;
+stickyBtn.disabled = !available;
+stickyBtn.setAttribute('aria-disabled', available ? 'false' : 'true');
+}
+
 
     let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
     updateUI(currentVariant);
