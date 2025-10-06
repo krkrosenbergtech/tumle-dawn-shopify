@@ -190,7 +190,8 @@
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
         "@media (max-width: 900px) {.thumbnail-list__item.slider__slide {width: 22%; height: 22%; } product-info {padding-top: 0px; }}",
-        ".product-rating-badge__link:hover .product-rating-badge__text {text-decoration: none;}"
+        ".product-rating-badge__link:hover .product-rating-badge__text {text-decoration: none;}",
+        ".rubik-swatch__unavailable-overlay {display: none !important;}"
       ],
       "settings": {
         "enable_sticky_info": true,
