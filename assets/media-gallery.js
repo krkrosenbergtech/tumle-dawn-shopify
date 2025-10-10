@@ -96,7 +96,7 @@ if (!customElements.get('media-gallery')) {
       }
 
       playActiveMedia(activeItem) {
-        window.pauseAllMedia();
+        //window.pauseAllMedia(); KRK allows videos to keep playing when selecting another variation
         const deferredMedia = activeItem.querySelector('.deferred-media');
         if (deferredMedia) deferredMedia.loadContent(false);
       }
