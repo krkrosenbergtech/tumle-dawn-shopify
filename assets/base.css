@@ -3619,7 +3619,9 @@ details-disclosure > details {
   display: block;
 }
 
-
+.video-with-text video {
+    border-radius: 10px;
+}
 
 
 
