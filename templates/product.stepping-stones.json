@@ -231,24 +231,25 @@
     "multirow_C8aPPW": {
       "type": "multirow",
       "blocks": {
-        "row_mHjfY8": {
+        "row_TXKGYe": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/Sanseudvikling_med_Tr_desten.jpg",
+            "video": "shopify://files/videos/ssn-webp.webm",
             "caption": "",
-            "heading": "TRÆN FALD SIKKERT",
-            "text": "<p>Styrker evnen til at undgå fald og i sikre rammer</p>",
+            "heading": "STIMULER KREATIV LEG",
+            "text": "<p>Brug stenene på utallige måder, det åbner børns fantasi og kreativitet</p>",
             "button_label": "",
             "button_link": ""
           }
         },
-        "row_TXKGYe": {
+        "row_mHjfY8": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/Tumle-0868-Enhanced-NR.jpg",
+            "image": "shopify://shop_images/Sanseudvikling_med_Tr_desten.jpg",
+            "video": "shopify://files/videos/ssn-webp.webm",
             "caption": "",
-            "heading": "STIMULER KREATIV LEG",
-            "text": "<p>Brug stenene på utallige måder, det åbner børns fantasi og kreativitet</p>",
+            "heading": "TRÆN FALD SIKKERT",
+            "text": "<p>Styrker evnen til at undgå fald og i sikre rammer</p>",
             "button_label": "",
             "button_link": ""
           }
@@ -266,8 +267,8 @@
         }
       },
       "block_order": [
-        "row_mHjfY8",
         "row_TXKGYe",
+        "row_mHjfY8",
         "row_4JBG3q"
       ],
       "settings": {
