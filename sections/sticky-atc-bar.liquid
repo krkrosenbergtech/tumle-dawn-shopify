@@ -322,127 +322,91 @@ Sticky Add to Cart (Dawn • Modu style) - Kaching bundle–aware
 
 
 
-// --- Kaching → Sticky price sync -------------------------------------------
+// --- Kaching → Sticky price sync (compute totals from variant APIs) ---------
 
-// Parse "849 kr", "1.198,00 kr", "1,198.00" → cents
-function parseMoneyToCents(str){
-  if (!str) return null;
-  const raw = String(str).replace(/[^\d.,\s]/g, '').replace(/\s/g,'');
-  if (!raw) return null;
-  const lastComma = raw.lastIndexOf(',');
-  const lastDot   = raw.lastIndexOf('.');
-  const decSep = lastComma > lastDot ? ',' : (lastDot > -1 ? '.' : null);
+// Simple in-memory cache so we don't refetch the same variant ids
+const VARIANT_CACHE = new Map();
 
-  let normalized = raw;
-  if (decSep){
-    // remove the other sep as thousand separator
-    const thouSep = decSep === ',' ? '.' : ',';
-    normalized = normalized.split(thouSep).join('');
-    normalized = normalized.replace(decSep, '.');
-  } else {
-    // no decimals visible; treat as integer
-  }
-  const num = parseFloat(normalized);
-  if (Number.isNaN(num)) return null;
-  return Math.round(num * 100);
+async function fetchVariant(id){
+  const key = String(id);
+  if (VARIANT_CACHE.has(key)) return VARIANT_CACHE.get(key);
+  const res = await fetch(`/variants/${key}.js`, { headers:{'Accept':'application/json'} });
+  if(!res.ok) throw new Error('Variant fetch failed '+key);
+  const v = await res.json(); // { id, price, compare_at_price, ... } values are in cents
+  VARIANT_CACHE.set(key, v);
+  return v;
 }
 
-// Try to read the bundle total + compare-at from common Kaching selectors
-function readKachingDisplayedPrices(ctx){
-  const scope = ctx?.container || document;
-  // Prefer an "active/selected" option scope if present
-  const activeScopes = [
-    '.is-active', '.selected', '[aria-pressed="true"]', '[aria-current="true"]', '[data-active="true"]'
-  ].map(s => scope.querySelector('.kaching-bundle ' + s + ', .kb-bundle ' + s)).filter(Boolean);
-
-  const candidates = (activeScopes.length ? activeScopes : [scope]);
-
-  const totalSelectors = [
-    '[data-kaching-total-price]',
-    '[data-kaching-total]',
-    '[data-kaching-price]',
-    '[data-total]',
-    '[data-price-total]',
-    '.kaching-bundle__total',
-    '.kaching-bundle__price-total',
-    '.kb-total-price',
-    '.kb-bundle__total',
-    '.bundle-total-price',
-    '.kaching-price-total'
-  ];
-
-  const compareSelectors = [
-    '[data-original-price]',
-    '[data-compare-price]',
-    '.kaching-bundle__compare',
-    '.kb-compare-price',
-    '.bundle-compare',
-    '.compare-at',
-    '.was-price'
-  ];
-
-  let priceCents = null, compareCents = null;
-
-  for (const c of candidates){
-    const priceNode = totalSelectors.map(s => c.querySelector(s)).find(Boolean);
-    if (priceNode){
-      priceCents = parseMoneyToCents(priceNode.getAttribute('data-kaching-total-price')
-                   || priceNode.getAttribute('data-total')
-                   || priceNode.textContent);
-    }
-    const compareNode = compareSelectors.map(s => c.querySelector(s)).find(Boolean);
-    if (compareNode){
-      compareCents = parseMoneyToCents(compareNode.getAttribute('data-original-price')
-                      || compareNode.textContent);
-    }
-    if (priceCents) break;
+async function computeItemsTotals(items){
+  let price = 0, compare = 0, hasCompare = false;
+  for (const it of items){
+    const v = await fetchVariant(it.id);
+    const qty = Number(it.quantity || 1);
+    price += (Number(v.price || 0) * qty);
+    const cap = Number(v.compare_at_price || 0);
+    if (cap > 0){ hasCompare = true; compare += cap * qty; }
+    else compare += Number(v.price || 0) * qty; // keep sums aligned when some items have no CAP
   }
-
-  if (!priceCents) return null;
-  return { price: priceCents, compare: compareCents };
+  return { price, compare: hasCompare ? compare : null };
 }
 
-function updateStickyFromBundle(){
+let bundleSyncBusy = false;
+async function updateStickyFromBundleComputed(){
   const ctx = findKachingContext();
-  if (!ctx) return false;
-  const prices = readKachingDisplayedPrices(ctx);
-  if (!prices) return false;
+  if(!ctx) return false;
 
-  const { price, compare } = prices;
-  // Reuse your existing UI writer + locale/suffix
-  amountEl.textContent = formatAmount(price);
-  suffixEl.textContent = suffix;
-  if (compare && compare > price){
-    compareEl.textContent = formatAmount(compare) + ' ' + suffix;
-    compareEl.classList.remove('is-hidden');
-  } else {
-    compareEl.classList.add('is-hidden');
+  // Build items[] from current bundle UI (your helper)
+  const items = collectKachingItems(ctx).filter(Boolean);
+
+  // Only take over the sticky price if it’s really a bundle (>=2 lines) or if Kaching context exists with a single line
+  if (!items.length) return false;
+
+  try{
+    bundleSyncBusy = true;
+    const totals = await computeItemsTotals(items);
+    amountEl.textContent = formatAmount(totals.price);
+    suffixEl.textContent = suffix;
+
+    if (totals.compare && totals.compare > totals.price){
+      compareEl.textContent = formatAmount(totals.compare) + ' ' + suffix;
+      compareEl.classList.remove('is-hidden');
+    } else {
+      compareEl.classList.add('is-hidden');
+    }
+    return true;
+  } catch(err){
+    console.warn('Bundle total calc failed', err);
+    return false;
+  } finally{
+    bundleSyncBusy = false;
   }
-  return true;
 }
 
-// Wire up: whenever bundle selection changes or Kaching re-renders, refresh sticky price
+// Debounce helper so rapid UI clicks don’t spam requests
+function debounce(fn, wait=80){
+  let t; return (...args)=>{ clearTimeout(t); t=setTimeout(()=>fn(...args), wait); };
+}
+
 (function bindKachingPriceSync(){
   const ctx = findKachingContext();
-  if (!ctx) return;
+  if(!ctx) return;
 
-  const trigger = () => { updateStickyFromBundle(); };
+  const trigger = debounce(()=>{ updateStickyFromBundleComputed(); }, 60);
 
-  // Changes inside bundle UI
+  // React to user input inside the bundle UI
   ctx.container.addEventListener('change', trigger, true);
   ctx.container.addEventListener('click', (e)=>{
     if (e.target.closest('input,select,button,[role="button"],[data-option],.kaching-bundle__option'))
-      setTimeout(trigger, 0); // let Kaching update first
+      trigger();
   }, true);
 
-  // If Kaching re-renders totals asynchronously
-  const mo = new MutationObserver(() => trigger());
+  // React to async re-renders
+  const mo = new MutationObserver(()=> trigger());
   mo.observe(ctx.container, { childList: true, subtree: true, characterData: true });
 
-  // Initial sync
+  // First paint
   trigger();
 })();
-
 
 
 
