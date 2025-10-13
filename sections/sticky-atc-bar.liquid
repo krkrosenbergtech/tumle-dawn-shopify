@@ -322,17 +322,15 @@ Sticky Add to Cart (Dawn • Modu style) - Kaching bundle–aware
 
 
 
-// --- Kaching → Sticky price sync (compute totals from variant APIs) ---------
+// --- Kaching → Sticky price sync (GLOBAL, context-free) ---------------------
 
-// Simple in-memory cache so we don't refetch the same variant ids
 const VARIANT_CACHE = new Map();
-
 async function fetchVariant(id){
   const key = String(id);
   if (VARIANT_CACHE.has(key)) return VARIANT_CACHE.get(key);
   const res = await fetch(`/variants/${key}.js`, { headers:{'Accept':'application/json'} });
   if(!res.ok) throw new Error('Variant fetch failed '+key);
-  const v = await res.json(); // { id, price, compare_at_price, ... } values are in cents
+  const v = await res.json(); // prices in cents
   VARIANT_CACHE.set(key, v);
   return v;
 }
@@ -345,69 +343,55 @@ async function computeItemsTotals(items){
     price += (Number(v.price || 0) * qty);
     const cap = Number(v.compare_at_price || 0);
     if (cap > 0){ hasCompare = true; compare += cap * qty; }
-    else compare += Number(v.price || 0) * qty; // keep sums aligned when some items have no CAP
+    else compare += Number(v.price || 0) * qty;
   }
   return { price, compare: hasCompare ? compare : null };
 }
 
-let bundleSyncBusy = false;
-async function updateStickyFromBundleComputed(){
-  const ctx = findKachingContext();
-  if(!ctx) return false;
+function debounce(fn, wait=80){ let t; return (...a)=>{ clearTimeout(t); t=setTimeout(()=>fn(...a), wait); }; }
 
-  // Build items[] from current bundle UI (your helper)
-  const items = collectKachingItems(ctx).filter(Boolean);
+let usingBundleTotal = false;
+const triggerBundleSync = debounce(async ()=>{
+  // IMPORTANT: scan the whole document (no context), your helper already supports that
+  const items = collectKachingItems(null).filter(Boolean);
 
-  // Only take over the sticky price if it’s really a bundle (>=2 lines) or if Kaching context exists with a single line
-  if (!items.length) return false;
+  // If Kaching hasn't materialized items[] yet, do nothing.
+  if (items.length < 2){ 
+    usingBundleTotal = false; 
+    return; 
+  }
 
   try{
-    bundleSyncBusy = true;
     const totals = await computeItemsTotals(items);
     amountEl.textContent = formatAmount(totals.price);
     suffixEl.textContent = suffix;
-
     if (totals.compare && totals.compare > totals.price){
       compareEl.textContent = formatAmount(totals.compare) + ' ' + suffix;
       compareEl.classList.remove('is-hidden');
     } else {
       compareEl.classList.add('is-hidden');
     }
-    return true;
-  } catch(err){
+    usingBundleTotal = true;
+  }catch(err){
     console.warn('Bundle total calc failed', err);
-    return false;
-  } finally{
-    bundleSyncBusy = false;
   }
-}
+}, 60);
 
-// Debounce helper so rapid UI clicks don’t spam requests
-function debounce(fn, wait=80){
-  let t; return (...args)=>{ clearTimeout(t); t=setTimeout(()=>fn(...args), wait); };
-}
+// Bind globally so we catch Kaching regardless of where it renders
+document.addEventListener('change', triggerBundleSync, true);
+document.addEventListener('click', (e)=>{
+  if (e.target.closest('input,select,button,[role="button"],[data-option],.kaching-bundle,[class*="kaching"]'))
+    triggerBundleSync();
+}, true);
+document.addEventListener('variant:change', ()=>{ if (!usingBundleTotal) return; triggerBundleSync(); });
+document.addEventListener('product:variant-change', ()=>{ if (!usingBundleTotal) return; triggerBundleSync(); });
 
-(function bindKachingPriceSync(){
-  const ctx = findKachingContext();
-  if(!ctx) return;
+// Observe DOM re-renders from Kaching
+new MutationObserver(()=> triggerBundleSync())
+  .observe(document.documentElement, { childList:true, subtree:true, characterData:true });
 
-  const trigger = debounce(()=>{ updateStickyFromBundleComputed(); }, 60);
-
-  // React to user input inside the bundle UI
-  ctx.container.addEventListener('change', trigger, true);
-  ctx.container.addEventListener('click', (e)=>{
-    if (e.target.closest('input,select,button,[role="button"],[data-option],.kaching-bundle__option'))
-      trigger();
-  }, true);
-
-  // React to async re-renders
-  const mo = new MutationObserver(()=> trigger());
-  mo.observe(ctx.container, { childList: true, subtree: true, characterData: true });
-
-  // First paint
-  trigger();
-})();
-
+// First run (in case bundle is already selected)
+triggerBundleSync();
 
 
 
