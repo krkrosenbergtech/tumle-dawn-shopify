@@ -1,45 +1,37 @@
 {% comment %}
-  Sticky Add to Cart (Dawn • Modu style)
-  - Always visible on mobile, reveal on desktop after form
-  - Tight spacing: 499 kr. has same gap as compare price
-  - Full editor controls: price/compare font size & color, button styles, thumbnail size
-  - Localized suffix: DK → kr., SE → kr, else USD
+Sticky Add to Cart (Dawn • Modu style) - Kaching bundle–aware
 {% endcomment %}
-
 {% if request.page_type == 'product' and product %}
-  {%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
-  {%- assign color_index = nil -%}
-  {%- for option in product.options_with_values -%}
-    {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
+{%- assign swatch_option_name = section.settings.swatch_option | default: 'Color' -%}
+{%- assign color_index = nil -%}
+{%- for option in product.options_with_values -%}
+  {%- if option.name == swatch_option_name -%}{%- assign color_index = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- assign show_swatches = false -%}
+{%- if color_index != nil -%}
+  {%- assign _seen = '' -%}{%- assign _count = 0 -%}
+  {%- for variant in product.variants -%}
+    {%- assign val = variant.options[color_index] | strip -%}
+    {%- unless _seen contains val -%}
+      {%- assign _seen = _seen | append: val | append: '|' -%}
+      {%- assign _count = _count | plus: 1 -%}
+    {%- endunless -%}
   {%- endfor -%}
+  {%- if _count > 1 -%}{%- assign show_swatches = true -%}{%- endif -%}
+{%- endif -%}
 
-  {%- assign show_swatches = false -%}
-  {%- if color_index != nil -%}
-    {%- assign _seen = '' -%}{%- assign _count = 0 -%}
-    {%- for variant in product.variants -%}
-      {%- assign val = variant.options[color_index] | strip -%}
-      {%- unless _seen contains val -%}
-        {%- assign _seen = _seen | append: val | append: '|' -%}
-        {%- assign _count = _count | plus: 1 -%}
-      {%- endunless -%}
-    {%- endfor -%}
-    {%- if _count > 1 -%}{%- assign show_swatches = true -%}{%- endif -%}
-  {%- endif -%}
+{%- assign country_code = localization.country.iso_code | default: shop.country | upcase -%}
+{%- assign suffix = 'USD' -%}
+{%- if country_code == 'DK' or shop.currency == 'DKK' -%}
+  {%- assign suffix = 'kr.' -%}
+{%- elsif country_code == 'SE' or shop.currency == 'SEK' -%}
+  {%- assign suffix = 'kr' -%}
+{%- endif -%}
 
-  {%- assign country_code = localization.country.iso_code | default: shop.country | upcase -%}
-  {%- assign suffix = 'USD' -%}
-  {%- if country_code == 'DK' or shop.currency == 'DKK' -%}
-    {%- assign suffix = 'kr.' -%}
-  {%- elsif country_code == 'SE' or shop.currency == 'SEK' -%}
-    {%- assign suffix = 'kr' -%}
-  {%- endif -%}
-
-  {%- comment -%} Button labels by language (add + sold out) {%- endcomment -%}
+{%- comment -%} Button labels by language (add + sold out) {%- endcomment -%}
 {%- assign lang = localization.language.iso_code | downcase | split: '-' | first -%}
-
 {%- assign add_label = section.settings.button_label -%}
 {%- assign sold_label = 'SOLD OUT' -%}
-
 {%- if lang == 'sv' -%}
   {%- assign add_label = 'KÖP NU' -%}
   {%- assign sold_label = 'SLUTSÅLD' -%}
@@ -51,306 +43,505 @@
   {%- assign sold_label = 'SOLD OUT' -%}
 {%- endif -%}
 
-
-  <section
-    class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
-    id="tum-sticky-atc-{{ section.id }}"
-    data-show-on="{{ section.settings.show_on }}"
-    data-breakpoint="{{ section.settings.breakpoint }}"
-    data-suffix="{{ suffix | escape }}"
-    data-country="{{ country_code }}"
-    style="
-      --btn-bg: {{ section.settings.button_bg }};
-      --btn-text: {{ section.settings.button_text }};
-      --btn-radius: {{ section.settings.button_radius }}px;
-      --btn-font: {{ section.settings.button_font_size }}px;
-      --thumb-size: {{ section.settings.thumb_size }}px;
-      --price-font: {{ section.settings.price_font_size }}px;
-      --price-color: {{ section.settings.price_color }};
-      --compare-font: {{ section.settings.compare_font_size }}px;
-      --compare-color: {{ section.settings.compare_color }};
-    "
-    aria-hidden="true"
-  >
-    <div class="tum-sticky-atc__inner container">
-      <!-- Left: thumbnail + price -->
-      <div class="tum-sticky-atc__left">
-        <div class="tum-sticky-atc__thumb" aria-hidden="true">
-          {% assign v = product.selected_or_first_available_variant %}
-          {% if v and v.image %}
-            <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-          {% elsif product.featured_image %}
-            <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-          {% else %}
-            <div class="tum-sticky-atc__thumb--placeholder"></div>
-          {% endif %}
-        </div>
-
-        <div class="tum-sticky-atc__pricing">
-          {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
-          <span class="tum-sticky-atc__amount-wrap">
-            <span class="tum-sticky-atc__amount" data-price>
-              {{ pv.price | money_without_trailing_zeros }}
-            </span>
-            <span class="tum-sticky-atc__suffix" data-suffix>{{ suffix }}</span>
-          </span>
-          {% if pv.compare_at_price > pv.price %}
-            <span class="tum-sticky-atc__compare" data-compare>
-              {{ pv.compare_at_price | money_without_trailing_zeros }} {{ suffix }}
-            </span>
-          {% else %}
-            <span class="tum-sticky-atc__compare is-hidden" data-compare></span>
-          {% endif %}
-        </div>
+<section
+  class="tum-sticky-atc {% if show_swatches %}has-swatches{% else %}no-swatches{% endif %}"
+  id="tum-sticky-atc-{{ section.id }}"
+  data-show-on="{{ section.settings.show_on }}"
+  data-breakpoint="{{ section.settings.breakpoint }}"
+  data-suffix="{{ suffix | escape }}"
+  data-country="{{ country_code }}"
+  style="
+    --btn-bg: {{ section.settings.button_bg }};
+    --btn-text: {{ section.settings.button_text }};
+    --btn-radius: {{ section.settings.button_radius }}px;
+    --btn-font: {{ section.settings.button_font_size }}px;
+    --thumb-size: {{ section.settings.thumb_size }}px;
+    --price-font: {{ section.settings.price_font_size }}px;
+    --price-color: {{ section.settings.price_color }};
+    --compare-font: {{ section.settings.compare_font_size }}px;
+    --compare-color: {{ section.settings.compare_color }};
+  "
+  aria-hidden="true"
+>
+  <div class="tum-sticky-atc__inner container">
+    <!-- Left: thumbnail + price -->
+    <div class="tum-sticky-atc__left">
+      <div class="tum-sticky-atc__thumb" aria-hidden="true">
+        {% assign v = product.selected_or_first_available_variant %}
+        {% if v and v.image %}
+          <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+        {% elsif product.featured_image %}
+          <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
+        {% else %}
+          <div class="tum-sticky-atc__thumb--placeholder"></div>
+        {% endif %}
       </div>
 
-      <!-- Right: CTA -->
-      <div class="tum-sticky-atc__right">
-        <button
-  type="button"
-  class="tum-sticky-atc__button"
-  data-sticky-atc
-  data-label-add="{{ add_label | escape }}"
-  data-label-sold="{{ sold_label | escape }}"
->
-  {{ add_label }}
-</button>
+      <div class="tum-sticky-atc__pricing">
+        {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
+        <span class="tum-sticky-atc__amount-wrap">
+          <span class="tum-sticky-atc__amount" data-price>
+            {{ pv.price | money_without_trailing_zeros }}
+          </span>
+          <span class="tum-sticky-atc__suffix" data-suffix>{{ suffix }}</span>
+        </span>
+
+        {% if pv.compare_at_price > pv.price %}
+          <span class="tum-sticky-atc__compare" data-compare>
+            {{ pv.compare_at_price | money_without_trailing_zeros }} {{ suffix }}
+          </span>
+        {% else %}
+          <span class="tum-sticky-atc__compare is-hidden" data-compare></span>
+        {% endif %}
       </div>
     </div>
 
-    <script type="application/json" data-product-json>
-      {{ product | json }}
-    </script>
-  </section>
+    <!-- Right: CTA -->
+    <div class="tum-sticky-atc__right">
+      <button
+        type="button"
+        class="tum-sticky-atc__button"
+        data-sticky-atc
+        data-label-add="{{ add_label | escape }}"
+        data-label-sold="{{ sold_label | escape }}"
+      >
+        {{ add_label }}
+      </button>
+    </div>
+  </div>
 
-  <style>
-    .tum-sticky-atc{
-      position: fixed; left:0; right:0; bottom:-140px;
-      background:#fff;
-      border-top:1px solid #e5e5e5;
-      box-shadow: 0 -10px 40px rgba(0,0,0,.06);
-      transition: transform .32s ease, bottom .32s ease;
-      transform: translateY(140px);
-      z-index: 50;
+  <script type="application/json" data-product-json>
+    {{ product | json }}
+  </script>
+</section>
+
+<style>
+  .tum-sticky-atc{ position: fixed; left:0; right:0; bottom:-140px; background:#fff; border-top:1px solid #e5e5e5; box-shadow: 0 -10px 40px rgba(0,0,0,.06); transition: transform .32s ease, bottom .32s ease; transform: translateY(140px); z-index: 50; }
+  .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
+  .tum-sticky-atc .container{ max-width: var(--page-width, 1200px); margin:0 auto; padding: 14px; display:grid; gap: 12px; align-items: center; height: 96px; }
+  .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
+  .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
+  .tum-sticky-atc.no-swatches .tum-sticky-atc__center{ display:none; }
+  .tum-sticky-atc__left{ display:flex; align-items:center; gap:12px; min-width:0; }
+  .tum-sticky-atc__thumb{ width:var(--thumb-size); height:var(--thumb-size); border-radius:999px; overflow:hidden; background:#f3f3f3; display:flex; align-items:center; justify-content:center; }
+  .tum-sticky-atc__thumb img{ width:100%; height:100%; object-fit:cover; }
+  .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
+  .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
+  .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
+  .tum-sticky-atc__amount, .tum-sticky-atc__suffix{ font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222); }
+  .tum-sticky-atc__compare{ font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a); text-decoration:line-through; opacity:.6; }
+  .is-hidden{ display:none; }
+  .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
+  .tum-swatch{ display:inline-flex; align-items:center; cursor:pointer; }
+  .tum-swatch__input{ position:absolute; opacity:0; }
+  .tum-swatch__dot{ width:28px; height:28px; border-radius:999px; border:2px solid #d7d7d7; background:#ddd; }
+  .tum-swatch__input:checked + .tum-swatch__dot{ border-color:#111; }
+  .tum-sticky-atc__right{ display:flex; justify-content:flex-end; }
+  .tum-sticky-atc__button{ width:100%; max-width: 360px; padding:16px 32px; border-radius:var(--btn-radius,14px); border:none; background:var(--btn-bg,#111); color:var(--btn-text,#fff); font-weight:400; font-size:var(--btn-font,16px); transition:filter .2s ease, transform .02s ease; }
+  .tum-sticky-atc__button:hover{ filter:brightness(1.05); }
+  .tum-sticky-atc__button:active{ transform:translateY(1px); }
+  .tum-sticky-atc__button[disabled]{ opacity:.5; cursor:not-allowed; }
+  @media (max-width:480px){ .tum-sticky-atc .container{ padding:12px; gap:10px; } }
+</style>
+
+<script defer>
+(function(){
+  const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
+  if(!root) return;
+
+  // === fælles refs (samme som før) ===
+  const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
+  if(!mainForm) return;
+
+  const productJsonEl=root.querySelector('[data-product-json]');
+  const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
+  if(!product) return;
+
+  const amountEl=root.querySelector('[data-price]');
+  const compareEl=root.querySelector('[data-compare]');
+  const suffixEl=root.querySelector('[data-suffix]');
+  const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
+  const stickyBtn=root.querySelector('[data-sticky-atc]');
+  const idField=mainForm.querySelector('input[name="id"]');
+  const suffix=root.dataset.suffix||'';
+  const country=root.dataset.country||'';
+  const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
+
+  function formatAmount(cents){
+    const amount=cents/100;
+    return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
+  }
+
+  function updateUI(variant){
+    if(!variant) return;
+    amountEl.textContent=formatAmount(variant.price);
+    suffixEl.textContent=suffix;
+    if(variant.compare_at_price && variant.compare_at_price>variant.price){
+      compareEl.textContent=formatAmount(variant.compare_at_price)+' '+suffix;
+      compareEl.classList.remove('is-hidden');
+    }else{
+      compareEl.classList.add('is-hidden');
     }
-    .tum-sticky-atc.is-visible{ bottom:0; transform: translateY(0); }
-
-    .tum-sticky-atc .container{
-      max-width: var(--page-width, 1200px);
-      margin:0 auto;
-      padding: 14px;
-      display:grid;
-      gap: 12px;
-      align-items: center;
-      height: 96px;
+    if(thumbImg && variant.featured_image){
+      thumbImg.src=variant.featured_image.src+'&width=220';
+      thumbImg.alt=variant.featured_image.alt||'';
     }
-    .tum-sticky-atc.has-swatches .container{ grid-template-columns: auto 1fr auto; }
-    .tum-sticky-atc.no-swatches .container{ grid-template-columns: 1fr auto; }
-    .tum-sticky-atc.no-swatches .tum-sticky-atc__center{ display:none; }
+    if (idField) idField.value = variant.id;
 
-    .tum-sticky-atc__left{ display:flex; align-items:center; gap:12px; min-width:0; }
-    .tum-sticky-atc__thumb{ width:var(--thumb-size); height:var(--thumb-size); border-radius:999px; overflow:hidden; background:#f3f3f3; display:flex; align-items:center; justify-content:center; }
-    .tum-sticky-atc__thumb img{ width:100%; height:100%; object-fit:cover; }
-    .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
+    const addLabel = stickyBtn.getAttribute('data-label-add') || 'Add to cart';
+    const soldLabel = stickyBtn.getAttribute('data-label-sold') || 'Sold out';
+    const available = !!variant.available;
+    stickyBtn.textContent = available ? addLabel : soldLabel;
+    stickyBtn.disabled = !available;
+    stickyBtn.setAttribute('aria-disabled', available ? 'false' : 'true');
+  }
 
-    /* Price + suffix tightly grouped */
-    .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
-    .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
-    .tum-sticky-atc__amount,
-    .tum-sticky-atc__suffix{
-      font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
-    }
-    .tum-sticky-atc__compare{
-      font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a);
-      text-decoration:line-through; opacity:.6;
-    }
-    .is-hidden{ display:none; }
+  let currentVariant = product.variants.find(v=>String(v.id)===String(idField?.value)) || product.variants[0];
+  updateUI(currentVariant);
 
-    .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
-    .tum-swatch{ display:inline-flex; align-items:center; cursor:pointer; }
-    .tum-swatch__input{ position:absolute; opacity:0; }
-    .tum-swatch__dot{ width:28px; height:28px; border-radius:999px; border:2px solid #d7d7d7; background:#ddd; }
-    .tum-swatch__input:checked + .tum-swatch__dot{ border-color:#111; }
+  // ---- helpers: Kaching detection ----
+  function isVisible(el){
+    const r = el.getBoundingClientRect();
+    return r.width>0 && r.height>0 && window.getComputedStyle(el).visibility!=='hidden';
+  }
 
-    .tum-sticky-atc__right{ display:flex; justify-content:flex-end; }
-    .tum-sticky-atc__button{
-      width:100%;
-      max-width: 360px;
-      padding:16px 32px;
-      border-radius:var(--btn-radius,14px);
-      border:none; background:var(--btn-bg,#111); color:var(--btn-text,#fff);
-      font-weight:400; font-size:var(--btn-font,16px);
-      transition:filter .2s ease, transform .02s ease;
-    }
-    .tum-sticky-atc__button:hover{ filter:brightness(1.05); }
-    .tum-sticky-atc__button:active{ transform:translateY(1px); }
-    .tum-sticky-atc__button[disabled]{ opacity:.5; cursor:not-allowed; }
-
-    @media (max-width:480px){
-      .tum-sticky-atc .container{ padding:12px; gap:10px; }
-    }
-  </style>
-
-  <script defer>
-  (function(){
-    const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
-    if(!root) return;
-    const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
-    if(!mainForm) return;
-    const productJsonEl=root.querySelector('[data-product-json]');
-    const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
-    if(!product) return;
-
-    const amountEl=root.querySelector('[data-price]');
-    const compareEl=root.querySelector('[data-compare]');
-    const suffixEl=root.querySelector('[data-suffix]');
-    const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
-    const stickyBtn=root.querySelector('[data-sticky-atc]');
-    const idField=mainForm.querySelector('input[name="id"]');
-
-    const suffix=root.dataset.suffix||'';
-    const country=root.dataset.country||'';
-    const numberLocale=country==='DK'?'da-DK':(country==='SE'?'sv-SE':'en-US');
-
-    // Map product option name -> index (so we can read the form reliably)
-    const optionIndexByName = {};
-    (product.options || []).forEach((name, idx) => { optionIndexByName[name] = idx; });
-
-    // Build an options array from the main product form's current UI (selects/radios)
-    function getSelectedOptionsFromForm(){
-      const opts = new Array(product.options?.length || 0);
-      // SELECT inputs: <select name="options[Color]">
-      mainForm.querySelectorAll('select[name^="options["]').forEach(sel => {
-        const name = sel.name.match(/^options\[(.*)\]$/)?.[1] || '';
-        const idx = optionIndexByName[name];
-        if(idx !== undefined) opts[idx] = (sel.value || '').trim();
-      });
-      // RADIO inputs: <input type="radio" name="options[Color]" checked>
-      mainForm.querySelectorAll('input[type="radio"][name^="options["]:checked').forEach(r => {
-        const name = r.name.match(/^options\[(.*)\]$/)?.[1] || '';
-        const idx = optionIndexByName[name];
-        if(idx !== undefined) opts[idx] = (r.value || '').trim();
-      });
-      // Fallback to currentVariant to fill any gaps
-      if(currentVariant && currentVariant.options){
-        for(let i=0;i<opts.length;i++){
-          if(!opts[i]) opts[i] = (currentVariant.options[i] || '').trim();
-        }
+  function findKachingContext(){
+    // 1) prøv at finde en dedikeret Kaching add-knap
+    const btnSelectors = [
+      '[data-kaching-add-to-cart]',
+      '[data-kaching-action="add"]',
+      '.kaching-bundle__add-to-cart',
+      '.kb-bundle__add',
+      'button[id^="kaching-add-to-cart"]',
+      '.kaching-bundle button[type="submit"]',
+      '.bundle, [class*="kaching"] button[type="submit"]'
+    ];
+    for (const sel of btnSelectors){
+      const btn = Array.from(document.querySelectorAll(sel)).find(b => !b.disabled && isVisible(b));
+      if (btn) {
+        // brug nærmeste form/parent som “bundle container”
+        const container = btn.closest('form, [data-bundle], [class*="kaching"], .bundle') || document.body;
+        return {button: btn, form: btn.closest('form'), container};
       }
-      return opts;
     }
 
-    // Find the variant that matches a given options array
-    function findVariantByOptions(optionsArr){
-      return product.variants.find(v => {
-        if(!v || !v.options) return false;
-        for(let i=0;i<optionsArr.length;i++){
-          if((v.options[i]||'').trim() !== (optionsArr[i]||'').trim()) return false;
+    // 2) prøv at finde en form med items[0][id]
+    const forms = Array.from(document.querySelectorAll('form')).filter(f=>{
+      const t = (f.className+' '+f.id).toLowerCase();
+      return /kaching|bundle/.test(t) || f.querySelector('input[name^="items["][name$="[id]"]');
+    });
+    const form = forms.find(f => isVisible(f));
+    if (form){
+      return {button: form.querySelector('button[type="submit"],[type="submit"]'), form, container: form};
+    }
+
+    // intet fundet
+    return null;
+  }
+
+  // Læs valgte bundle-linjer/inputs og byg items[]
+  function collectKachingItems(ctx){
+    const container = ctx?.container || document;
+    const items = [];
+
+    // A) klassisk: hidden inputs items[i][id]/[quantity]
+    const idInputs = container.querySelectorAll('input[name^="items["][name$="[id]"]');
+    idInputs.forEach(inp=>{
+      const m = inp.name.match(/^items\[(\d+)\]\[id\]$/);
+      if(!m) return;
+      const idx = m[1];
+      const qtyEl = container.querySelector(`input[name="items[${idx}][quantity]"]`);
+      const qty = parseInt(qtyEl?.value || '1',10);
+      const id = parseInt(inp.value,10);
+      if(id && qty>0) items.push({id, quantity: qty});
+    });
+    if(items.length) return mergeSameIds(items);
+
+    // B) data-json på container
+    const holder = container.querySelector('[data-kaching-items],[data-kaching-selected-items]');
+    if (holder){
+      try{
+        const raw = holder.getAttribute('data-kaching-items') || holder.getAttribute('data-kaching-selected-items') || '';
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)){
+          parsed.forEach(it=>{
+            const id = parseInt(it.id || it.variant_id,10);
+            const q = parseInt(it.quantity || 1,10);
+            if(id && q>0) items.push({id, quantity:q});
+          });
+          if(items.length) return mergeSameIds(items);
         }
-        return true;
-      }) || null;
+      }catch(_e){}
     }
 
-    // Keep currentVariant in sync with the hidden id field
-    function syncFromIdField(){
-      if(!idField) return;
-      const id = String(idField.value || '');
-      const v = product.variants.find(v => String(v.id) === id);
-      if(v){ currentVariant = v; updateUI(v); }
-    }
-
-    function formatAmount(cents){
-      const amount=cents/100;
-      return amount.toLocaleString(numberLocale,{minimumFractionDigits:0,maximumFractionDigits:2});
-    }
-
-    function updateUI(variant){
-      if(!variant) return;
-      amountEl.textContent=formatAmount(variant.price);
-      suffixEl.textContent=suffix;
-      if(variant.compare_at_price&&variant.compare_at_price>variant.price){
-        compareEl.textContent=formatAmount(variant.compare_at_price)+' '+suffix;
-        compareEl.classList.remove('is-hidden');
-      }else{compareEl.classList.add('is-hidden');}
-      if(thumbImg&&variant.featured_image){
-        thumbImg.src=variant.featured_image.src+'&width=220';
-        thumbImg.alt=variant.featured_image.alt||'';
+    // C) én <select> pr. #1/#2/#3 (som på dit screenshot)
+    //    Prøv først om option har data-variant-id; ellers match på farven mod produktets varianter (option1)
+    const selects = container.querySelectorAll('select');
+    selects.forEach(sel=>{
+      const opt = sel.options[sel.selectedIndex];
+      if(!opt) return;
+      const dataId = parseInt(opt.dataset.variantId || sel.dataset.variantId || '', 10);
+      if (dataId){
+        items.push({id:dataId, quantity:1});
+        return;
       }
-      if (idField) idField.value = variant.id;
+      const color = (opt.value || opt.text || '').trim();
+      if(!color) return;
+      const v = product.variants.find(v => (v.options && (v.options[0]||'').trim() === color));
+      if (v) items.push({id: parseInt(v.id,10), quantity:1});
+    });
+    if(items.length) return mergeSameIds(items);
 
-// NEW: dynamic button text
-const addLabel  = stickyBtn.getAttribute('data-label-add')  || 'Add to cart';
-const soldLabel = stickyBtn.getAttribute('data-label-sold') || 'Sold out';
-const available = !!variant.available;
+    // D) generiske linjer
+    const lines = container.querySelectorAll('[data-variant-id]');
+    lines.forEach(line=>{
+      const id = parseInt(line.getAttribute('data-variant-id'),10);
+      const q  = parseInt(line.getAttribute('data-quantity') || '1',10);
+      if(id && q>0) items.push({id, quantity:q});
+    });
 
-stickyBtn.textContent = available ? addLabel : soldLabel;
-stickyBtn.disabled = !available;
-stickyBtn.setAttribute('aria-disabled', available ? 'false' : 'true');
+    return mergeSameIds(items);
+  }
+
+  function mergeSameIds(items){
+    const map = new Map();
+    items.forEach(it=>{
+      if(!it || !it.id) return;
+      const prev = map.get(it.id) || 0;
+      map.set(it.id, prev + (parseInt(it.quantity,10)||1));
+    });
+    return Array.from(map.entries()).map(([id,quantity])=>({id,quantity}));
+  }
+
+
+
+
+
+
+
+
+
+
+// --- Kaching → Sticky price sync -------------------------------------------
+
+// Parse "849 kr", "1.198,00 kr", "1,198.00" → cents
+function parseMoneyToCents(str){
+  if (!str) return null;
+  const raw = String(str).replace(/[^\d.,\s]/g, '').replace(/\s/g,'');
+  if (!raw) return null;
+  const lastComma = raw.lastIndexOf(',');
+  const lastDot   = raw.lastIndexOf('.');
+  const decSep = lastComma > lastDot ? ',' : (lastDot > -1 ? '.' : null);
+
+  let normalized = raw;
+  if (decSep){
+    // remove the other sep as thousand separator
+    const thouSep = decSep === ',' ? '.' : ',';
+    normalized = normalized.split(thouSep).join('');
+    normalized = normalized.replace(decSep, '.');
+  } else {
+    // no decimals visible; treat as integer
+  }
+  const num = parseFloat(normalized);
+  if (Number.isNaN(num)) return null;
+  return Math.round(num * 100);
 }
 
+// Try to read the bundle total + compare-at from common Kaching selectors
+function readKachingDisplayedPrices(ctx){
+  const scope = ctx?.container || document;
+  // Prefer an "active/selected" option scope if present
+  const activeScopes = [
+    '.is-active', '.selected', '[aria-pressed="true"]', '[aria-current="true"]', '[data-active="true"]'
+  ].map(s => scope.querySelector('.kaching-bundle ' + s + ', .kb-bundle ' + s)).filter(Boolean);
 
-    let currentVariant=product.variants.find(v=>String(v.id)===String(idField?.value))||product.variants[0];
-    updateUI(currentVariant);
+  const candidates = (activeScopes.length ? activeScopes : [scope]);
 
-    // Keep sticky UI in sync when the theme fires variant events
-    document.addEventListener('variant:change', function (e) {
-      var v = e && e.detail && e.detail.variant;
-      if (v) { currentVariant = v; updateUI(v); }
+  const totalSelectors = [
+    '[data-kaching-total-price]',
+    '[data-kaching-total]',
+    '[data-kaching-price]',
+    '[data-total]',
+    '[data-price-total]',
+    '.kaching-bundle__total',
+    '.kaching-bundle__price-total',
+    '.kb-total-price',
+    '.kb-bundle__total',
+    '.bundle-total-price',
+    '.kaching-price-total'
+  ];
+
+  const compareSelectors = [
+    '[data-original-price]',
+    '[data-compare-price]',
+    '.kaching-bundle__compare',
+    '.kb-compare-price',
+    '.bundle-compare',
+    '.compare-at',
+    '.was-price'
+  ];
+
+  let priceCents = null, compareCents = null;
+
+  for (const c of candidates){
+    const priceNode = totalSelectors.map(s => c.querySelector(s)).find(Boolean);
+    if (priceNode){
+      priceCents = parseMoneyToCents(priceNode.getAttribute('data-kaching-total-price')
+                   || priceNode.getAttribute('data-total')
+                   || priceNode.textContent);
+    }
+    const compareNode = compareSelectors.map(s => c.querySelector(s)).find(Boolean);
+    if (compareNode){
+      compareCents = parseMoneyToCents(compareNode.getAttribute('data-original-price')
+                      || compareNode.textContent);
+    }
+    if (priceCents) break;
+  }
+
+  if (!priceCents) return null;
+  return { price: priceCents, compare: compareCents };
+}
+
+function updateStickyFromBundle(){
+  const ctx = findKachingContext();
+  if (!ctx) return false;
+  const prices = readKachingDisplayedPrices(ctx);
+  if (!prices) return false;
+
+  const { price, compare } = prices;
+  // Reuse your existing UI writer + locale/suffix
+  amountEl.textContent = formatAmount(price);
+  suffixEl.textContent = suffix;
+  if (compare && compare > price){
+    compareEl.textContent = formatAmount(compare) + ' ' + suffix;
+    compareEl.classList.remove('is-hidden');
+  } else {
+    compareEl.classList.add('is-hidden');
+  }
+  return true;
+}
+
+// Wire up: whenever bundle selection changes or Kaching re-renders, refresh sticky price
+(function bindKachingPriceSync(){
+  const ctx = findKachingContext();
+  if (!ctx) return;
+
+  const trigger = () => { updateStickyFromBundle(); };
+
+  // Changes inside bundle UI
+  ctx.container.addEventListener('change', trigger, true);
+  ctx.container.addEventListener('click', (e)=>{
+    if (e.target.closest('input,select,button,[role="button"],[data-option],.kaching-bundle__option'))
+      setTimeout(trigger, 0); // let Kaching update first
+  }, true);
+
+  // If Kaching re-renders totals asynchronously
+  const mo = new MutationObserver(() => trigger());
+  mo.observe(ctx.container, { childList: true, subtree: true, characterData: true });
+
+  // Initial sync
+  trigger();
+})();
+
+
+
+
+
+
+
+
+
+
+
+
+  async function multiAddToCart(items){
+    if(!items || !items.length) return;
+    const res = await fetch('/cart/add.js', {
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({items})
     });
-    document.addEventListener('product:variant-change', function (e) {
-      var v = e && e.detail && e.detail.variant;
-      if (v) { currentVariant = v; updateUI(v); }
-    });
+    if(!res.ok) throw new Error('Cart add failed');
+    return res.json();
+  }
 
-    // Fallback: whenever an option control in the main form changes,
-    // wait a tick for the theme to compute the new variant id, then sync from the id field.
-    mainForm.addEventListener('change', function (e) {
-      if (!e || !e.target) return;
-      var name = e.target.name || '';
-      if (name.indexOf('options[') === 0) {
-        setTimeout(function () {
-          if (!idField) return;
-          var id = String(idField.value || '');
-          var v = product.variants.find(function (x) { return String(x.id) === id; });
-          if (v) { currentVariant = v; updateUI(v); }
-        }, 0);
-      }
-    });
+  function openCartDrawer(){
+    document.dispatchEvent(new CustomEvent('cart:refresh'));
+    document.dispatchEvent(new CustomEvent('cart:open'));
+    const drawer = document.querySelector('cart-drawer, .cart-drawer');
+    if(drawer && typeof drawer.open==='function') drawer.open();
+  }
 
-    // Also sync when the hidden id field itself changes (some themes set this directly)
-    if (idField) {
-      idField.addEventListener('change', function () {
-        var id = String(idField.value || '');
-        var v = product.variants.find(function (x) { return String(x.id) === id; });
-        if (v) { currentVariant = v; updateUI(v); }
-      });
+  // ---- events fra theme/variant (samme som før, forkortet) ----
+  document.addEventListener('variant:change', e=>{
+    const v = e?.detail?.variant; if(v){ currentVariant=v; updateUI(v); }
+  });
+  document.addEventListener('product:variant-change', e=>{
+    const v = e?.detail?.variant; if(v){ currentVariant=v; updateUI(v); }
+  });
+  if (idField) idField.addEventListener('change', ()=>{
+    const v = product.variants.find(x => String(x.id) === String(idField.value||''));
+    if(v){ currentVariant=v; updateUI(v); }
+  });
+
+  // ---- CLICK handler (bundle-først) ----
+  stickyBtn.addEventListener('click', async (e)=>{
+    e.preventDefault();
+
+    // 1) find Kaching-kontekst
+    const ctx = findKachingContext();
+
+    // 1a) hvis der er en dedikeret Kaching-knap → klik den
+    if (ctx?.button) {
+      ctx.button.click();
+      return;
     }
 
-    // Submit: TRUST the form’s id so we always add the currently selected variant
-    stickyBtn.addEventListener('click', function (e) {
-      e.preventDefault();
-      var idFromForm = idField ? String(idField.value || '') : '';
-      if (idFromForm) {
-        var v = product.variants.find(function (x) { return String(x.id) === idFromForm; });
-        if (v) currentVariant = v; // keep local state aligned
-      }
-      if (typeof mainForm.requestSubmit === 'function') {
-        mainForm.requestSubmit();
-      } else {
-        var submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
-        if (submitBtn) submitBtn.click();
-        else mainForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-      }
-    });
+    // 1b) hvis der er en Kaching-form med items[] → submit den
+    if (ctx?.form && ctx.form.querySelector('input[name^="items["][name$="[id]"]')) {
+      if (typeof ctx.form.requestSubmit === 'function') ctx.form.requestSubmit();
+      else ctx.form.submit();
+      return;
+    }
 
-    const mqMobile=window.matchMedia('(max-width:989px)');
-    let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
-    function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
-    function mountVisibility(){if(mqMobile.matches){root.classList.add('is-visible');root.setAttribute('aria-hidden','false');window.removeEventListener('scroll',onScroll);}else{onScroll();window.addEventListener('scroll',onScroll,{passive:true});}}
-    mqMobile.addEventListener?mqMobile.addEventListener('change',mountVisibility):mqMobile.addListener(mountVisibility);
-    mountVisibility();
-  })();
-  </script>
+    // 2) ellers prøver vi selv at samle items fra bundle-UI
+    const items = collectKachingItems(ctx).filter(Boolean);
+    if (items.length >= 2) {
+      try{
+        stickyBtn.disabled = true;
+        await multiAddToCart(items);
+        openCartDrawer();
+        stickyBtn.disabled = false;
+        return;
+      }catch(err){
+        console.warn('multi add failed → fallback single', err);
+        stickyBtn.disabled = false;
+      }
+    }
+
+    // 3) sidste fallback: submit standard produktform (enkelt variant)
+    if (typeof mainForm.requestSubmit === 'function') mainForm.requestSubmit();
+    else {
+      const submitBtn = mainForm.querySelector('[type="submit"],button[name="add"]');
+      if (submitBtn) submitBtn.click();
+      else mainForm.dispatchEvent(new Event('submit', {bubbles:true, cancelable:true}));
+    }
+  });
+
+  // ---- visibility (uændret fra din version, let forkortet) ----
+  const mqMobile=window.matchMedia('(max-width:989px)');
+  let revealPoint=window.scrollY+mainForm.getBoundingClientRect().top+mainForm.getBoundingClientRect().height;
+  function onScroll(){const past=window.scrollY>revealPoint;root.classList.toggle('is-visible',past);root.setAttribute('aria-hidden',past?'false':'true');}
+  function mountVisibility(){ if(mqMobile.matches){ root.classList.add('is-visible'); root.setAttribute('aria-hidden','false'); window.removeEventListener('scroll',onScroll); } else { onScroll(); window.addEventListener('scroll',onScroll,{passive:true}); } }
+  mqMobile.addEventListener ? mqMobile.addEventListener('change',mountVisibility) : mqMobile.addListener(mountVisibility);
+  mountVisibility();
+
+  // Bonus: hvis Kaching loader bundle markup asynkront, så gen-scan når DOM ændres
+  const obs = new MutationObserver(()=>{/* no-op; vi finder ctx på click alligevel */});
+  obs.observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+
 {% endif %}
 
 {% schema %}
@@ -369,13 +560,19 @@ stickyBtn.setAttribute('aria-disabled', available ? 'false' : 'true');
     { "type": "range", "id": "price_font_size", "label": "Price font size (px)", "min": 14, "max": 28, "step": 1, "default": 18 },
     { "type": "color", "id": "compare_color", "label": "Compare-at color", "default": "#8A8A8A" },
     { "type": "range", "id": "compare_font_size", "label": "Compare-at font size (px)", "min": 10, "max": 18, "step": 1, "default": 12 },
-    { "type": "select", "id": "show_on", "label": "Show on", "default": "mobile", "options": [
-      { "value": "mobile", "label": "Mobile only (< 990px)" },
-      { "value": "desktop", "label": "Desktop only (≥ 990px)" },
-      { "value": "both", "label": "Both" },
-      { "value": "below-breakpoint", "label": "Below custom breakpoint" },
-      { "value": "above-breakpoint", "label": "Above custom breakpoint" }
-    ]},
+    {
+      "type": "select",
+      "id": "show_on",
+      "label": "Show on",
+      "default": "mobile",
+      "options": [
+        { "value": "mobile", "label": "Mobile only (< 990px)" },
+        { "value": "desktop", "label": "Desktop only (≥ 990px)" },
+        { "value": "both", "label": "Both" },
+        { "value": "below-breakpoint", "label": "Below custom breakpoint" },
+        { "value": "above-breakpoint", "label": "Above custom breakpoint" }
+      ]
+    },
     { "type": "range", "id": "breakpoint", "label": "Custom breakpoint (px)", "min": 480, "max": 1600, "step": 20, "default": 1000 }
   ],
   "presets": [{ "name": "Sticky ATC - Converzion", "category": "Product" }]
