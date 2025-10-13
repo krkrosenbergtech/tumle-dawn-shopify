@@ -434,10 +434,11 @@ const triggerBundleSync = debounce(async ()=>{
   const items = collectKachingItems(null).filter(Boolean);
 
   // If Kaching hasn't materialized items[] yet, do nothing.
-  if (items.length < 2){ 
-    usingBundleTotal = false; 
-    return; 
-  }
+ const totalQty = items.reduce((s,i)=> s + (Number(i.quantity)||1), 0);
+if (items.length === 0 || totalQty < 2){
+  usingBundleTotal = false;
+  return;
+}
 
   try{
     const totals = await computeItemsTotals(items);
