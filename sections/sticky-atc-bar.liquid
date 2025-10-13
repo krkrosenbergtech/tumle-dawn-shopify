@@ -239,69 +239,147 @@ Sticky Add to Cart (Dawn • Modu style) - Kaching bundle–aware
     return null;
   }
 
-  // Læs valgte bundle-linjer/inputs og byg items[]
-  function collectKachingItems(ctx){
-    const container = ctx?.container || document;
-    const items = [];
 
-    // A) klassisk: hidden inputs items[i][id]/[quantity]
-    const idInputs = container.querySelectorAll('input[name^="items["][name$="[id]"]');
-    idInputs.forEach(inp=>{
-      const m = inp.name.match(/^items\[(\d+)\]\[id\]$/);
-      if(!m) return;
-      const idx = m[1];
-      const qtyEl = container.querySelector(`input[name="items[${idx}][quantity]"]`);
-      const qty = parseInt(qtyEl?.value || '1',10);
-      const id = parseInt(inp.value,10);
-      if(id && qty>0) items.push({id, quantity: qty});
-    });
-    if(items.length) return mergeSameIds(items);
 
-    // B) data-json på container
-    const holder = container.querySelector('[data-kaching-items],[data-kaching-selected-items]');
-    if (holder){
-      try{
-        const raw = holder.getAttribute('data-kaching-items') || holder.getAttribute('data-kaching-selected-items') || '';
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)){
-          parsed.forEach(it=>{
-            const id = parseInt(it.id || it.variant_id,10);
-            const q = parseInt(it.quantity || 1,10);
-            if(id && q>0) items.push({id, quantity:q});
-          });
-          if(items.length) return mergeSameIds(items);
-        }
-      }catch(_e){}
+
+
+
+
+ function collectKachingItems(ctx){
+  const container = ctx?.container || document;
+  const items = [];
+
+  // A) hidden inputs items[i][id]/[quantity]
+  const idInputs = container.querySelectorAll('input[name^="items["][name$="[id]"]');
+  idInputs.forEach(inp=>{
+    const m = inp.name.match(/^items\[(\d+)\]\[id\]$/);
+    if(!m) return;
+    const idx = m[1];
+    const qtyEl = container.querySelector(`input[name="items[${idx}][quantity]"]`);
+    const qty = parseInt(qtyEl?.value || '1',10);
+    const id = parseInt(inp.value,10);
+    if(id && qty>0) items.push({id, quantity: qty});
+  });
+  if(items.length) return mergeSameIds(items);
+
+  // B) data-json på container
+  const holder = container.querySelector('[data-kaching-items],[data-kaching-selected-items]');
+  if (holder){
+    try{
+      const raw = holder.getAttribute('data-kaching-items') || holder.getAttribute('data-kaching-selected-items') || '';
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)){
+        parsed.forEach(it=>{
+          const id = parseInt(it.id || it.variant_id,10);
+          const q = parseInt(it.quantity || 1,10);
+          if(id && q>0) items.push({id, quantity:q});
+        });
+        if(items.length) return mergeSameIds(items);
+      }
+    }catch(_e){}
+  }
+
+  // C) selected radios/checkboxes/selects/chips before hidden inputs exist
+  const selectedNodes = Array.from(container.querySelectorAll(
+    [
+      'input[type="radio"]:checked',
+      'input[type="checkbox"]:checked',
+      'select',
+      '.is-selected',
+      '.selected',
+      '[aria-pressed="true"]',
+      '[aria-checked="true"]'
+    ].join(',')
+  ));
+
+  selectedNodes.forEach(node=>{
+    // direct data-* id
+    const attrId =
+      node.getAttribute?.('data-variant-id') ||
+      node.getAttribute?.('data-variantId') ||
+      node.getAttribute?.('data-variant_id') ||
+      node.getAttribute?.('data-variant') ||
+      node.getAttribute?.('data-product-variant-id') ||
+      node.getAttribute?.('data-id');
+    let id = parseInt(attrId || '', 10);
+
+    // maybe on parent
+    if (!id){
+      const p = node.closest('[data-variant-id],[data-variantId],[data-variant_id],[data-product-variant-id],[data-variant],[data-id]');
+      id = parseInt(
+        p?.getAttribute('data-variant-id') ||
+        p?.getAttribute('data-variantId') ||
+        p?.getAttribute('data-variant_id') ||
+        p?.getAttribute('data-product-variant-id') ||
+        p?.getAttribute('data-variant') ||
+        p?.getAttribute('data-id') || '', 10
+      );
     }
 
-    // C) én <select> pr. #1/#2/#3 (som på dit screenshot)
-    //    Prøv først om option har data-variant-id; ellers match på farven mod produktets varianter (option1)
-    const selects = container.querySelectorAll('select');
-    selects.forEach(sel=>{
-      const opt = sel.options[sel.selectedIndex];
-      if(!opt) return;
-      const dataId = parseInt(opt.dataset.variantId || sel.dataset.variantId || '', 10);
-      if (dataId){
-        items.push({id:dataId, quantity:1});
-        return;
+    // <select> fallback: dataset or match option text to option1
+    if (!id && node.tagName === 'SELECT'){
+      const opt = node.options[node.selectedIndex];
+      const dataId = parseInt(opt?.dataset?.variantId || '', 10);
+      if (dataId) id = dataId;
+      if (!id){
+        const label = (opt?.value || opt?.text || '').trim();
+        const v = product.variants.find(v => (v.options && (v.options[0]||'').trim() === label));
+        if (v) id = parseInt(v.id, 10);
       }
-      const color = (opt.value || opt.text || '').trim();
-      if(!color) return;
-      const v = product.variants.find(v => (v.options && (v.options[0]||'').trim() === color));
-      if (v) items.push({id: parseInt(v.id,10), quantity:1});
-    });
-    if(items.length) return mergeSameIds(items);
+    }
 
-    // D) generiske linjer
-    const lines = container.querySelectorAll('[data-variant-id]');
-    lines.forEach(line=>{
-      const id = parseInt(line.getAttribute('data-variant-id'),10);
-      const q  = parseInt(line.getAttribute('data-quantity') || '1',10);
-      if(id && q>0) items.push({id, quantity:q});
-    });
+    if (!id) return;
 
-    return mergeSameIds(items);
-  }
+    // quantity: attribute, parent, or nearby input
+    const line = node.closest('[data-line],[data-variant-id]') || node;
+    const qtyAttr =
+      line?.getAttribute('data-qty') ||
+      line?.getAttribute('data-quantity') ||
+      node.getAttribute?.('data-qty') ||
+      node.getAttribute?.('data-quantity');
+    let qty = parseInt(qtyAttr || 'NaN', 10);
+    if (!Number.isFinite(qty) || qty <= 0){
+      const qInput = line?.querySelector?.('input[name*="quantity"], input[type="number"][min], [data-qty], [data-quantity]');
+      qty = parseInt(qInput?.value || qInput?.textContent || '1', 10);
+    }
+    if (!Number.isFinite(qty) || qty <= 0) qty = 1;
+
+    items.push({ id, quantity: qty });
+  });
+
+  if (items.length) return mergeSameIds(items);
+
+  // D) generic visible/active lines
+  const lines = container.querySelectorAll('[data-variant-id], [data-variant], [data-variantid], [data-product-variant-id]');
+  lines.forEach(line=>{
+    const isActive = line.matches?.('.is-selected, .selected, [aria-pressed="true"], [data-active="true"]') || true;
+    if (!isActive) return;
+    const id = parseInt(
+      line.getAttribute('data-variant-id') ||
+      line.getAttribute('data-variant') ||
+      line.getAttribute('data-variantid') ||
+      line.getAttribute('data-product-variant-id') || '', 10
+    );
+    if (!id) return;
+    const q  = parseInt(
+      line.getAttribute('data-qty') ||
+      line.getAttribute('data-quantity') ||
+      line.querySelector('input[name*="quantity"], input[type="number"]')?.value || '1'
+    ,10);
+    if(id && q>0) items.push({id, quantity:q});
+  });
+
+  return mergeSameIds(items);
+}
+
+
+
+
+
+
+
+
+
 
   function mergeSameIds(items){
     const map = new Map();
