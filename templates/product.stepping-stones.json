@@ -16,7 +16,7 @@
           "type": "rating_badge",
           "settings": {
             "rating": 5,
-            "label_text": "4.9 (130+ Trustpilot anmeldelser)",
+            "label_text": "4.9 (140+ Trustpilot anmeldelser)",
             "link_url": "https://dk.trustpilot.com/review/tumler.dk",
             "aria_label": "Open reviews (opens in a new tab)"
           }
