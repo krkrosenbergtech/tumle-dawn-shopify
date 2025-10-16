@@ -416,13 +416,12 @@
 <script>
   window.klaviyo = window.klaviyo || [];
   klaviyo.init({
-    account: "Xx97Bb",   // a.k.a. Public API Key, looks like PK_XXXX
+    account: "Xx97Bb",   // Public API key
     platform: "shopify"
   });
 
   klaviyo.enable("backinstock", {
     trigger: {
-      // Text + class for the injected button
       product_page_text: "Notify me when available",
       product_page_class: "button",
       product_page_text_align: "center",
@@ -436,42 +435,38 @@
       button_label: "Giv mig besked",
       subscription_success_label: "Du er med! Vi giver dig besked, når det er tilbage.",
       footer_content: "",
-      close_button_label: "Luk",
+      // close_button_label isn't supported for BIS; using CSS below instead
       additional_styles: `
-  /* ===== Center the BIS modal ===== */
-  #klaviyo-bis-modal{
-    position: fixed !important;
-    top: 50% !important;
-    left: 50% !important;
-    transform: translate(-50%, -50%) !important;
-    margin: 0 !important;
-    max-width: 640px !important;
-    width: 92vw !important;
-  }
+        /* ===== Center the BIS modal ===== */
+        #klaviyo-bis-modal{
+          position: fixed !important;
+          top: 50% !important;
+          left: 50% !important;
+          transform: translate(-50%, -50%) !important;
+          margin: 0 !important;
+          max-width: 640px !important;
+          width: 92vw !important;
+        }
+        #klaviyo-bis-modal #container{ margin:0 !important; }
 
-  /* Make sure the inner container doesn't add offsets */
-  #klaviyo-bis-modal #container{
-    margin: 0 !important;
-  }
+        /* ===== Change ONLY the success link "Close" -> "Luk" ===== */
+        #completed_message a.klaviyo-bis-close{
+          position: relative !important;
+          color: transparent !important;     /* hide original text */
+          text-decoration: none !important;
+          display: inline-block;
+        }
+        #completed_message a.klaviyo-bis-close::after{
+          content: "Luk";
+          color: #337ab7 !important;         /* link-style color */
+          text-decoration: underline;
+          position: absolute;
+          left: 0; top: 0;
+        }
 
-
-
-  .klaviyo_success_message a::after{
-    content: "Luk";
-    color: #337ab7;                      /* link-style color; tweak if needed */
-    text-decoration: underline;
-    position: absolute;
-    inset: 0 auto auto 0;
-  }
-
-  /* Optional: keep the top-right “×” visible and styled */
-  .klaviyo-bis-close{
-    font-size: 24px !important;
-    opacity: 0.7 !important;
-  }
-  .klaviyo-bis-close:hover{ opacity: 1 !important; }
-`,
-
+        /* Keep the top-right × button unchanged */
+        button.klaviyo-bis-close{ color: inherit !important; font-size: inherit !important; }
+      `,
       drop_background_color: "#000",
       background_color: "#fff",
       text_color: "#222",
