@@ -438,20 +438,46 @@
       footer_content: "",
       close_button_label: "Luk",
       additional_styles: `
-        @import url('https://fonts.googleapis.com/css?family=Helvetica+Neue');
-        .klaviyo-form { 
-          display: flex !important;
-          justify-content: center !important; 
-          align-items: center !important;
-        }
-        .klaviyo_modal .klaviyo_modal_content {
-          margin: 0 auto !important;
-          left: 50% !important;
-          top: 50% !important;
-          transform: translate(-50%, -50%) !important;
-          position: fixed !important;
-        }
-      `,
+  /* ===== Center the BIS modal ===== */
+  #klaviyo-bis-modal{
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    margin: 0 !important;
+    max-width: 640px !important;
+    width: 92vw !important;
+  }
+
+  /* Make sure the inner container doesn't add offsets */
+  #klaviyo-bis-modal #container{
+    margin: 0 !important;
+  }
+
+  /* ===== Change success "Close" text to Danish ("Luk") =====
+     We can’t edit text inside the iframe with your theme JS,
+     so we hide the original and render our own via ::after. */
+  .klaviyo_success_message a{
+    position: relative !important;
+    color: transparent !important;      /* hide original word "Close" */
+    text-decoration: none !important;
+  }
+  .klaviyo_success_message a::after{
+    content: "Luk";
+    color: #337ab7;                      /* link-style color; tweak if needed */
+    text-decoration: underline;
+    position: absolute;
+    inset: 0 auto auto 0;
+  }
+
+  /* Optional: keep the top-right “×” visible and styled */
+  .klaviyo-bis-close{
+    font-size: 24px !important;
+    opacity: 0.7 !important;
+  }
+  .klaviyo-bis-close:hover{ opacity: 1 !important; }
+`,
+
       drop_background_color: "#000",
       background_color: "#fff",
       text_color: "#222",
