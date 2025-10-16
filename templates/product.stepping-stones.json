@@ -64,6 +64,12 @@
             "show_gift_card_recipient": false
           }
         },
+        "custom_liquid_PwrTTT": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<a href=\"#\" class=\"klaviyo-bis-trigger\">Giv mig besked</a>"
+          }
+        },
         "feature_iGgCir": {
           "type": "feature",
           "disabled": true,
@@ -149,6 +155,7 @@
         "feature_wE774N",
         "variant_picker_BUnMCk",
         "buy_buttons",
+        "custom_liquid_PwrTTT",
         "feature_iGgCir",
         "feature_UHqzWj",
         "feature_Vr9y4j",
