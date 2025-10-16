@@ -436,7 +436,22 @@
       button_label: "Giv mig besked",
       subscription_success_label: "Du er med! Vi giver dig besked, når det er tilbage.",
       footer_content: "",
-      additional_styles: "@import url('https://fonts.googleapis.com/css?family=Helvetica+Neue');",
+      close_button_label: "Luk",
+      additional_styles: `
+        @import url('https://fonts.googleapis.com/css?family=Helvetica+Neue');
+        .klaviyo-form { 
+          display: flex !important;
+          justify-content: center !important; 
+          align-items: center !important;
+        }
+        .klaviyo_modal .klaviyo_modal_content {
+          margin: 0 auto !important;
+          left: 50% !important;
+          top: 50% !important;
+          transform: translate(-50%, -50%) !important;
+          position: fixed !important;
+        }
+      `,
       drop_background_color: "#000",
       background_color: "#fff",
       text_color: "#222",
