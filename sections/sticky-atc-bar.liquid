@@ -133,6 +133,77 @@
     </script>
   </section>
 
+
+
+
+
+
+<script>
+(function(){
+  var slot = document.getElementById('bis-slot');
+  var jsonEl = document.querySelector('[data-product-json]');
+  if (!slot || !jsonEl) return;
+
+  var product = JSON.parse(jsonEl.textContent || '{}');
+  var byId = {};
+  (product.variants || []).forEach(function(v){ byId[v.id] = v; });
+
+  function currentVariantId(){
+    var idInput = document.querySelector('form[action*="/cart/add"] [name="id"]');
+    return idInput ? Number(idInput.value) : null;
+  }
+
+  function renderBIS(variant){
+    if (variant && variant.available === false){
+      slot.innerHTML = '<a href="#" class="klaviyo-bis-trigger">Giv mig besked</a>';
+    } else {
+      slot.innerHTML = '';
+    }
+  }
+
+  function updateFromId(id){
+    if (!id) return;
+    var v = byId[id];
+    renderBIS(v);
+  }
+
+  // Initial check
+  updateFromId(currentVariantId());
+
+  // Listen for common variant change events
+  document.addEventListener('variant:change', function(e){
+    var v = e.detail && e.detail.variant;
+    if (v) renderBIS(v);
+    else updateFromId(currentVariantId());
+  });
+
+  document.addEventListener('product:variant:changed', function(e){
+    var v = e.detail && (e.detail.variant || e.detail.selectedVariant);
+    if (v) renderBIS(v);
+    else updateFromId(currentVariantId());
+  });
+
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if (t && t.name === 'id') updateFromId(Number(t.value));
+  });
+
+  window.addEventListener('popstate', function(){ updateFromId(currentVariantId()); });
+})();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
   <style>
     .tum-sticky-atc{
       position: fixed; left:0; right:0; bottom:-140px;
