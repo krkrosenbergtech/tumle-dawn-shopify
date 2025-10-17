@@ -104,24 +104,29 @@
         </div>
       </div>
 
-      <!-- Right: CTA -->
-      <div class="tum-sticky-atc__right">
+ <!-- Right: CTA -->
+<div class="tum-sticky-atc__right">
+  <div class="cta-stack">
+    <button
+      type="button"
+      class="tum-sticky-atc__button"
+      data-sticky-atc
+      data-label-add="{{ add_label | escape }}"
+      data-label-sold="{{ sold_label | escape }}"
+    >
+      {{ add_label }}
+    </button>
 
-
-<div class="cta-stack">
-  <button
-    type="button"
-    class="tum-sticky-atc__button"
-    data-sticky-atc
-    data-label-add="{{ add_label | escape }}"
-    data-label-sold="{{ sold_label | escape }}"
-  >
-    {{ add_label }}
-  </button>
-
-  <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a>
-</div>
+    {%- assign pv = product.selected_or_first_available_variant -%}
+    <div id="bis-slot">
+      {%- if pv and pv.available == false -%}
+        <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a>
+      {%- endif -%}
     </div>
+  </div>
+</div>
+
+
 
     <script type="application/json" data-product-json>
       {{ product | json }}
