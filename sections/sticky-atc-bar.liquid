@@ -192,9 +192,15 @@
       font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
     }
     .tum-sticky-atc__compare{
-      font-size:var(--compare-font, 12px); color:var(--compare-color, #8a8a8a);
-      text-decoration:line-through; opacity:.6;
-    }
+  display:block;                           /* own line */
+  font-size:var(--compare-font, 12px);
+  color:var(--compare-color, #8a8a8a);
+  text-decoration:line-through;
+  opacity:.6;
+  margin-top:2px;
+}
+
+
     .is-hidden{ display:none; }
 
     .tum-sticky-atc__swatches{ display:flex; gap:10px; align-items:center; overflow:auto; }
