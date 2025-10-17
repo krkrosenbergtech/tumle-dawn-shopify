@@ -1,0 +1,22 @@
+<div class="product-bis-wrapper" id="product-bis">
+  {% assign pv = product.selected_or_first_available_variant %}
+  {% if pv and pv.available == false %}
+    <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a>
+  {% endif %}
+</div>
+
+
+<style>
+
+
+    #product-bis{
+  display:flex; justify-content:center; align-items:center;
+  margin-top:8px; min-height:26px;
+}
+#product-bis .klaviyo-bis-trigger{
+  font-size:10px; background:#A57CA5; color:#fff;
+  padding:2px 12px; border-radius:400px; text-decoration:none; display:inline-block;
+}
+
+
+    </style>
