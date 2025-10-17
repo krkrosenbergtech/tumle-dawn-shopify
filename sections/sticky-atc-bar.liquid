@@ -270,29 +270,38 @@
 
 
 
+/* MOBILE FIXES */
 @media (max-width: 900px){
-  /* Grid items sit at the top edge of the bar */
-  .tum-sticky-atc .container{ 
-    align-items: flex-start; 
+
+  /* Pin both grid items to the top edge of the sticky bar */
+  .tum-sticky-atc .container{
+    align-items: flex-start;
   }
 
-  /* Left block = thumb + stacked price -> stay on the same row, centered vertically to each other */
+  /* LEFT: put thumbnail and pricing on the same TOP line */
   .tum-sticky-atc__left{
-    align-items: center;   /* keeps thumb and the 499 kr baseline aligned on one line */
+    display:flex;
+    align-items: flex-start;   /* was center */
     gap: 10px;
   }
 
-  /* Make the CTA column stretch so the Klaviyo link always fits inside the bar */
-  .tum-sticky-atc__right{
-    width: 100%;
-    align-items: flex-end;
+  /* Force the THUMB itself to stick to the top, even if siblings change height */
+  .tum-sticky-atc__thumb{
+    align-self: flex-start;    /* key line */
+    /* optional tiny nudge if needed visually */
+    /* transform: translateY(-1px); */
   }
 
-  /* Full width on mobile (you already had max-width:100%, keep it and ensure it stretches) */
-  .tum-sticky-atc__right .cta-stack{
-    align-self: stretch;
+  /* Price stays stacked (current on first line, compare below) */
+  .tum-sticky-atc__pricing{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1.1;
   }
 }
+
 
 
 
