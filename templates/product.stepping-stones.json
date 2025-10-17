@@ -67,7 +67,7 @@
         "custom_liquid_PwrTTT": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"product-bis-wrapper\"> <a href=\"#\" class=\"klaviyo-bis-trigger\">Giv mig besked</a> </div> <style> .product-bis-wrapper { display: flex; justify-content: center; align-items: center; margin-top: -24px; } .klaviyo-bis-trigger { font-size: 10px; background-color: #A57CA5; padding: 2px 12px; display: inline-block; text-align: center; border-radius: 400px; color: #fff; text-decoration: none; } </style>"
+            "custom_liquid": "{% render 'bis-slot' %}"
           }
         },
         "feature_iGgCir": {
