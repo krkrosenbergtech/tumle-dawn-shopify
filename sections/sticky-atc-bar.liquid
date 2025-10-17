@@ -170,8 +170,23 @@
     .tum-sticky-atc__thumb--placeholder{ width:100%; height:100%; border-radius:inherit; background:#ececec; }
 
     /* Price + suffix tightly grouped */
-    .tum-sticky-atc__pricing{ display:flex; align-items:baseline; gap:6px; }
-    .tum-sticky-atc__amount-wrap{ display:inline-flex; align-items:baseline; gap:2px; }
+    /* Price on first line, compare underneath (Modu style) */
+.tum-sticky-atc__pricing{
+  display:flex;
+  flex-direction:column;      /* stack */
+  align-items:flex-start;
+  gap:2px;
+  line-height:1.1;
+}
+.tum-sticky-atc__amount-wrap{
+  display:inline-flex;
+  align-items:baseline;
+  gap:4px;
+}
+
+   
+   
+   
     .tum-sticky-atc__amount,
     .tum-sticky-atc__suffix{
       font-weight:800; font-size:var(--price-font, 18px); color:var(--price-color, #222);
