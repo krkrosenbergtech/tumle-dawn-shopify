@@ -147,34 +147,26 @@
   {% endif %}
 </div>
 
+
 <script>
 (function(){
-  // Match theme.liquid locale rules exactly
   const host = location.hostname.toLowerCase();
-  const path = location.pathname.toLowerCase().replace(/\/+$/, "");
+  const path = location.pathname.toLowerCase().replace(/\/+$/,"");
   const firstSeg = path.split("/")[1] || "";
   let LOCALE = "EN";
-  if (host.endsWith("tumler.se")) {
-    LOCALE = "SE";
-  } else if (host.endsWith("tumler.dk")) {
-    LOCALE = firstSeg === "en" ? "EN" : "DA";
-  } else {
-    LOCALE = "EN";
-  }
+  if (host.endsWith("tumler.se")) LOCALE = "SE";
+  else if (host.endsWith("tumler.dk")) LOCALE = firstSeg === "en" ? "EN" : "DA";
   const LABEL = LOCALE === "DA" ? "Giv mig besked" : (LOCALE === "SE" ? "Meddela mig" : "Notify me when available");
 
-  // ⬇️ CHANGED: target the sticky container so your theme CSS applies
+  // ⬇️ UPDATED: target BOTH possible containers
   function getSlots(){
-    return Array.from(document.querySelectorAll('#bis-slot'));
+    return Array.from(document.querySelectorAll('#product-bis-inline, #bis-slot'));
   }
 
-  // Product JSON from theme
   var jsonEl = document.querySelector('[data-product-json]');
   if (!jsonEl) return;
-
   var product = {};
   try { product = JSON.parse(jsonEl.textContent || '{}'); } catch(e){ product = {}; }
-
   var byId = {};
   (product.variants || []).forEach(function(v){ byId[v.id] = v; });
 
@@ -190,33 +182,13 @@
     getSlots().forEach(function(s){ if (s) s.innerHTML = html; });
   }
 
-  function updateFromId(id){
-    if (!id) return;
-    var v = byId[id];
-    if (v) renderAll(v);
-  }
-
+  function updateFromId(id){ if (!id) return; var v = byId[id]; if (v) renderAll(v); }
   function update(){ updateFromId(currentVariantId()); }
 
-  if (document.readyState === 'loading'){
-    document.addEventListener('DOMContentLoaded', update);
-  } else {
-    update();
-  }
-
-  document.addEventListener('variant:change', function(e){
-    var v = e.detail && e.detail.variant;
-    (v && 'available' in v) ? renderAll(v) : update();
-  });
-
-  document.addEventListener('product:variant:changed', function(e){
-    var v = e.detail && (e.detail.variant || e.detail.selectedVariant);
-    (v && 'available' in v) ? renderAll(v) : update();
-  });
-
-  document.addEventListener('change', function(e){
-    if (e.target && e.target.name === 'id') update();
-  });
+  if (document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', update); } else { update(); }
+  document.addEventListener('variant:change', function(e){ var v = e.detail && e.detail.variant; (v && 'available' in v) ? renderAll(v) : update(); });
+  document.addEventListener('product:variant:changed', function(e){ var v = e.detail && (e.detail.variant || e.detail.selectedVariant); (v && 'available' in v) ? renderAll(v) : update(); });
+  document.addEventListener('change', function(e){ if (e.target && e.target.name === 'id') update(); });
   window.addEventListener('popstate', update);
 })();
 </script>
