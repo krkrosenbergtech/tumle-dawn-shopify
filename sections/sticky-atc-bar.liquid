@@ -567,6 +567,7 @@ height: auto !important;
     const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
     const stickyBtn=root.querySelector('[data-sticky-atc]');
     const idField = mainForm.querySelector('input[name="id"]');
+    if (idField) idField.value = variant.id;
 
     const suffix=root.dataset.suffix||'';
     const country=root.dataset.country||'';
