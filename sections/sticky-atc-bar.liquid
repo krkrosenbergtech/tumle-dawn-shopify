@@ -552,10 +552,7 @@ height: auto !important;
     if(!root) return;
 
 
-    const mainForm =
-   document.querySelector('product-form form[action*="/cart/add"]') ||
-   document.querySelector('#product-form-{{ product.id }} form') || // if you expose this id
-   document.querySelector('form[action*="/cart/add"]:not([data-bundle-form])');
+    const mainForm = document.querySelector('product-form form') || document.querySelector('form[action="/cart/add"]');
 
 
 
