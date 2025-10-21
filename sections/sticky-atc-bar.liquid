@@ -118,35 +118,22 @@
     </button>
 
 
-    
- {%- assign pv = product.selected_or_first_available_variant -%}
-{%- assign host = request.host | downcase -%}
-{%- assign path = request.path | downcase -%}
-{%- assign segs = path | split: '/' -%}
-{%- assign first_seg = segs[1] | default: '' -%}
 
-{%- assign LOCALE = 'EN' -%}
-{%- if host contains 'tumler.se' -%}
-  {%- assign LOCALE = 'SE' -%}
-{%- elsif host contains 'tumler.dk' -%}
-  {%- if first_seg == 'en' -%}
-    {%- assign LOCALE = 'EN' -%}
-  {%- else -%}
-    {%- assign LOCALE = 'DA' -%}
-  {%- endif -%}
-{%- endif -%}
+ {%- assign pv = product.selected_or_first_available_variant -%}
+{%- assign iso = localization.country.iso_code | upcase -%}
 
 <div id="bis-slot">
   {%- if pv and pv.available == false -%}
     <a href="#" class="klaviyo-bis-trigger">
-      {%- case LOCALE -%}
-        {%- when 'DA' -%}Giv mig besked
+      {%- case iso -%}
+        {%- when 'DK' -%}Giv mig besked
         {%- when 'SE' -%}Meddela mig
         {%- else -%}Notify me
       {%- endcase -%}
     </a>
   {%- endif -%}
 </div>
+
 
 
 
