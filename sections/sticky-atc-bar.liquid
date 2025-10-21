@@ -154,6 +154,46 @@
 
   </div>
 </div>
+<script>
+(function(){
+  const host = location.hostname.toLowerCase();
+  const path = location.pathname.toLowerCase().replace(/\/+$/, "");
+  const firstSeg = path.split("/")[1] || "";
+  let LOCALE = "EN";
+  if (host.endsWith("tumler.se")) LOCALE = "SE";
+  else if (host.endsWith("tumler.dk")) LOCALE = (firstSeg === "en" ? "EN" : "DA");
+  const LABEL = LOCALE === "DA" ? "Giv mig besked" : (LOCALE === "SE" ? "Meddela mig" : "Notify me when available");
+
+  function applyTo(el){
+    if (!el) return;
+    const a = el.querySelector('.klaviyo-bis-trigger');
+    if (a) a.textContent = LABEL;
+  }
+
+  // apply to both containers if present
+  applyTo(document.getElementById('product-bis-inline'));
+  applyTo(document.getElementById('bis-slot'));
+
+  // 🔎 Watch for the sticky slot being injected or re-rendered
+  if ('MutationObserver' in window){
+    const mo = new MutationObserver(() => {
+      applyTo(document.getElementById('bis-slot'));
+      applyTo(document.getElementById('product-bis-inline'));
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+
+  // also re-apply on variant changes (your existing events still fine)
+  document.addEventListener('variant:change', () => {
+    applyTo(document.getElementById('bis-slot'));
+    applyTo(document.getElementById('product-bis-inline'));
+  });
+  document.addEventListener('product:variant:changed', () => {
+    applyTo(document.getElementById('bis-slot'));
+    applyTo(document.getElementById('product-bis-inline'));
+  });
+})();
+</script>
 
 
 
