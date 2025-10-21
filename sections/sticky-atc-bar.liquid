@@ -413,9 +413,10 @@
     .cta-stack{
   text-align:center;           /* centers the link */
 
---cta-max: 360px;             /* adjust this to the width you want (e.g., 680px) */
-width: var(--cta-max);        /* ← lock the lane width so grid 'auto' doesn't shrink */
-max-width: none;              /* not needed anymore */
+--cta-max: 360px;
+width: 100%;
+max-width: var(--cta-max);
+margin: 0 auto;
 margin: 0;      
 
 
