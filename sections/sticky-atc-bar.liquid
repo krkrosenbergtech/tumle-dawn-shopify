@@ -119,37 +119,32 @@
 
 
 
-{%- assign pv = product.selected_or_first_available_variant -%}
+<div id="product-bis-inline" class="product-bis-wrapper">
+  {% assign pv = product.selected_or_first_available_variant %}
+  {% assign host = request.host | downcase %}
+  {% assign segs = request.path | downcase | split: '/' %}
+  {% assign first_seg = segs[1] | default: '' %}
 
-{%- comment %} Detect language (locale first, then URL/domain fallback) {% endcomment -%}
-{%- assign lang = request.locale.iso_code | downcase -%}
-{%- if lang != 'da' and lang != 'en' and lang != 'sv' -%}
-  {%- assign host = request.host | downcase -%}
-  {%- assign segs = request.path | downcase | split: '/' -%}
-  {%- assign first_seg = segs[1] | default: '' -%}
-  {%- if host contains 'tumler.se' -%}
-    {%- assign lang = 'sv' -%}
-  {%- elsif host contains 'tumler.dk' and first_seg == 'en' -%}
-    {%- assign lang = 'en' -%}
-  {%- else -%}
-    {%- assign lang = 'da' -%}
-  {%- endif -%}
-{%- endif -%}
+  {% assign LOCALE = 'EN' %}
+  {% if host contains 'tumler.se' %}
+    {% assign LOCALE = 'SE' %}
+  {% elsif host contains 'tumler.dk' %}
+    {% if first_seg == 'en' %}
+      {% assign LOCALE = 'EN' %}
+    {% else %}
+      {% assign LOCALE = 'DA' %}
+    {% endif %}
+  {% endif %}
 
-{%- case lang -%}
-  {%- when 'da' -%}{%- assign bis_label = 'Giv mig besked' -%}
-  {%- when 'sv' -%}{%- assign bis_label = 'Meddela mig' -%}
-  {%- else -%}{%- assign bis_label = 'Notify me when available' -%}
-{%- endcase -%}
-
-<div id="bis-slot">
-  {%- if pv and pv.available == false -%}
-    {%- comment %}
-      Add classes that your theme likely styles already ("button").
-      Keep "klaviyo-bis-trigger" for Klaviyo to hook.
-    {% endcomment -%}
-    <a href="#" class="klaviyo-bis-trigger button bis-btn">{{ bis_label }}</a>
-  {%- endif -%}
+  {% if pv and pv.available == false %}
+    <a href="#" class="klaviyo-bis-trigger">
+      {% case LOCALE %}
+        {% when 'DA' %}Giv mig besked
+        {% when 'SE' %}Meddela mig
+        {% else %}Notify me when available
+      {% endcase %}
+    </a>
+  {% endif %}
 </div>
 
 <style>
@@ -245,6 +240,8 @@
   window.addEventListener('popstate', update);
 })();
 </script>
+
+
 
 
   </div>
