@@ -290,13 +290,13 @@
 
 
 /* Hide empty BIS containers so they don’t affect layout */
-#product-bis-inline:not(:has(.klaviyo-bis-trigger)),
+.product-bis-wrapper1:not(:has(.klaviyo-bis-trigger)),
 #bis-slot:not(:has(.klaviyo-bis-trigger)){
   display: none !important;
 }
 
 /* When they DO have the link, show + center */
-#product-bis-inline:has(.klaviyo-bis-trigger),
+.product-bis-wrapper1:has(.klaviyo-bis-trigger),
 #bis-slot:has(.klaviyo-bis-trigger){
   display: flex;
   justify-content: center;
