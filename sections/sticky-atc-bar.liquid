@@ -561,7 +561,7 @@ height: auto !important;
     const suffixEl=root.querySelector('[data-suffix]');
     const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
     const stickyBtn=root.querySelector('[data-sticky-atc]');
-    const idField=mainForm.querySelector('input[name="id"]');
+    const idField = mainForm.querySelector('input[name="id"]:not([name^="items"])');
 
     const suffix=root.dataset.suffix||'';
     const country=root.dataset.country||'';
