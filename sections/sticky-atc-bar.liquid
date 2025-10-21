@@ -119,8 +119,11 @@
 
 
 
- {% comment %} {%- assign pv = product.selected_or_first_available_variant -%} <div id="bis-slot"> {%- if pv and pv.available == false -%} <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a> {%- endif -%} </div> {% endcomment %}
-
+{%- assign pv = product.selected_or_first_available_variant -%} 
+<div id="bis-slot"> {%- if pv and pv.available == false -%} 
+  <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a> 
+{%- endif -%} 
+</div> 
 
 
 
