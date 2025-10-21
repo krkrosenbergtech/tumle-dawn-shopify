@@ -454,11 +454,10 @@ margin: 0;
   .klaviyo-bis-trigger{ margin-left:0; margin-right:0; }
 }
 @media (max-width: 991px){
-  .cta-stack{ 
-
-  --cta-max: 10px;             /* adjust this to the width you want (e.g., 680px) */
-width: var(--cta-max);        /* ← lock the lane width so grid 'auto' doesn't shrink */
-max-width: none;              /* not needed anymore */
+  .tum-sticky-atc__right .cta-stack{
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0;                 /* you keep flex-end on the column */
   }
 }
 
