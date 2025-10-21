@@ -567,6 +567,7 @@ height: auto !important;
     const thumbImg=root.querySelector('.tum-sticky-atc__thumb img');
     const stickyBtn=root.querySelector('[data-sticky-atc]');
     const idField = mainForm.querySelector('input[name="id"]');
+           if (idField) idField.value = variant.id;
    
 
     const suffix=root.dataset.suffix||'';
@@ -637,7 +638,7 @@ height: auto !important;
         thumbImg.src=variant.featured_image.src+'&width=220';
         thumbImg.alt=variant.featured_image.alt||'';
       }
-       if (idField) idField.value = variant.id;
+
      
 
 // NEW: dynamic button text
