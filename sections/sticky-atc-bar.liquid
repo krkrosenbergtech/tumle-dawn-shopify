@@ -121,20 +121,23 @@
 
 <div id="product-bis-inline" class="product-bis-wrapper1">
   {% assign pv = product.selected_or_first_available_variant %}
-  {% assign host = request.host | downcase %}
-  {% assign segs = request.path | downcase | split: '/' %}
-  {% assign first_seg = segs[1] | default: '' %}
+{% assign host = request.host | downcase %}
+{% assign segs = request.path | downcase | split: '/' %}
+{% assign first_seg = segs[1] | default: '' %}
 
+{% assign LOCALE = 'EN' %}
+{% if host contains 'tumler.se' %}
+  {% assign LOCALE = 'SE' %}
+{% elsif host contains 'tumler.eu' %}
   {% assign LOCALE = 'EN' %}
-  {% if host contains 'tumler.se' %}
-    {% assign LOCALE = 'SE' %}
-  {% elsif host contains 'tumler.dk' %}
-    {% if first_seg == 'en' %}
-      {% assign LOCALE = 'EN' %}
-    {% else %}
-      {% assign LOCALE = 'DA' %}
-    {% endif %}
+{% elsif host contains 'tumler.dk' %}
+  {% if first_seg == 'en' %}
+    {% assign LOCALE = 'EN' %}
+  {% else %}
+    {% assign LOCALE = 'DA' %}
   {% endif %}
+{% endif %}
+
 
   {% if pv and pv.available == false %}
     <a href="#" class="klaviyo-bis-trigger">
