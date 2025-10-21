@@ -459,8 +459,10 @@ margin: 0;
 }
 @media (max-width: 991px){
   .cta-stack{ 
-     max-width: 100% !important;
-     width: 100% !important;
+
+    --cta-min: 100%;
+     width: var(--cta-min); 
+     max-width: var(--cta-min);
   }
 }
 
