@@ -119,7 +119,7 @@
 
 
 
-<div id="bis-slot" class="product-bis-wrapper1">
+<div id="product-bis-inline" class="product-bis-wrapper">
   {% assign pv = product.selected_or_first_available_variant %}
   {% assign host = request.host | downcase %}
   {% assign segs = request.path | downcase | split: '/' %}
@@ -147,18 +147,25 @@
   {% endif %}
 </div>
 
-
-
-
-
-
-  </div>
-</div>
-
-
-
-
-
+<style>
+.product-bis-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:-24px;
+  min-height:26px;
+}
+.klaviyo-bis-trigger{
+  font-size:10px;
+  background-color:#A57CA5;
+  padding:2px 12px;
+  display:inline-block;
+  text-align:center;
+  border-radius:400px;
+  color:#fff;
+  text-decoration:none;
+}
+</style>
 
 <script>
 (function(){
@@ -204,6 +211,21 @@
   window.addEventListener('popstate', update);
 })();
 </script>
+
+
+
+
+
+
+  </div>
+</div>
+
+
+
+
+
+
+
 
     <script type="application/json" data-product-json>
       {{ product | json }}
