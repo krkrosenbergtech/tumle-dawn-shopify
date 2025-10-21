@@ -550,7 +550,15 @@ height: auto !important;
   (function(){
     const root=document.getElementById('tum-sticky-atc-{{ section.id }}');
     if(!root) return;
-    const mainForm=document.querySelector('product-form form')||document.querySelector('form[action="/cart/add"]');
+
+
+    const mainForm =
+   document.querySelector('product-form form[action*="/cart/add"]') ||
+   document.querySelector('#product-form-{{ product.id }} form') || // if you expose this id
+   document.querySelector('form[action*="/cart/add"]:not([data-bundle-form])');
+
+
+
     if(!mainForm) return;
     const productJsonEl=root.querySelector('[data-product-json]');
     const product=productJsonEl?JSON.parse(productJsonEl.textContent):null;
