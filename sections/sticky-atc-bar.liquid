@@ -456,9 +456,9 @@ margin: 0;
 @media (max-width: 991px){
   .cta-stack{ 
 
-    --cta-min: 100px;
-     width: var(--cta-min); 
-     max-width: var(--cta-min);
+  --cta-max: 10px;             /* adjust this to the width you want (e.g., 680px) */
+width: var(--cta-max);        /* ← lock the lane width so grid 'auto' doesn't shrink */
+max-width: none;              /* not needed anymore */
   }
 }
 
