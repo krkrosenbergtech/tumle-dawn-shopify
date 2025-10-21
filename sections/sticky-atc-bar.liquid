@@ -119,20 +119,7 @@
 
 
 
- {%- assign pv = product.selected_or_first_available_variant -%}
-{%- assign iso = localization.country.iso_code | upcase -%}
-
-<div id="bis-slot">
-  {%- if pv and pv.available == false -%}
-    <a href="#" class="klaviyo-bis-trigger">
-      {%- case iso -%}
-        {%- when 'DK' -%}Giv mig besked
-        {%- when 'SE' -%}Meddela mig
-        {%- else -%}Notify me
-      {%- endcase -%}
-    </a>
-  {%- endif -%}
-</div>
+ {% comment %} {%- assign pv = product.selected_or_first_available_variant -%} <div id="bis-slot"> {%- if pv and pv.available == false -%} <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a> {%- endif -%} </div> {% endcomment %}
 
 
 
