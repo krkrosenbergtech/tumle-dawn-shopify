@@ -119,36 +119,127 @@
 
 
 
-{%- assign pv = product.selected_or_first_available_variant -%}
+<div id="product-bis-inline" class="product-bis-wrapper">
+  {% assign pv = product.selected_or_first_available_variant %}
+  {% assign host = request.host | downcase %}
+  {% assign segs = request.path | downcase | split: '/' %}
+  {% assign first_seg = segs[1] | default: '' %}
 
-{%- comment %} Resolve locale: prefer Shopify locale, then fall back to URL/domain {% endcomment -%}
-{%- assign lang = request.locale.iso_code | downcase -%}
-{%- if lang != 'da' and lang != 'en' and lang != 'sv' -%}
-  {%- assign host = request.host | downcase -%}
-  {%- assign segs = request.path | downcase | split: '/' -%}
-  {%- assign first_seg = segs[1] | default: '' -%}
-  {%- if host contains 'tumler.se' -%}
-    {%- assign lang = 'sv' -%}
-  {%- elsif host contains 'tumler.dk' and first_seg == 'en' -%}
-    {%- assign lang = 'en' -%}
-  {%- else -%}
-    {%- assign lang = 'da' -%}
-  {%- endif -%}
-{%- endif -%}
+  {% assign LOCALE = 'EN' %}
+  {% if host contains 'tumler.se' %}
+    {% assign LOCALE = 'SE' %}
+  {% elsif host contains 'tumler.dk' %}
+    {% if first_seg == 'en' %}
+      {% assign LOCALE = 'EN' %}
+    {% else %}
+      {% assign LOCALE = 'DA' %}
+    {% endif %}
+  {% endif %}
 
-{%- comment %} Map label per language {% endcomment -%}
-{%- case lang -%}
-  {%- when 'da' -%}{%- assign bis_label = 'Giv mig besked' -%}
-  {%- when 'sv' -%}{%- assign bis_label = 'Meddela mig' -%}
-  {%- else -%}{%- assign bis_label = 'Notify me when available' -%}
-{%- endcase -%}
-
-<div id="bis-slot">
-  {%- if pv and pv.available == false -%}
-    <a href="#" class="klaviyo-bis-trigger">{{ bis_label }}</a>
-  {%- endif -%}
+  {% if pv and pv.available == false %}
+    <a href="#" class="klaviyo-bis-trigger">
+      {% case LOCALE %}
+        {% when 'DA' %}Giv mig besked
+        {% when 'SE' %}Meddela mig
+        {% else %}Notify me when available
+      {% endcase %}
+    </a>
+  {% endif %}
 </div>
 
+<style>
+.product-bis-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:-24px;
+  min-height:26px;
+}
+.klaviyo-bis-trigger{
+  font-size:10px;
+  background-color:#A57CA5;
+  padding:2px 12px;
+  display:inline-block;
+  text-align:center;
+  border-radius:400px;
+  color:#fff;
+  text-decoration:none;
+}
+</style>
+
+<script>
+(function(){
+  // Match theme.liquid locale rules exactly
+  const host = location.hostname.toLowerCase();
+  const path = location.pathname.toLowerCase().replace(/\/+$/, "");
+  const firstSeg = path.split("/")[1] || "";
+  let LOCALE = "EN";
+  if (host.endsWith("tumler.se")) {
+    LOCALE = "SE";
+  } else if (host.endsWith("tumler.dk")) {
+    LOCALE = firstSeg === "en" ? "EN" : "DA";
+  } else {
+    LOCALE = "EN";
+  }
+  const LABEL = LOCALE === "DA" ? "Giv mig besked" : (LOCALE === "SE" ? "Meddela mig" : "Notify me when available");
+
+  // Only update THIS inline slot to avoid interfering with other BIS buttons
+  function getSlots(){
+    return Array.from(document.querySelectorAll('#product-bis-inline'));
+  }
+
+  // Product JSON from theme
+  var jsonEl = document.querySelector('[data-product-json]');
+  if (!jsonEl) return;
+
+  var product = {};
+  try { product = JSON.parse(jsonEl.textContent || '{}'); } catch(e){ product = {}; }
+
+  var byId = {};
+  (product.variants || []).forEach(function(v){ byId[v.id] = v; });
+
+  function currentVariantId(){
+    var idInput = document.querySelector('form[action*="/cart/add"] [name="id"]');
+    return idInput ? Number(idInput.value) : null;
+    }
+
+  function renderAll(variant){
+    var html = (variant && variant.available === false)
+      ? '<a href="#" class="klaviyo-bis-trigger">' + LABEL + '</a>'
+      : '';
+    getSlots().forEach(function(s){ if (s) s.innerHTML = html; });
+  }
+
+  function updateFromId(id){
+    if (!id) return;
+    var v = byId[id];
+    if (v) renderAll(v);
+  }
+
+  function update(){ updateFromId(currentVariantId()); }
+
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', update);
+  } else {
+    update();
+  }
+
+  document.addEventListener('variant:change', function(e){
+    var v = e.detail && e.detail.variant;
+    (v && 'available' in v) ? renderAll(v) : update();
+  });
+
+  document.addEventListener('product:variant:changed', function(e){
+    var v = e.detail && (e.detail.variant || e.detail.selectedVariant);
+    (v && 'available' in v) ? renderAll(v) : update();
+  });
+
+  document.addEventListener('change', function(e){
+    if (e.target && e.target.name === 'id') update();
+  });
+  window.addEventListener('popstate', update);
+})();
+</script>
 
 
   </div>
