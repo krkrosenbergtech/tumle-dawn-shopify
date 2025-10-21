@@ -117,12 +117,39 @@
       {{ add_label }}
     </button>
 
-    {%- assign pv = product.selected_or_first_available_variant -%}
-    <div id="bis-slot">
-      {%- if pv and pv.available == false -%}
-        <a href="#" class="klaviyo-bis-trigger">Giv mig besked</a>
-      {%- endif -%}
-    </div>
+
+    
+ {%- assign pv = product.selected_or_first_available_variant -%}
+{%- assign host = request.host | downcase -%}
+{%- assign path = request.path | downcase -%}
+{%- assign segs = path | split: '/' -%}
+{%- assign first_seg = segs[1] | default: '' -%}
+
+{%- assign LOCALE = 'EN' -%}
+{%- if host contains 'tumler.se' -%}
+  {%- assign LOCALE = 'SE' -%}
+{%- elsif host contains 'tumler.dk' -%}
+  {%- if first_seg == 'en' -%}
+    {%- assign LOCALE = 'EN' -%}
+  {%- else -%}
+    {%- assign LOCALE = 'DA' -%}
+  {%- endif -%}
+{%- endif -%}
+
+<div id="bis-slot">
+  {%- if pv and pv.available == false -%}
+    <a href="#" class="klaviyo-bis-trigger">
+      {%- case LOCALE -%}
+        {%- when 'DA' -%}Giv mig besked
+        {%- when 'SE' -%}Meddela mig
+        {%- else -%}Notify me
+      {%- endcase -%}
+    </a>
+  {%- endif -%}
+</div>
+
+
+
   </div>
 </div>
 
