@@ -154,33 +154,7 @@
 
 
 
-<script>
-// Ensure #bis-slot label matches the theme.liquid URL rules at runtime
-(function(){
-  function computeLabel(){
-    const host = location.hostname.toLowerCase();
-    const firstSeg = (location.pathname.toLowerCase().replace(/\/+$/,'').split('/')[1] || '');
-    if (host.endsWith('tumler.se')) return 'Meddela mig';
-    if (host.endsWith('tumler.dk') && firstSeg !== 'en') return 'Giv mig besked';
-    return 'Notify me when available';
-  }
-  function apply(){
-    const a = document.querySelector('#bis-slot .klaviyo-bis-trigger');
-    if (a) a.textContent = computeLabel();
-  }
-  // initial
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', apply);
-  } else {
-    apply();
-  }
-  // if theme re-renders the sticky slot later, keep it in sync
-  const slot = document.getElementById('bis-slot');
-  if (slot && 'MutationObserver' in window){
-    new MutationObserver(apply).observe(slot, {childList:true, subtree:true});
-  }
-})();
-</script>
+
 
 
     <script type="application/json" data-product-json>
