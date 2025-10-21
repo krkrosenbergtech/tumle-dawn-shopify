@@ -77,14 +77,27 @@
       <div class="tum-sticky-atc__left">
         <div class="tum-sticky-atc__thumb" aria-hidden="true">
           {% assign v = product.selected_or_first_available_variant %}
+
+
           {% if v and v.image %}
-            <img loading="lazy" src="{{ v.image | image_url: width: 220 }}" alt="{{ v.image.alt | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-          {% elsif product.featured_image %}
-            <img loading="lazy" src="{{ product.featured_image | image_url: width: 220 }}" alt="{{ product.title | escape }}" width="{{ section.settings.thumb_size }}" height="{{ section.settings.thumb_size }}">
-          {% else %}
-            <div class="tum-sticky-atc__thumb--placeholder"></div>
-          {% endif %}
-        </div>
+  <img 
+    loading="lazy" 
+    src="{{ v.image | image_url: width: 220, height: 220, crop: 'center' }}" 
+    alt="{{ v.image.alt | escape }}" 
+    width="{{ section.settings.thumb_size }}" 
+    height="{{ section.settings.thumb_size }}">
+{% elsif product.featured_image %}
+  <img 
+    loading="lazy" 
+    src="{{ product.featured_image | image_url: width: 220, height: 220, crop: 'center' }}" 
+    alt="{{ product.title | escape }}" 
+    width="{{ section.settings.thumb_size }}" 
+    height="{{ section.settings.thumb_size }}">
+{% else %}
+  <div class="tum-sticky-atc__thumb--placeholder"></div>
+{% endif %}
+</div>
+
 
         <div class="tum-sticky-atc__pricing">
           {% assign pv = product.selected_or_first_available_variant | default: product.variants.first %}
@@ -159,8 +172,12 @@
   const firstSeg = path.split("/")[1] || "";
   let LOCALE = "EN";
   if (host.endsWith("tumler.se")) LOCALE = "SE";
+  else if (host.endsWith("tumler.eu")) LOCALE = "EN";
   else if (host.endsWith("tumler.dk")) LOCALE = firstSeg === "en" ? "EN" : "DA";
   const LABEL = LOCALE === "DA" ? "Giv mig besked" : (LOCALE === "SE" ? "Meddela mig" : "Notify me when available");
+
+
+
 
   // ⬇️ UPDATED: target BOTH possible containers
   function getSlots(){
