@@ -147,7 +147,6 @@
   {% endif %}
 </div>
 
-
 <script>
 (function(){
   // Match theme.liquid locale rules exactly
@@ -164,9 +163,9 @@
   }
   const LABEL = LOCALE === "DA" ? "Giv mig besked" : (LOCALE === "SE" ? "Meddela mig" : "Notify me when available");
 
-  // Only update THIS inline slot to avoid interfering with other BIS buttons
+  // ⬇️ CHANGED: target the sticky container so your theme CSS applies
   function getSlots(){
-    return Array.from(document.querySelectorAll('#product-bis-inline'));
+    return Array.from(document.querySelectorAll('#bis-slot'));
   }
 
   // Product JSON from theme
@@ -182,7 +181,7 @@
   function currentVariantId(){
     var idInput = document.querySelector('form[action*="/cart/add"] [name="id"]');
     return idInput ? Number(idInput.value) : null;
-    }
+  }
 
   function renderAll(variant){
     var html = (variant && variant.available === false)
