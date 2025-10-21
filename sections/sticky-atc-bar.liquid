@@ -120,19 +120,15 @@
 
 
 {%- assign pv = product.selected_or_first_available_variant -%}
-{%- assign host = request.host | downcase -%}
-{%- assign segs = request.path | downcase | split: '/' -%}
-{%- assign first_seg = segs[1] | default: '' -%}
 
+{%- assign lang = request.locale.iso_code | downcase -%}
 {%- assign LOCALE = 'EN' -%}
-{%- if host contains 'tumler.se' -%}
+{%- if lang == 'da' -%}
+  {%- assign LOCALE = 'DA' -%}
+{%- elsif lang == 'sv' -%}
   {%- assign LOCALE = 'SE' -%}
-{%- elsif host contains 'tumler.dk' -%}
-  {%- if first_seg == 'en' -%}
-    {%- assign LOCALE = 'EN' -%}
-  {%- else -%}
-    {%- assign LOCALE = 'DA' -%}
-  {%- endif -%}
+{%- else -%}
+  {%- assign LOCALE = 'EN' -%}
 {%- endif -%}
 
 <div id="bis-slot">
