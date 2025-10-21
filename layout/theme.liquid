@@ -414,6 +414,45 @@
 
 <script src="https://a.klaviyo.com/media/js/onsite/onsite.js"></script>
 <script>
+  // 1) Get the active country ISO from Shopify Markets (DK, SE, etc.)
+  //    Make sure this lives in a LIQUID file so the variable renders.
+  const COUNTRY_ISO = '{{ localization.country.iso_code | upcase }}' || 'DK';
+
+  // 2) Language packs
+  const COPY_DA = {
+    product_page_text: "Giv mig besked",
+    headline: "{product_name}",
+    body_content: "Tilmeld dig for at modtage en besked, når denne vare igen er på lager.",
+    email_field_label: "Email",
+    button_label: "Giv mig besked",
+    subscription_success_label: "Du er med! Vi giver dig besked, når det er tilbage.",
+    close_label: "Luk"
+  };
+
+  const COPY_SE = {
+    product_page_text: "Meddela mig när den finns",
+    headline: "{product_name}",
+    body_content: "Anmäl dig för att få ett meddelande när den här varan är i lager igen.",
+    email_field_label: "E-post",
+    button_label: "Meddela mig",
+    subscription_success_label: "Du är med! Vi hör av oss när den är tillbaka.",
+    close_label: "Stäng"
+  };
+
+  const COPY_EN = {
+    product_page_text: "Notify me when available",
+    headline: "{product_name}",
+    body_content: "Sign up to be notified when this item is back in stock.",
+    email_field_label: "Email",
+    button_label: "Notify me",
+    subscription_success_label: "You're in! We'll let you know when it's back.",
+    close_label: "Close"
+  };
+
+  // 3) Choose copy: DK = Danish, SE = Swedish, everything else = English
+  const COPY = COUNTRY_ISO === 'DK' ? COPY_DA : (COUNTRY_ISO === 'SE' ? COPY_SE : COPY_EN);
+
+  // 4) Init Klaviyo + Back-in-Stock with dynamic copy
   window.klaviyo = window.klaviyo || [];
   klaviyo.init({
     account: "Xx97Bb",   // Public API key
@@ -422,20 +461,20 @@
 
   klaviyo.enable("backinstock", {
     trigger: {
-      product_page_text: "Notify me when available",
+      product_page_text: COPY.product_page_text,
       product_page_class: "button",
       product_page_text_align: "center",
       product_page_margin: "0px",
       replace_anchor: false
     },
     modal: {
-      headline: "{product_name}",
-      body_content: "Tilmeld dig for at modtage en besked, når denne vare igen er på lager.",
-      email_field_label: "Email",
-      button_label: "Giv mig besked",
-      subscription_success_label: "Du er med! Vi giver dig besked, når det er tilbage.",
+      headline: COPY.headline,
+      body_content: COPY.body_content,
+      email_field_label: COPY.email_field_label,
+      button_label: COPY.button_label,
+      subscription_success_label: COPY.subscription_success_label,
       footer_content: "",
-      // close_button_label isn't supported for BIS; using CSS below instead
+      // We also localize the success "Close" link by swapping its text with CSS:
       additional_styles: `
         /* ===== Center the BIS modal ===== */
         #klaviyo-bis-modal{
@@ -449,7 +488,7 @@
         }
         #klaviyo-bis-modal #container{ margin:0 !important; }
 
-        /* ===== Change ONLY the success link "Close" -> "Luk" ===== */
+        /* ===== Localized success link text ===== */
         #completed_message a.klaviyo-bis-close{
           position: relative !important;
           color: transparent !important;     /* hide original text */
@@ -457,8 +496,8 @@
           display: inline-block;
         }
         #completed_message a.klaviyo-bis-close::after{
-          content: "Luk";
-          color: #1B9500 !important;         /* link-style color */
+          content: "${COPY.close_label}";
+          color: #1B9500 !important;
           text-decoration: underline;
           position: absolute;
           left: 0; top: 0;
@@ -480,6 +519,7 @@
     }
   });
 </script>
+
 
 
 
