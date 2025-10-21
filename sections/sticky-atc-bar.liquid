@@ -497,6 +497,41 @@
 
 
 
+
+/* Make the sticky CTA area define a fixed lane and have the button fill it */
+.tum-sticky-atc__right {
+  display: flex;
+}
+
+.tum-sticky-atc__right .cta-stack {
+  flex: 1 1 100%;
+  width: 100%;
+  max-width: 680px;          /* <- adjust to your design; use same as EN look */
+  margin: 0 auto;            /* center the lane */
+}
+
+/* The purple ADD TO CART / SOLD OUT button should always be same width */
+.tum-sticky-atc__right .tum-sticky-atc__button {
+  display: block;
+  width: 100% !important;    /* same width in DK/EN/SE */
+  margin: 0 auto !important; /* ignore any theme side-margins */
+  box-sizing: border-box;
+}
+
+/* (If BIS pill is shown, keep it same lane width as the CTA) */
+#bis-slot {
+  width: 100%;
+  max-width: 680px;          /* match cta-stack */
+  margin: 12px auto 0;       /* space below CTA */
+  display: flex;
+  justify-content: center;
+}
+#bis-slot .klaviyo-bis-trigger { width: 100%; display: block; text-align: center; }
+
+
+
+
+
   </style>
 
   <script defer>
