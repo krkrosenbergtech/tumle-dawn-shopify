@@ -138,7 +138,7 @@
     "product": {
       "add_to_cart": "LÄGG I VARUKORGEN",
       "description": "Beskrivning",
-      "on_sale": "SEPTEMBERERBJUDANDE",
+      "on_sale": "HÖSTERBJUDANDE",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
