@@ -12,5 +12,44 @@
   "context": {
     "market": "sweden"
   },
-  "sections": {}
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "feature_PTFJqL": {
+          "disabled": true,
+          "settings": {}
+        },
+        "feature_UH6cB": {
+          "type": "feature",
+          "disabled": false,
+          "settings": {
+            "icon": "shopify://shop_images/swedish-flag.png",
+            "text": "Levererar till Sverige"
+          }
+        }
+      },
+      "block_order": [
+        "rating_badge_YT8bqm",
+        "title",
+        "price",
+        "feature_DBr33V",
+        "feature_FtrMnw",
+        "feature_wE774N",
+        "variant_picker_BUnMCk",
+        "buy_buttons",
+        "feature_iGgCir",
+        "feature_UHqzWj",
+        "feature_Vr9y4j",
+        "feature_CXLAcE",
+        "feature_UH6cB",
+        "feature_PTFJqL",
+        "custom_liquid_E6dpKm",
+        "custom_liquid_zMFWMY",
+        "collapsible_tab_46fXVQ",
+        "collapsible_tab_wt8cFB",
+        "collapsible_tab_EXPbwP"
+      ]
+    }
+  }
 }

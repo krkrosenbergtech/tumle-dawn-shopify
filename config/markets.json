@@ -11,6 +11,9 @@
   "markets": {
     "dk": {
       "parent": "@default"
+    },
+    "sweden": {
+      "parent": "@default"
     }
   }
 }
