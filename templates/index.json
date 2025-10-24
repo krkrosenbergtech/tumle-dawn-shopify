@@ -236,7 +236,7 @@
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-a0ae53f3-99b3-4838-b2b7-03640719abb8",
         "full_width": true,
         "padding_top": 40,
         "padding_bottom": 52
@@ -485,7 +485,7 @@
         "desktop_content_position": "middle-left",
         "show_text_box": false,
         "desktop_content_alignment": "left",
-        "color_scheme": "scheme-18fb4ad8-79af-4c17-bf6f-58af3ec9287d",
+        "color_scheme": "scheme-aa71fe46-83ec-4138-b549-97c38c59e1ed",
         "image_behavior": "none",
         "mobile_content_alignment": "left",
         "stack_images_on_mobile": true,
@@ -498,7 +498,7 @@
         "feature_3bwd3z": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
             "icon_size": 16,
             "title": "Stimulerer motorisk udvikling",
             "title_size": 18,
@@ -508,7 +508,7 @@
         "feature_ByjjCE": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
             "icon_size": 16,
             "title": "Fremmer kreativ og sanselig leg",
             "title_size": 18,
@@ -518,7 +518,7 @@
         "feature_KWg9Ud": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
             "icon_size": 16,
             "title": "Egnet fra 1/2 år og op",
             "title_size": 18,
@@ -528,7 +528,7 @@
         "feature_bLY9in": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-41.png",
+            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
             "icon_size": 16,
             "title": "Nemt at opbevare og tage med",
             "title_size": 18,
