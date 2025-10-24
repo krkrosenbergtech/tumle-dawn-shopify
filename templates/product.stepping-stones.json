@@ -177,6 +177,7 @@
       "custom_css": [
         "h1 {font-size: 28px;}",
         ".product__tax.caption.rte {display: none;}",
+        ".product-form {margin-top: 0px;}",
         ".product-form__buttons {max-width: 100%;}",
         ".price__sale,.price-item.price-item--regular {font-size: 16px; margin-right: 6px;}",
         ".price-item.price-item--regular {color: #666666;}",
