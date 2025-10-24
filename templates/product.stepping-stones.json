@@ -64,6 +64,12 @@
             "show_gift_card_recipient": false
           }
         },
+        "custom_liquid_7xagAf": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign iso = localization.country.iso_code | default: request.country.iso_code | default: 'US' -%}\n\n{%- case iso -%}\n  {%- when 'DK' -%}{%- assign aso_text = 'Næsten udsolgt' -%}\n  {%- when 'SE' -%}{%- assign aso_text = 'Nästan slutsåld' -%}\n  {%- when 'NO' -%}{%- assign aso_text = 'Nesten utsolgt' -%}\n  {%- else -%}{%- assign aso_text = 'Almost sold out' -%}\n{%- endcase -%}\n\n<style>\n  .aso-wrap {\n    display: inline-flex;\n    align-items: center;\n    gap: 0.75rem; \n    font: inherit;\n    color: #111;\n  }\n\n  .aso-dot {\n    width: 10px;\n    height: 10px;\n    border-radius: 50%;\n    background: #e02424;\n    position: relative;\n    flex-shrink: 0;\n    box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4);\n    animation: aso-pulse 2.4s infinite ease-in-out; \n  }\n\n  @keyframes aso-pulse {\n    0% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4); transform: scale(1); }\n    60% { box-shadow: 0 0 0 6px rgba(224, 36, 36, 0); transform: scale(1.02); }\n    100% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0); transform: scale(1); }\n  }\n</style>\n\n<div class=\"aso-wrap\" role=\"status\" aria-live=\"polite\" data-iso=\"{{ iso | escape }}\">\n  <span class=\"aso-dot\" aria-hidden=\"true\"></span>\n  <span class=\"aso-text\">{{ aso_text }}</span>\n</div>"
+          }
+        },
         "feature_iGgCir": {
           "type": "feature",
           "disabled": true,
@@ -149,6 +155,7 @@
         "feature_wE774N",
         "variant_picker_BUnMCk",
         "buy_buttons",
+        "custom_liquid_7xagAf",
         "feature_iGgCir",
         "feature_UHqzWj",
         "feature_Vr9y4j",
