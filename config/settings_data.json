@@ -105,7 +105,7 @@
     "drawer_shadow_blur": 5,
     "badge_position": "bottom left",
     "badge_corner_radius": 40,
-    "sale_badge_color_scheme": "scheme-232af9c1-b559-44e3-aaf7-15b7b63af61d",
+    "sale_badge_color_scheme": "scheme-baf5dcf1-5903-44be-afb8-3c75944820e1",
     "sold_out_badge_color_scheme": "scheme-3",
     "brand_headline": "",
     "brand_description": "<p></p>",
@@ -190,11 +190,6 @@
       "1732888969108105213": {
         "type": "shopify://apps/onskeskyen/blocks/serverside-tracking/be6e5a80-54ea-40af-aa80-5746282173b8",
         "disabled": false,
-        "settings": {}
-      },
-      "6615124273980966592": {
-        "type": "shopify://apps/chatty/blocks/app-embed/1c0e135d-e8e1-4fe2-86be-1c36def46675",
-        "disabled": true,
         "settings": {}
       },
       "15683396631634586217": {
@@ -378,6 +373,17 @@
           "text": "#ffffff",
           "button": "#e6e6fa",
           "button_label": "#121212",
+          "secondary_button_label": "#121212",
+          "shadow": "#121212"
+        }
+      },
+      "scheme-baf5dcf1-5903-44be-afb8-3c75944820e1": {
+        "settings": {
+          "background": "#1c1c1c",
+          "background_gradient": "",
+          "text": "#f4831b",
+          "button": "#a57ca5",
+          "button_label": "#ffffff",
           "secondary_button_label": "#121212",
           "shadow": "#121212"
         }
