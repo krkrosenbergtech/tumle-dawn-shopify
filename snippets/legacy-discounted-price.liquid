@@ -1,0 +1,179 @@
+{%- liquid 
+  assign target = product.selected_or_first_available_variant
+  assign price = target.price | default: 1999
+  assign available = target.available | default: false
+
+  assign money_auto_discounted_price = target.metafields.app--168074346497.auto_discounted_price.value | default: price
+
+  if target.metafields.app--168074346497.auto_discounted_price.value and product.metafields.app--168074346497.discount_percentage.value > 0.01
+    assign deducted_percentage = 1.0 | minus: product.metafields.app--168074346497.discount_percentage.value
+    assign money_auto_discounted_price = target.price | divided_by: 100.0 | times: deducted_percentage | times: 100.0 | ceil
+  endif
+-%}
+
+{% if money_auto_discounted_price < price %}
+
+
+{%- unless target == null -%}
+<div
+  class="
+  yagi-price-container
+  price
+  price--large
+  {%- if available == false %} price--sold-out{% endif -%}
+  {%- if price > money_auto_discounted_price %} price--on-sale{% endif -%}
+  {%- if product.price_varies == false and product.compare_at_price_varies %} price--no-compare{% endif -%}
+  {%- if show_badges %} price--show-badge{% endif -%}
+  ">
+  <div class="price__container">
+    <div class="price__sale">
+      <span>
+        <s class="price-item price-item--regular yagi-original-price">
+          {% if target.compare_at_price and target.compare_at_price > target.price %}
+            {% if settings.currency_code_enabled %}
+              {{ target.compare_at_price | money_with_currency }}
+            {% else %}
+              {{ target.compare_at_price | money }}
+            {% endif %}
+          {% else %}
+            {% if settings.currency_code_enabled %}
+              {{ target.price | money_with_currency }}
+            {% else %}
+              {{ target.price | money }}
+            {% endif %}
+          {% endif %}
+        </s>
+      </span>
+
+      <span class="price-item price-item--sale price-item--last yagi-discounted-price">
+        {% if settings.currency_code_enabled %}
+          {{ money_auto_discounted_price | money_with_currency }}
+        {% else %}
+          {{ money_auto_discounted_price | money }}
+        {% endif %}
+      </span>
+    </div>
+  </div>
+
+  {% if false %}
+  <span class="badge price__badge-sale color-{{ settings.sale_badge_color_scheme }} yagi-sale-badge">
+    Sale
+  </span>
+  {% endif %}
+</div>
+{% endunless %}
+
+
+{% if true %}
+<style>
+  [id^='price'], [data-price]:first-child {
+    display: none;
+  }
+</style>
+
+
+<script>
+  // hide existing price label
+  const exPrice = document.querySelector("[id^='price'], [data-price]:first-child");
+  if(exPrice){ exPrice.style.display = 'none'; }
+</script>
+{% endif %}
+
+<script>
+function observeVariantChanges() {
+  const variantObserver = new PerformanceObserver((list) => {
+    list.getEntries().forEach((entry) => {
+      const isValidRequestType = ['xmlhttprequest', 'fetch'].includes(entry.initiatorType);
+      const isVariantChangeRequest = /\/products\/{{ product.handle }}/.test(entry.name);
+      if (isValidRequestType && isVariantChangeRequest && !entry.name.includes("autoignore")) {
+        // handle variant change request
+
+        console.log(entry.name);
+        // attempt to fetch the same endpoint again, with autoignore, so that it wont trigger infinite loop
+        fetch(entry.name + "&autoignore=true").then(response => {
+          // When the page is loaded convert it to text
+          return response.text()
+        })
+        .then(html => {
+          // Initialize the DOM parser
+          const parser = new DOMParser();
+
+          // Parse the text
+          const doc = parser.parseFromString(html, "text/html");
+
+          // the new block content from the ajax
+          const theBlock = doc.querySelector(".yagi-price-container");
+
+          const currentBlock = document.querySelector(".yagi-price-container");
+
+          // replace the current app block content from the one returned from AJAX
+          if(currentBlock){
+            currentBlock.innerHTML = theBlock.innerHTML;
+          }
+         })
+        .catch(error => {
+           console.error('Failed to fetch page: ', error)
+        })
+              
+      }
+    });
+  });
+  variantObserver.observe({ entryTypes: ["resource"] });
+
+  // if variantID change on URL
+  (() => {
+    let oldPushState = history.pushState;
+    history.pushState = function pushState() {
+      let ret = oldPushState.apply(this, arguments);
+      window.dispatchEvent(new Event('pushstate'));
+      window.dispatchEvent(new Event('locationchange'));
+      return ret;
+    };
+
+    let oldReplaceState = history.replaceState;
+    history.replaceState = function replaceState() {
+      let ret = oldReplaceState.apply(this, arguments);
+      window.dispatchEvent(new Event('replacestate'));
+      window.dispatchEvent(new Event('locationchange'));
+      return ret;
+    };
+
+    window.addEventListener('popstate', () => {
+        window.dispatchEvent(new Event('locationchange'));
+    });
+  })();
+
+  window.addEventListener('locationchange', function () {
+    fetch(window.location.search + "&autoignore=true").then(response => {
+      // When the page is loaded convert it to text
+      return response.text()
+    })
+    .then(html => {
+      
+      // Initialize the DOM parser
+      const parser = new DOMParser();
+
+      // Parse the text
+      const doc = parser.parseFromString(html, "text/html");
+
+      // the new block content from the ajax
+      const theBlock = doc.querySelector(".yagi-price-container");
+
+      const currentBlock = document.querySelector(".yagi-price-container");
+
+      // replace the current app block content from the one returned from AJAX
+      if(currentBlock){
+        currentBlock.innerHTML = theBlock.innerHTML;
+      }
+      
+     })
+    .catch(error => {
+       console.error('Failed to fetch page: ', error)
+    })
+  });
+}
+
+observeVariantChanges();
+</script>
+
+{% endif %}
