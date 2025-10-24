@@ -76,7 +76,7 @@
         "desktop_content_position": "middle-center",
         "show_text_box": false,
         "desktop_content_alignment": "center",
-        "color_scheme": "scheme-18fb4ad8-79af-4c17-bf6f-58af3ec9287d",
+        "color_scheme": "scheme-aa71fe46-83ec-4138-b549-97c38c59e1ed",
         "image_behavior": "none",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": false,
@@ -143,7 +143,7 @@
     "custom_liquid_xeQ7ta": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<div style=\"background-color: #e6e6fa;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
+        "custom_liquid": "<div style=\"background-color: #1c1c1c;\">\n\n  <div style=\"width: 100%; overflow: hidden; line-height: 0;\">\n    <svg viewBox=\"0 0 1440 100\" preserveAspectRatio=\"none\" style=\"display: block; width: 100%; height: 60px;\">\n      <path fill=\"#ffffff\" fill-opacity=\"1\"\n        d=\"M0,60 C360,100 1080,0 1440,60 L1440,100 L0,100 Z\">\n      </path>\n    </svg>\n  </div>\n</div>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
