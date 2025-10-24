@@ -89,7 +89,7 @@
         "usp_wtgDy4": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/3_26d80086-150f-4931-9db6-303e8d03b356.png",
+            "icon": "shopify://shop_images/5.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "LIVSTIDSGARANTI",
@@ -99,7 +99,7 @@
         "usp_TcmDVT": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/k.png",
+            "icon": "shopify://shop_images/7.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "DANSK DESIGN",
@@ -109,7 +109,7 @@
         "usp_Qyybaw": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/4.png",
+            "icon": "shopify://shop_images/8_a264b6ab-dc5f-4a57-a423-0922a46e16ee.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "SIKKERHED",
@@ -119,7 +119,7 @@
         "usp_mYUYk6": {
           "type": "usp",
           "settings": {
-            "icon": "shopify://shop_images/2_4ca48287-8224-4d67-87a8-644b6b93ee31.png",
+            "icon": "shopify://shop_images/6_73b18d07-8e07-4db2-a957-8df921929dab.png",
             "icon_size": 72,
             "icon_margin_bottom": 0,
             "heading": "HURTIG LEVERING",
@@ -135,7 +135,7 @@
       ],
       "name": "Converzion USP",
       "settings": {
-        "background_color": "#e6e6fa",
+        "background_color": "#1c1c1c",
         "padding_top": 40,
         "padding_bottom": 40
       }
