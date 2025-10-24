@@ -71,9 +71,6 @@
     "success": "Tak, fordi du har tegnet et abonnement",
     "button_label": "Abonner"
   },
-
-
-
   "accessibility": {
     "skip_to_text": "Gå til indhold",
     "close": "Luk",
@@ -120,7 +117,7 @@
     "product": {
       "add_to_cart": "LÆG I KURV",
       "description": "Beskrivelse",
-      "on_sale": "EFTERÅRSTILBUD",
+      "on_sale": "HALLOWEEN TILBUD",
       "quantity": {
         "label": "Antal",
         "input_label": "Antal for {{ product }}",
