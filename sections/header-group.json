@@ -17,17 +17,16 @@
         "announcement_8JwWw9": {
           "type": "announcement",
           "settings": {
-            "text": "LIVSTIDSGARANTI PÅ ALLE PRODUKTER",
-            "link": ""
+            "text": "HALLOWEEN UDSALG: SPAR OP TIL 30%",
+            "link": "shopify://products/stepping-stones-for-kids"
           }
         }
       },
       "block_order": [
         "announcement_8JwWw9"
       ],
-      "disabled": true,
       "settings": {
-        "color_scheme": "scheme-9669e0c6-9026-48bd-8f07-97966c596541",
+        "color_scheme": "scheme-baf5dcf1-5903-44be-afb8-3c75944820e1",
         "show_line_separator": true,
         "show_social": false,
         "auto_rotate": false,
