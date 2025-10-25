@@ -410,9 +410,9 @@
       },
       "scheme-baf5dcf1-5903-44be-afb8-3c75944820e1": {
         "settings": {
-          "background": "#1c1c1c",
+          "background": "#ef8240",
           "background_gradient": "",
-          "text": "#f4831b",
+          "text": "#ffffff",
           "button": "#a57ca5",
           "button_label": "#ffffff",
           "secondary_button_label": "#121212",
