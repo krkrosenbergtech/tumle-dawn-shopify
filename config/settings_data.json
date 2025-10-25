@@ -223,7 +223,7 @@
       },
       "7398019964405354113": {
         "type": "shopify://apps/adsgun/blocks/adsgun/eefd9671-57eb-40f1-ba25-de091fe93b0f",
-        "disabled": false,
+        "disabled": true,
         "settings": {
           "loaders_enabled": false,
           "loader_color": "#5b0a91",
@@ -248,7 +248,7 @@
           "di_placeholder_color": "#707070",
           "di_button_bg_color": "#5b0a91",
           "di_btn_hover_bg_color": "#105989",
-          "di_btn_color": "#fff",
+          "di_btn_color": "#ffffff",
           "cart_drawer_font": "sans_serif_n4"
         }
       }
@@ -424,8 +424,8 @@
           "background": "#ffffff",
           "background_gradient": "",
           "text": "#121212",
-          "button": "#1c1c1c",
-          "button_label": "#f4831b",
+          "button": "#ef8240",
+          "button_label": "#ffffff",
           "secondary_button_label": "#121212",
           "shadow": "#121212"
         }
