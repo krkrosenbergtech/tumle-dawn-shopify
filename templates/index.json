@@ -15,15 +15,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "BALANCELEG I HJEMMET",
-            "heading_size": "h1"
+            "heading": "🎃 HALLOWEEN TILBUD 🎃",
+            "heading_size": "h0"
           }
         },
-        "text_9j9LCH": {
+        "text_KgQdeF": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "Balancesten, der kombinerer leg, læring og nordisk design. Skabt til at styrke dit barns motorik og passe ind i dit hjem.",
+            "text": "",
             "text_style": "body"
           }
         },
@@ -50,7 +49,7 @@
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Gå til butik",
+            "button_label_1": "SPAR OP TIL 30%",
             "button_link_1": "shopify://products/stepping-stones-for-kids",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -61,7 +60,7 @@
       },
       "block_order": [
         "heading",
-        "text_9j9LCH",
+        "text_KgQdeF",
         "trustpilot_review_1_wdEAe6",
         "trustpilot_review_2_FR3qrn",
         "button"
@@ -70,9 +69,9 @@
         ".banner__text.rte.body p {color: #ffffff; line-height: 1.4;}"
       ],
       "settings": {
-        "image": "shopify://shop_images/Balancesten_til_Born_for_Motorisk_Udvikling.png",
-        "image_overlay_opacity": 20,
-        "image_height": "large",
+        "image": "shopify://shop_images/Frame_260_d0c9f76d-ad32-492b-b5d8-f2547daf2d72.png",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
         "desktop_content_position": "middle-center",
         "show_text_box": false,
         "desktop_content_alignment": "center",
