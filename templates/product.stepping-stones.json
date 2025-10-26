@@ -65,6 +65,7 @@
         },
         "custom_liquid_7xagAf": {
           "type": "custom_liquid",
+          "name": "Almost Sold Out",
           "settings": {
             "custom_liquid": "{%- assign iso = localization.country.iso_code | default: request.country.iso_code | default: 'US' -%}\n\n{%- case iso -%}\n  {%- when 'DK' -%}{%- assign aso_text = 'Næsten udsolgt' -%}\n  {%- when 'SE' -%}{%- assign aso_text = 'Nästan slutsåld' -%}\n  {%- when 'NO' -%}{%- assign aso_text = 'Nesten utsolgt' -%}\n  {%- else -%}{%- assign aso_text = 'Almost sold out' -%}\n{%- endcase -%}\n\n<style>\n  .aso-wrap {\n    display: inline-flex;\n    align-items: center;\n    gap: 1rem; /* increased space between dot and text */\n    font: inherit;\n    color: #111;\n   margin-top: 0px;\n   margin-bottom: 0px;\n\n  }\n\n  .aso-dot {\n    width: 10px;\n    height: 10px;\n    border-radius: 50%;\n    background: #e02424;\n    position: relative;\n    flex-shrink: 0;\n    box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4);\n    animation: aso-pulse 2.4s infinite ease-in-out; \n\n  }\n\n  @keyframes aso-pulse {\n    0% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4); transform: scale(1); }\n    60% { box-shadow: 0 0 0 6px rgba(224, 36, 36, 0); transform: scale(1.02); }\n    100% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0); transform: scale(1); }\n  }\n</style>\n\n<div class=\"aso-wrap\" role=\"status\" aria-live=\"polite\" data-iso=\"{{ iso | escape }}\">\n  <span class=\"aso-dot\" aria-hidden=\"true\"></span>\n  <span class=\"aso-text\">{{ aso_text }}</span>\n</div>"
           }
@@ -806,6 +807,101 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "rich_text_brNTKK": {
+      "type": "rich-text",
+      "blocks": {
+        "text_rg4rmC": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>🎃 Halloween Tilbud 🎃</strong></h2>"
+          }
+        },
+        "text_mXktxV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Spar op til 30%</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_rg4rmC",
+        "text_mXktxV"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "featured_product_QYKLwa": {
+      "type": "featured-product",
+      "blocks": {
+        "title_9r4dpX": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "price_zrwp7L": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_liquid_4QCFix": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign iso = localization.country.iso_code | default: request.country.iso_code | default: 'US' -%}\n\n{%- case iso -%}\n  {%- when 'DK' -%}{%- assign aso_text = 'Næsten udsolgt' -%}\n  {%- when 'SE' -%}{%- assign aso_text = 'Nästan slutsåld' -%}\n  {%- when 'NO' -%}{%- assign aso_text = 'Nesten utsolgt' -%}\n  {%- else -%}{%- assign aso_text = 'Almost sold out' -%}\n{%- endcase -%}\n\n<style>\n  .aso-wrap {\n    display: inline-flex;\n    align-items: center;\n    gap: 1rem; /* increased space between dot and text */\n    font: inherit;\n    color: #111;\n   margin-top: 0px;\n   margin-bottom: 0px;\n\n  }\n\n  .aso-dot {\n    width: 10px;\n    height: 10px;\n    border-radius: 50%;\n    background: #e02424;\n    position: relative;\n    flex-shrink: 0;\n    box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4);\n    animation: aso-pulse 2.4s infinite ease-in-out; \n\n  }\n\n  @keyframes aso-pulse {\n    0% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0.4); transform: scale(1); }\n    60% { box-shadow: 0 0 0 6px rgba(224, 36, 36, 0); transform: scale(1.02); }\n    100% { box-shadow: 0 0 0 0 rgba(224, 36, 36, 0); transform: scale(1); }\n  }\n</style>\n\n<div class=\"aso-wrap\" role=\"status\" aria-live=\"polite\" data-iso=\"{{ iso | escape }}\">\n  <span class=\"aso-dot\" aria-hidden=\"true\"></span>\n  <span class=\"aso-text\">{{ aso_text }}</span>\n</div>"
+          }
+        },
+        "buy_buttons_gDYjtV": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "text_fgXw9Q": {
+          "type": "text",
+          "settings": {
+            "text": "✔ 100 Dages Returret",
+            "text_style": "body"
+          }
+        },
+        "text_Qe9AVW": {
+          "type": "text",
+          "settings": {
+            "text": "✔ Livstidsgarati",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "title_9r4dpX",
+        "price_zrwp7L",
+        "custom_liquid_4QCFix",
+        "buy_buttons_gDYjtV",
+        "text_fgXw9Q",
+        "text_Qe9AVW"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "stepping-stones-for-kids",
+        "color_scheme": "scheme-a0ae53f3-99b3-4838-b2b7-03640719abb8",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -818,6 +914,8 @@
     "ss_scrolling_images_hzRnPp",
     "multicolumn_9hKBh4",
     "collapsible_content_4BYrjp",
-    "custom_liquid_XyW38N"
+    "custom_liquid_XyW38N",
+    "rich_text_brNTKK",
+    "featured_product_QYKLwa"
   ]
 }
