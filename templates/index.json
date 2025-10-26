@@ -498,7 +498,7 @@
         "feature_3bwd3z": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
+            "icon_image": "shopify://shop_images/tumle-check-halloween-ic.png",
             "icon_size": 16,
             "title": "Stimulerer motorisk udvikling",
             "title_size": 18,
@@ -508,7 +508,7 @@
         "feature_ByjjCE": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
+            "icon_image": "shopify://shop_images/tumle-check-halloween-ic.png",
             "icon_size": 16,
             "title": "Fremmer kreativ og sanselig leg",
             "title_size": 18,
@@ -518,7 +518,7 @@
         "feature_KWg9Ud": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
+            "icon_image": "shopify://shop_images/tumle-check-halloween-ic.png",
             "icon_size": 16,
             "title": "Egnet fra 1/2 år og op",
             "title_size": 18,
@@ -528,7 +528,7 @@
         "feature_bLY9in": {
           "type": "feature",
           "settings": {
-            "icon_image": "shopify://shop_images/Design_uden_navn-86.png",
+            "icon_image": "shopify://shop_images/tumle-check-halloween-ic.png",
             "icon_size": 16,
             "title": "Nemt at opbevare og tage med",
             "title_size": 18,
@@ -550,74 +550,6 @@
         "main_image": "shopify://shop_images/C82AB1C2-F2A1-4F29-AF61-2EE864F93EEA_1_201_a_ccbb5186-3dde-4f36-a6a0-ac59046a5f5f.jpg"
       }
     },
-    "featured_product_YDXn96": {
-      "type": "featured-product",
-      "blocks": {
-        "custom_liquid_RcJxba": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<h2> 🎉 SPAR OP TIL 20% - KUN I EN BEGRÆNSET PERIODE\n</h2>"
-          }
-        },
-        "text_PXQhNf": {
-          "type": "text",
-          "settings": {
-            "text": "Elsket af danske familier for leg, motorik og nordisk design.",
-            "text_style": "body"
-          }
-        },
-        "price_DLdDgf": {
-          "type": "price",
-          "disabled": true,
-          "settings": {}
-        },
-        "variant_picker_cmzW6W": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button",
-            "swatch_shape": "circle"
-          }
-        },
-        "buy_buttons_3RBjfq": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": true
-          }
-        }
-      },
-      "block_order": [
-        "custom_liquid_RcJxba",
-        "text_PXQhNf",
-        "price_DLdDgf",
-        "variant_picker_cmzW6W",
-        "buy_buttons_3RBjfq"
-      ],
-      "disabled": true,
-      "custom_css": [
-        ".product__info-wrapper.grid__item {background-color: #ffffff; border: 1px solid rgba(165, 124, 165, 0.6); border-radius: 12px; padding: 28px 28px; max-width: 50%;}",
-        ".product.grid {gap: 60px;}",
-        ".grid__item.product__media-wrapper {max-width: 50%;}",
-        "h2 {font-size: 24px;}",
-        "p {line-height: 1.5; font-size: 16px;}",
-        ".product__tax.caption.rte {display: none;}",
-        "@media (max-width: 899px) {.product__info-wrapper.grid__item {max-width: 100%; padding: 0px 24px; } .grid__item.product__media-wrapper {max-width: 100%; } .product.grid {gap: 0px; }}"
-      ],
-      "settings": {
-        "product": "stepping-stones-for-kids",
-        "color_scheme": "scheme-a7972559-9f5f-4ed9-a12b-76a9ccaf3198",
-        "secondary_background": false,
-        "media_size": "small",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "media_position": "right",
-        "image_zoom": "none",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
     "featured_product_3HNGGM": {
       "type": "featured-product",
       "blocks": {
@@ -629,6 +561,7 @@
         },
         "text_rHXq8w": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "Elsket af danske familier for leg, motorik og nordisk design.",
             "text_style": "body"
@@ -687,7 +620,7 @@
         "hide_variants": false,
         "enable_video_looping": false,
         "padding_top": 64,
-        "padding_bottom": 64
+        "padding_bottom": 4
       }
     },
     "multicolumn_ABrMJT": {
@@ -747,8 +680,8 @@
         "color_scheme": "scheme-ac93a89b-d3e0-43ac-aa53-7f616e76764e",
         "columns_mobile": "1",
         "swipe_on_mobile": false,
-        "padding_top": 64,
-        "padding_bottom": 64
+        "padding_top": 0,
+        "padding_bottom": 36
       }
     }
   },
@@ -761,7 +694,6 @@
     "ss_testimonial_8_Vi6fBb",
     "image_banner_QD6Bah",
     "feature_converzion_QgHAqJ",
-    "featured_product_YDXn96",
     "featured_product_3HNGGM",
     "multicolumn_ABrMJT"
   ]
