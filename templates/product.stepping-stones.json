@@ -292,7 +292,7 @@
             "is_product_gallery": false,
             "show_text": true,
             "title": "TUMLE fra Rigtige Hjem",
-            "title_color": "#121212",
+            "title_color": "#a57ca5",
             "title_size": 24,
             "paragraph": "",
             "paragraph_color": "#000000",
@@ -808,17 +808,10 @@
           "settings": {
             "text": "<h2><strong>🎃 Halloween Tilbud 🎃</strong></h2>"
           }
-        },
-        "text_mXktxV": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Spar op til 30%</p>"
-          }
         }
       },
       "block_order": [
-        "text_rg4rmC",
-        "text_mXktxV"
+        "text_rg4rmC"
       ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
