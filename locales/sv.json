@@ -554,5 +554,23 @@
       "expanded": "Mottagarformulär för presentkort öppnat",
       "collapsed": "Mottagarformulär för presentkort stängt"
     }
+  },
+  "shopify": {
+    "checkout": {
+      "thank_you": {
+        "thank_you_confirmed_orders_with_email_description": {
+          "one": "Du kommer snart att få ett bekräftelsemail",
+          "other": "Du kommer snart att få separata bekräftelsemail från varje butik"
+        },
+        "thank_you_confirmed_orders_with_phone_description": {
+          "one": "Du kommer snart att få en bekräftelse via sms",
+          "other": "Du kommer snart att få bekräftelse via separata sms från varje butik"
+        },
+        "thank_you_confirmed_orders_with_email_and_phone_description": {
+          "one": "Du kommer snart att få ett bekräftelsemail",
+          "other": "Du kommer snart att få separata bekräftelsemail från varje butik"
+        }
+      }
+    }
   }
 }
