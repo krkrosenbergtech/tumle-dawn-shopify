@@ -138,7 +138,7 @@
     "product": {
       "add_to_cart": "LÄGG I VARUKORGEN",
       "description": "Beskrivning",
-      "on_sale": "HÖSTERBJUDANDE",
+      "on_sale": "🎃 HALLOWEEN ",
       "quantity": {
         "label": "Kvantitet",
         "input_label": "Kvantitet för {{ product }}",
