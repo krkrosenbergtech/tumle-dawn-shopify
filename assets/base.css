@@ -3582,7 +3582,6 @@ details-disclosure > details {
   flex-direction: column;
   gap: 10px;
   z-index: 9;
-  display: block;
 }
 
 .product-badge {
