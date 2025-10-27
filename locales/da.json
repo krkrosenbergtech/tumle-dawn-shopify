@@ -558,7 +558,9 @@
   "shopify": {
     "checkout": {
       "contact": {
-        "optional_address2_label": " EAN (kun til offentlige institutioner)"
+        "optional_address2_label": " EAN (kun til offentlige institutioner)",
+        "phone_label": "Mobil",
+        "phone_placeholder": "Mobil"
       },
       "marketing": {
         "accept_marketing_checkbox_label": "Send e-mails med nyheder og tilbud"
