@@ -1658,8 +1658,70 @@
         "your_order_has_been_received_title": "Takk for din bestilling",
         "you_will_receive_confirmation": "Vi mottar mange bestillinger akkurat nå. Du bør snart motta en bekreftelse via e-post eller sms. Kontakt oss hvis du ikke har mottatt den innen den neste timen.",
         "wait": {
-          "short": "Din ordre blir behandlet."
-        }
+          "short": "Din ordre blir behandlet.",
+          "medium": {
+            "one": "Din ordre blir behandlet. Den forventede ventetiden er %{count} minutter.",
+            "other": "Din ordre blir behandlet. Forventet ventetid er %{count} minutter."
+          },
+          "long": "Du mottar en e-post så snart bestillingen din er behandlet. Det er mange bestillinger for øyeblikket.",
+          "no_auto_refresh_html": "%{link}, hvis du ikke automatisk blir omdirigert.",
+          "refresh_this_page": "Oppdater denne siden"
+        },
+        "you_will_not_be_charged": "Det blir ikke trukket penger ennå",
+        "action_required": "Handling er påkrevd",
+        "redirecting_to_bank": "Omdirigerer til {{bank}}",
+        "modal_notice": "Vi tar kontakt med {{paymentMethod}}",
+        "remote_shops_payments_processing": "Behandling av betalinger",
+        "remote_checkout_count": "%{current} av %{total}"
+      },
+      "failed_payment": {
+        "page_title": "Betalingen kunne ikke behandles",
+        "title": "Betalingen kunne ikke behandles",
+        "payment_not_processed_title": "Betalingen din kunne ikke behandles",
+        "payment_not_processed_text": "Du er ikke blitt belastet. Gå tilbake til handlekurven for å fullføre kjøpet ditt.",
+        "return_to_cart_button_label": "Gå tilbake til handlekurven"
+      },
+      "payment_gateway": {
+        "credit_card_label": "Kreditkort",
+        "bank_deposit_label": "Bankinnskudd",
+        "cash_on_delivery_label": "Kontant ved levering (COD)",
+        "money_order_label": "Postanvisning",
+        "debit_card_label": "Debetkort",
+        "deferred_payment_label": "Velg betalingsmetode senere",
+        "generic_payment_terms": "Dine betalingsbetingelser er {{translatedName}}. Din betaling forfalder den {{dueDate}}.",
+        "login_prompt": {
+          "no_access": {
+            "message": "{{logIn}} på en konto med tilgang til denne lokasjonen for å legge til eller bruke lagrede betalingsmetoder.",
+            "link": "Logg inn"
+          }
+        },
+        "direct_payment_terms": "Dine betalingsbetingelser er {{translatedName}}. Kortet ditt vil bli belastet den {{dueDate}}.",
+        "order_due_on_fulfillment_choose_later": "Din betaling forfaller når din ordre er klar.",
+        "order_due_on_fulfillment_payment": "Dette kortet vil bli belastet når bestillingen din er klar.",
+        "draft_order_payment_due_later_no_terms": "Din betaling forfaller når din bestilling er bekreftet.",
+        "draft_order_payment_due_later_no_terms_payment_selected": "Dette kortet vil bli belastet når bestillingen din er bekreftet.",
+        "draft_order_payment_due_later_terms": "Dine betalingsbetingelser er {{translatedName}}, når din bestilling er bekreftet.",
+        "draft_order_payment_due_on_fulfillment": "Din betaling forfaller når din bestilling er bekreftet og klargjort.",
+        "fixed_payment_label": "Din betaling forfaller den {{dueDate}}.",
+        "fixed_direct_payment_terms": "Kortet ditt blir belastet den {{dueDate}}.",
+        "order_deposit_due_now": "{{depositAmount}} forfaller i dag. Vilkårene for saldoen er i henhold til {{translatedName}}, og saldoen forfaller {{dueDate}}.",
+        "order_deposit_due_on_fulfillment": "{{depositAmount}} forfaller i dag. Saldoen forfaller når bestillingen din er klar.",
+        "order_due_on_receipt_choose_later": "Din betaling forfaller ved mottak.",
+        "draft_order_deposit_due_later": "{{depositAmount}} skal betales når din bestilling er bekreftet. Betalingsbetingelsene for saldoen vil være {{translatedName}}.",
+        "draft_order_deposit_due_on_fulfillment": "{{depositAmount}} skal betales når bestillingen din er bekreftet. Saldoen forfaller når bestillingen din er klar.",
+        "order_deposit_due_on_receipt": "{{depositAmount}} forfaller i dag. Restsaldoen forfaller senere.",
+        "order_deposit_due_on_fixed_date": "{{depositAmount}} forfaller i dag. Restsaldoen forfaller {{dueDate}}.",
+        "bank_account_label": "Bankkonto"
+      },
+      "thank_you": {
+        "title": "Takk for kjøpet ditt!",
+        "confirmation_email_sent_text": "En bekreftelsesmail er blitt sendt til %{email}",
+        "return_to_store_link_label": "Tilbake til butikken",
+        "print_link_label": "Skriv ut kvittering",
+        "payment_information_title": "Betalingsinformasjon",
+        "shipping_information_title": "Forsendelsesinformasjon",
+        "page_title": "Takk, %{display_name}",
+        "page_title_no_name": "Takk!"
       }
     }
   }
