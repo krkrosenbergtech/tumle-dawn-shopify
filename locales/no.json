@@ -4246,7 +4246,85 @@
         "one": "En klynge på {{number}} markør",
         "other": "En klynge på {{number}} markører"
       },
-      "expandSheet": "Utvid"
+      "expandSheet": "Utvid",
+      "qrCode": "QR-kode",
+      "addFile": "Legg til fil",
+      "dropzoneInvalidFileType": "Filtypen understøttes ikke",
+      "dropzoneDraggedOver": "Skyv fil for å laste opp",
+      "clipboardCopied": "Kopiert",
+      "clipboardFailedToCopy": "Kunne ikke kopiere",
+      "clear": "Ryd"
+    },
+    "profile_preview_bar": {
+      "customize_button": "Tilpas",
+      "hide_bar": "Skjul bjælke",
+      "navigate_to_admin": "Naviger til administratoren",
+      "previewing": "Du ser en forhåndsvisning av:",
+      "saved_at": "Lagret den {{date}} kl. {{time}}",
+      "viewing": "Du ser:",
+      "not_available": "Profildata er ikke tilgjengelig",
+      "close_preview": "Lukk forhåndsvisning",
+      "actions_button": "Handlinger"
+    },
+    "settings": {
+      "loading_accessibility_message": "Laster inn siden med innstillinger",
+      "title": "Innstillinger",
+      "log_out_everywhere": {
+        "title": "Logg ut overalt",
+        "description": "Hvis du har mistet en enhet eller har sikkerhetsmessige bekymringer, må du logge av overalt for å beskytte kontoen din.",
+        "button": "Logg ut overalt",
+        "warning_message": "Du vil også bli logget ut på denne enheten."
+      }
+    },
+    "date": {
+      "humanize": {
+        "lessThanOneYearAgo": "{{date}} kl. {{time}}",
+        "lessThanOneMinuteAgo": "Akkurat nå",
+        "lessThanOneWeekAgo": "{{weekday}} kl. {{time}}",
+        "yesterday": "I går kl. {{time}}",
+        "today": "I dag kl. {{time}}",
+        "tomorrow": "I morgen kl. {{time}}",
+        "lessThanOneWeekAway": "{{weekday}} kl. {{time}}",
+        "lessThanOneYearAway": "{{date}} kl. {{time}}",
+        "lessThanOneHourAgo": {
+          "one": "{{count}} minutt siden",
+          "other": "{{count}} minutter siden"
+        }
+      }
+    },
+    "active_inspector": {
+      "extension": {
+        "select": "Velg utvidelsen med navnet {{extensionName}}",
+        "unselect": "Fjern valget av utvidelsen med navnet {{extensionName}}",
+        "move_down": "Flytt utvidelsen til neste plassering",
+        "move_up": "Flytt utvidelsen til forrige plassering",
+        "remove": "Fjern utvidelsen",
+        "move_down_tooltip": "Flytt til neste plassering",
+        "move_up_tooltip": "Flyt til forrige plassering",
+        "remove_tooltip": "Fjern"
+      }
+    },
+    "editor": {
+      "link_new_tab_confirmation": "Denne lenken kan ikke åpnes i redigeringsprogrammet. Den åpnes i et nytt vindu ({{resolved_to_link}}). Klikk OK for å fortsette."
+    },
+    "throttle": {
+      "too_many_attempts": {
+        "message": "For mange forsøk",
+        "description": "Prøv igjen om et par minutter"
+      }
+    },
+    "shop_ads": {
+      "title": "Eksklusive tilbud fra Shop",
+      "subtitle": "Tilgjengelig i en begrenset periode",
+      "button": "Utforsk på Shop",
+      "previous_button": "Forrige",
+      "next_button": "Neste"
+    },
+    "knowledge_base": {
+      "self_serve_returns": {
+        "enabled": "Kundene kan selv be om og administrere returer.",
+        "disabled": "Kundene skal kontakte butikkseieren for å be om retur."
+      }
     }
   }
 }
