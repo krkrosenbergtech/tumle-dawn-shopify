@@ -3901,7 +3901,95 @@
         "empty_state": "Intet kjøpsordrenummer",
         "modal_po_number_input_label": "Køpsordrenummer",
         "modal_po_number_input_max_length_error": "Ordrenumrene kan maksimalt være på {{maxLength}} tegn.",
-        "save": "Edelsten"
+        "save": "Edelsten",
+        "title": "Kjøpsordrenr. {{poNumber}}"
+      }
+    },
+    "errors": {
+      "address_deletion_error": {
+        "description": "Det oppstod et problem med å slette denne adressen. Prøv igjen, eller oppdater siden."
+      },
+      "addresses_loading_issue": {
+        "description": "Forbindelsesfeil. Kontroller internettforbindelsen din, og prøv igjen."
+      },
+      "banner_title": {
+        "one": "Det er {{count}} feil",
+        "other": "Det er {{count}} feil"
+      },
+      "failed_address_creation": {
+        "description": "Det oppstod et problem under opprettelsen av adressen din. Oppdater siden, eller sjekk internettforbindelsen din."
+      },
+      "failed_address_update": {
+        "description": "Det oppstod et problem under oppdateringen av adressen din. Oppdater siden, eller sjekk internettforbindelsen din."
+      },
+      "no_access_to_locations": {
+        "description": "Du har ikke tilgang til noen lokasjoner."
+      },
+      "not_found": {
+        "description": "Kontroller nettadressen, eller prøv igjen om noen få minutter.",
+        "title": "Det oppstod en feil under innlasting av denne siden"
+      },
+      "order_not_found": {
+        "description": "Denne bestillingen finnes ikke, eller du har ikke tillatelse til å se den.",
+        "title": "Ordren ble ikke funnet"
+      },
+      "profile_update_error": {
+        "description": "Det oppstod et problem under oppdateringen av profilen din. Oppdater siden, eller sjekk internettforbindelsen din."
+      },
+      "retry_action_label": "Prøv igjen",
+      "load_orders_error": {
+        "title": "Kunne ikke laste inn ordre",
+        "description": "Prøv igjen, eller kom tilbake senere.",
+        "retry_button": "Prøv igjen"
+      },
+      "load_paypal_error": {
+        "description": "Det er et problem under innlastingen av PayPal. Prøv igjen."
+      },
+      "load_extension_error": {
+        "title": "Feil",
+        "description": "Oppdater siden, eller prøv igjen om et par minutter.",
+        "refresh_button": "Oppdater side"
+      },
+      "logout_everywhere": {
+        "description": "Noe gikk galt under utlogging. Prøv igjen."
+      },
+      "resend_link": {
+        "too_many_requests": "For mange forespørsler. Prøv igjen senere.",
+        "generic": "Mislykket anmodning"
+      },
+      "profile_name_update_error": {
+        "description": "Det oppstod et problem under oppdatering av navnet ditt. Oppdater siden, eller sjekk internettforbindelsen din."
+      },
+      "load_address_form_error": {
+        "title": "Adresseformularen ble ikke lastet inn",
+        "description": "Adresseformularen ble ikke lastet inn.",
+        "refresh_button": "Oppdater siden"
+      }
+    },
+    "payment_methods": {
+      "title": "Betalingsmetoder",
+      "add_payment_method_button": "Legg til betalingsmetode",
+      "payment_details": {
+        "title": "Informasjon om betalingsmetode",
+        "payment_method_expiring_on": "Der utløper {{expiryDate}}",
+        "preauthorized_payments": "Forhåndsgodkjente betalinger",
+        "close_payment_modal": "Lukk",
+        "close_payment_modal_accessibility_label": "Lukk vinduet med informasjon om betalingsmetode",
+        "payment_method_not_found_error": "Betalingsmetoden kunne ikke finnes",
+        "payment_details_loading": "Laster inn informasjon om betalingsmetoden",
+        "pre_authorized_payments": "Forhåndsgodkjente betalinger",
+        "total_amount_of_subscription_line_items_left": "og {{total}} mer",
+        "total_amount_of_subscription_line_items_left_accessibility_label": "{{totalItems}} varer i alt, viser {{totalItemsToDisplay}} varer.",
+        "next_payment_due": "Neste forfalte betaling: {{dueDateInMonthDayYear}}",
+        "edit_payment_method_button": "Rediger",
+        "edit_payment_method_button_accessibility_label": "Rediger betalingsmetoden, der slutter på {{lastDigits}}",
+        "credit_card_details_accessibility_label": "der slutter med {{lastDigits}}",
+        "billing_title": "Faktureringsadresse",
+        "card_info_title": "Kortoplysninger",
+        "payment_method_expired_on": "Utløper den {{expiryDate}}",
+        "loading_shop_pay": "Laster Shop Pay",
+        "invalid_payment_method": "Ugyldig betalingsmetode",
+        "invalid_payment_method_message": "Bruk et nytt kredittkort for å fortsette å motta kommende bestillinger."
       }
     }
   }
