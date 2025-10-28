@@ -2314,7 +2314,93 @@
         "estimated_wait_time": {
           "calculating": "Beregnet forventet ventetid",
           "less_than_one": "Anslått ventetid: Under 1 minutt",
-          "one": "Forventet ventetid: {{count}} minut"
+          "one": "Forventet ventetid: {{count}} minut",
+          "other": "Forventet ventetid: {{count}} minutter"
+        },
+        "last_checked": "(Senest kontrollert: {{time}})",
+        "footer": {
+          "heading": "Ikke oppdater denne siden, da den oppdateres automatisk.",
+          "body": "Varer i din handlekurv er ikke reservert før du fullfører betalingen."
+        },
+        "too_many_attempts": {
+          "message": "For mange forsøk",
+          "description": "Prøv vennligst igjen om et par minutter"
+        }
+      },
+      "cart_checkout_validation": {
+        "runtime_error": "Det var et problem med å behandle forespørselen din. Kontakt butikkeieren."
+      },
+      "deliverability": {
+        "not_deliverable": {
+          "title": {
+            "one": "Ingen tilgjengelig levering for %{count} vare",
+            "other": "Ingen tilgjengelig levering for %{count} varer"
+          },
+          "message": {
+            "one": "Denne varen fjernes fra din handlekurv fordi det ikke finnes noen tilgjengelige leveringsmetoder for din adresse.",
+            "other": "Disse varer fjernes fra din handlekurv, fordi det ikke finnes noen tilgjengelige leveringsmetoder for din adresse."
+          },
+          "label": "Ingen levering"
+        }
+      },
+      "no_address_location": {
+        "title": "Lokasjon uten adresse",
+        "header": "Du har ikke noen leveringsadresse for denne lokasjonen",
+        "message": "Kontakt oss for å legge til en adresse for denne lokasjonen for å fullføre betalingsprosessen.",
+        "email_us_button_label": "Send oss en e-post",
+        "alt_header": "Manglende leveringsadresse"
+      },
+      "order_errors": {
+        "creation_failure": "Det oppstod et problem under opprettelsen av bestillingen din. Prøv igjen, eller kontakt oss for å få mer informasjon.",
+        "network_failure": "Din ordre kunne ikke sendes på grunn av en nettverksfeil. Sjekk internettforbindelsen din, og prøv igjen.",
+        "inventory_reservation_failure": "Noen varer er ikke lenger tilgjengelige."
+      },
+      "session_errors": {
+        "session_not_unique": "Det oppstod et problem med behandlingen av bestillingen din. Oppdater denne siden for å gå tilbake til butikken.",
+        "session_already_finished": "Denne bestillingen er allerede sendt. Du kan gå tilbake til butikken for å starte en ny bestilling."
+      },
+      "pickup_point": {
+        "location_is_currently_closed": "Lukket",
+        "business_hours": "Åpningstider",
+        "title": "Afhentningssted",
+        "or": "eller",
+        "search_button": "Søk",
+        "selector_tabs": "Velger for hentested",
+        "selector_tab_map": "Kort",
+        "selector_tab_list": "Liste",
+        "could_not_resolve_address": "Din adresse kunne ikke bli funnet. Prøv igjen, eller bruk en annen adresse",
+        "no_pickup_points_near_you": "Det ble ikke funnet noen hentesteder i nærheten av den valgte adressen",
+        "no_pickup_points_near_location": "Det ble ikke funnet noen hentesteder i nærheten av din posisjon",
+        "no_pickup_points_found": "Det ble ikke funnet noen hentesteder",
+        "paginator": {
+          "next_accessibility_label": "Neste side",
+          "previous_accessibility_label": "Forrige side",
+          "header": {
+            "one": "Viser %{first}-%{last} av %{count} poeng",
+            "other": "Viser %{first}-%{last} av %{count} poeng"
+          },
+          "selected_pickup_point_label": {
+            "one": "%{pickup_point_index} av %{count} sted",
+            "other": "%{pickup_point_index} av %{count} steder"
+          },
+          "selected_page": {
+            "one": "%{first}‑%{last} av %{count} sted",
+            "other": "%{first}‑%{last} av %{count} steder"
+          }
+        },
+        "number_of_pickup_points_near_location": {
+          "one": "%{count} hentesteder i nærheten av din posisjon",
+          "other": "%{count} hentesteder i nærheten av din posisjon"
+        },
+        "change": "Skift lokasjon",
+        "waiting_on_pickup_point_location_notice": "Søker etter hentesteder...",
+        "geolocation": {
+          "shared_location_button": "Bruk min lokasjon",
+          "errors": {
+            "unsuported_by_browser": "Geolokalisering støttes ikke av nettleseren din. Prøv igjen, eller bruk en annen nettleser.",
+            "permission_not_allowed": "Tillat deling av din lokasjon.",
+            "permission_denied": "Kunne ikke finne din lokasjon. Prøv igjen."
+          }
         }
       }
     }
