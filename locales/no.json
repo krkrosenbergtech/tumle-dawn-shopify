@@ -4189,6 +4189,64 @@
       "laser": "Laser",
       "storecredit": "Tilgodebevis",
       "bogus": "Fiktiv"
+    },
+    "enable_javascript": "For å se kontoen din må du aktivere JavaScript i nettleserinnstillingene dine eller logge inn i en annen nettleser.",
+    "ui_components": {
+      "closeNotification": "Lukk",
+      "expandNotification": "Se flere",
+      "closeModal": "Lukk",
+      "submit": "Send",
+      "processing": "Behandler …",
+      "increase": "Øk {{type}}",
+      "decrease": "Senk {{type}}",
+      "minimumReached": "Du har nådd minimumsgrensen på {{value}}",
+      "maximumReached": "Du har nådd maksimumsgrensen på {{value}}",
+      "january": "Januar",
+      "february": "Februar",
+      "march": "Mars",
+      "april": "april",
+      "may": "Maj",
+      "june": "Juni",
+      "july": "Juli",
+      "august": "august",
+      "september": "September",
+      "october": "Oktober",
+      "november": "November",
+      "december": "Desember",
+      "monday": "Mandag",
+      "tuesday": "Tirsdag",
+      "wednesday": "Onsdag",
+      "thursday": "Torsdag",
+      "friday": "Fredag",
+      "saturday": "Lørdag",
+      "sunday": "Søndag",
+      "mondayAbbreviation": "Ma",
+      "tuesdayAbbreviation": "Ti",
+      "wednesdayAbbreviation": "På",
+      "thursdayAbbreviation": "Til",
+      "fridayAbbreviation": "Fr",
+      "saturdayAbbreviation": "Lø",
+      "sundayAbbreviation": "Sø",
+      "showNextMonth": "Vis neste måned, {{month}} {{year}}",
+      "showPreviousMonth": "Vis tidligere måned, {{month}} {{year}}",
+      "rangeStart": "Start på intervall",
+      "inRange": "Innenfor intervallet",
+      "rangeEnd": "Slutning på intervallet",
+      "autocompleteOptionsAvailable": {
+        "one": "{{count}} vare tilgjengelig",
+        "other": "{{count}} varer tilgjengelige"
+      },
+      "removeItem": "Fjern {{label}}",
+      "removeTag": "Fjern tag",
+      "month": {
+        "one": "måned",
+        "other": "måneder"
+      },
+      "mapClusterTitle": {
+        "one": "En klynge på {{number}} markør",
+        "other": "En klynge på {{number}} markører"
+      },
+      "expandSheet": "Utvid"
     }
   }
 }
