@@ -2155,7 +2155,67 @@
       "tips": {
         "title": "Legg til tips",
         "description": "Vis din støtte til teamet hos %{shop_name}",
-        "presets_description": "Velg en prosent for tips"
+        "presets_description": "Velg en prosent for tips",
+        "custom_label": "Tilpassede drikkepenge",
+        "add_tip": "Legg til tips",
+        "update_tip": "Oppdater tips",
+        "message": "Takk! Vi setter pris på det.",
+        "no_tip_label": "Ingen"
+      },
+      "open_graph_meta_tag": {
+        "title_with_products": {
+          "zero": "Kjøp %{product_name}",
+          "one": "Kjøp %{product_name} og %{count} annen vare",
+          "other": "Kjøp %{product_name} og %{count} andre varer"
+        }
+      },
+      "localized_fields": {
+        "additional_information": {
+          "title": "Ytterligere opplysninger",
+          "tax_credential_br": "CPF/CNPJ",
+          "shipping_credential_br": "CPF/CNPJ",
+          "shipping_credential_kr": "Personlig toldkode",
+          "shipping_credential_cn": "Resident ID-nummer",
+          "tax_credential_it": "Codice Fiscale (valgfri)",
+          "tax_email_it": "PEC (valgfri)",
+          "tax_credential_cl": "RUT",
+          "shipping_credential_cl": "RUT",
+          "tax_credential_co": "Cédula/IVA",
+          "tax_credential_type_co": "Type ID-kort",
+          "shipping_credential_co": "Cédula/IVA",
+          "shipping_credential_type_co": "Type ID-kort",
+          "tax_credential_cr": "Identifikasjonsnummer/RUT",
+          "shipping_credential_cr": "Identifikasjonsnummer/RUT",
+          "tax_credential_ec": "CI/RUC/IVA",
+          "shipping_credential_ec": "CI/RUC/IVA",
+          "tax_credential_gt": "NIT/IVA",
+          "shipping_credential_gt": "NIT/IVA",
+          "tax_credential_id": "NPWP",
+          "shipping_credential_id": "NPWP",
+          "tax_credential_my": "TIN/registreringsnummer",
+          "shipping_credential_my": "TIN/registreringsnummer",
+          "shipping_credential_mx": "RFC",
+          "tax_credential_mx": "RFC",
+          "tax_credential_type_mx": "Skatteregime",
+          "tax_credential_use_mx": "Bruk av CFDI",
+          "tax_credential_py": "CI/RUC/IVA",
+          "shipping_credential_py": "CI/RUC/IVA",
+          "tax_credential_pe": "DNI/RUC/CE",
+          "shipping_credential_pe": "DNI/RUC/CE",
+          "tax_credential_pt": "NIF/IVA",
+          "shipping_credential_pt": "NIF/IVA",
+          "tax_credential_es": "DNI/NIF",
+          "shipping_credential_es": "DNI/NIF",
+          "shipping_credential_tw": "Nationalt id-nummer/moms",
+          "tax_credential_tr": "Tyrkias republikks identitetsnummer/MVA",
+          "shipping_credential_tr": "Tyrkias republikks identitetsnummer/MVA"
+        }
+      },
+      "post_purchase": {
+        "page_title": "Etter kjøp",
+        "title": "Etter kjøp",
+        "escape_confirmation": "Du har betalt for din ordre.",
+        "escape_action": "Se ordrebekreftelse ›"
       }
     }
   }
