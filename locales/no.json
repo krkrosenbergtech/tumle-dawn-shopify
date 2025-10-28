@@ -4481,6 +4481,76 @@
     "skip_to_product_info": "Gå til produktoplysninger",
     "total_reviews": "anmeldelser i alt",
     "star_reviews_info": "{{ rating_value }} av {{ rating_max }} stjerner",
-    "collapsible_content_title": "Innhold som kan skjules"
+    "collapsible_content_title": "Innhold som kan skjules",
+    "complementary_products": "Supplerende produkter"
+  },
+  "blogs": {
+    "article": {
+      "blog": "Blogg",
+      "read_more_title": "Les mer: {{ title }}",
+      "comments": {
+        "one": "{{ count }} kommentar",
+        "other": "{{ count }} kommentarer"
+      },
+      "moderated": "Vær oppmerksom på at kommentarer må godkjennes før de publiseres.",
+      "comment_form_title": "Send inn en kommentar",
+      "name": "Navn",
+      "email": "E-postadresse",
+      "message": "Kommentar",
+      "post": "Skriv kommentar",
+      "back_to_blog": "Tilbake til bloggen",
+      "share": "Del denne artikkelen",
+      "success": "Din kommentar er blitt publisert! Takk!",
+      "success_moderated": "Din kommentar er blitt publisert. Den blir publisert om litt, da bloggen vår er under tilsyn."
+    }
+  },
+  "onboarding": {
+    "product_title": "Eksempel på produkttittel",
+    "collection_title": "Navnet på din kollektion"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "LEGG I KURV",
+      "description": "Beskrivelse",
+      "on_sale": "HALLOWEEN TILBUD",
+      "quantity": {
+        "label": "Antall",
+        "input_label": "Antall for {{ product }}",
+        "increase": "Øk antallet for {{ product }}",
+        "decrease": "Reduser antallet for {{ product }}",
+        "minimum_of": "Minimum på {{ quantity }}",
+        "maximum_of": "Maksimum på {{ quantity }}",
+        "multiples_of": "Intervaller på {{ quantity }}",
+        "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> i handlekurven",
+        "note": "Se mengderegler",
+        "min_of": "Min. {{ quantity }}",
+        "max_of": "Maks. {{ quantity }}"
+      },
+      "price": {
+        "from_price_html": "Fra {{ price }}",
+        "regular_price": "Normalpris",
+        "sale_price": "Utsalgspris",
+        "unit_price": "Stykpris"
+      },
+      "share": "Del dette produktet",
+      "sold_out": "Utsolgt",
+      "unavailable": "Ikke tilgjengelig",
+      "vendor": "Forhandler",
+      "video_exit_message": "{{ title }} åpner video i full skjerm i samme vindu.",
+      "xr_button": "Se den i ditt område",
+      "xr_button_label": "Se den i dine omgivelser – laster inn varen i et utvidet virkelighetsvindu",
+      "pickup_availability": {
+        "view_store_info": "Se butiksopplysninger",
+        "check_other_stores": "Kontroller tilgjengelighet i andre butikker",
+        "pick_up_available": "Henting er tilgjengelig",
+        "pick_up_available_at_html": "Henting er tilgjengelig på <span class=\"color-foreground\">{{ location_name }}</span>",
+        "pick_up_unavailable_at_html": "Henting er ikke tilgjengelig på <span class=\"color-foreground\">{{ location_name }}</span> for øyeblikket",
+        "unavailable": "Tilgjengelighet for henting kunne ikke lastes inn",
+        "refresh": "Oppdater"
+      },
+      "media": {
+        "open_media": "Åpne mediet {{ index }} i modus"
+      }
+    }
   }
 }
