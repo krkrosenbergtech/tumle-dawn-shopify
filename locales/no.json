@@ -537,7 +537,73 @@
         "free_total_label": "Gratis",
         "shipping_address": "Leveringsadresse",
         "pick_up_locations": "Hentested",
-        "pickup_point_method_definition": "Send til hentested"
+        "pickup_point_method_definition": "Send til hentested",
+        "retail_method_definition": "Detaillevering",
+        "none_method_definition": "Ingen levering",
+        "subscription_pickup_information": "Denne leveringsmetoden gjelder for alle varer i denne bestillingen og for alle fremtidige bestillinger for dette abonnementet.",
+        "ship_to_address": "Send til adresse",
+        "pick_up_from_store": "Afhentning i butikk",
+        "company_location_no_address_banner": "Ordrer som skal sendes til lokasjoner uten adresse, vil bli sendt til gjennomgang."
+      },
+      "customer_account": {
+        "not_user_label": "Er du ikke %{first_name}?",
+        "have_an_account_label": "Har du en konto?",
+        "sign_in_link_label": "Logg inn",
+        "sign_out_link_label": "Logg ut",
+        "save_my_information_label": "Lagre denne informasjonen for raskere utsjekking neste gang",
+        "invalid_address": "Den valgte adressen er ugyldig. %{update_address_link}, eller velg en annen adresse.",
+        "incomplete_address": "Den valgte adressen er ufullstendig. %{update_address_link} eller velg en annen adresse.",
+        "rollup_label": "Konto",
+        "invalid_shipping_method_summary": "Velg en gyldig leveringsadresse for å se de tilgjengelige leveringsmetodene",
+        "saved_address_option_link": "Bruk en lagret adresse",
+        "saved_address_modal_title": "Bruk min lagrede adresse",
+        "saved_address_option_description": {
+          "one": "Du har {{count}} lagret adresse.",
+          "other": "Du har {{count}} gemte adresser."
+        },
+        "rollup_accessibility_label": "Muligheter for kontoer"
+      },
+      "stock": {
+        "page_title": "Inventarproblemer",
+        "title": "Ikke på lager",
+        "items_unavailable_notice": "Noen varer er ikke lenger tilgjengelige.",
+        "product_column_header": "Produkter",
+        "quantity_column_header": "Antall",
+        "price_column_header": "Pris",
+        "status_column_header": "Status",
+        "removed_from_cart_notice": "Fjernet fra handlekurv",
+        "sold_out_label": "Utsolgt",
+        "reduced_label": "Redusert",
+        "reduced_with_quantity_label": "Kun %{quantity_available} igjen",
+        "remove_from_cart_button_label": "Fjern fra handlekurv",
+        "continue_shopping_button_label": "Fortsett å handle",
+        "go_back_to_cart_button_label": "Gå tilbake til min handlekurv",
+        "remove": "Fjern",
+        "empty_cart_label": "Din handlekurv er tom",
+        "quantity_update": {
+          "page_title": "Oppdatering av antall",
+          "title": "Oppdatering av antall",
+          "description": "De tilgjengelige antallene av disse varene har endret seg og blitt oppdatert i handlekurven din."
+        },
+        "unpurchasable_product": {
+          "title": "Produkt, der ikke kan kjøpes",
+          "header": "Noen varer ble fjernet fra handlekurven din",
+          "message": "Disse varer kan ikke kjøpes av B2B-kunder.",
+          "status_column_header": "Ikke tilgjengelig"
+        },
+        "unpurchasable_product_generic": {
+          "title": "Produkt, der ikke kan kjøpes",
+          "header": "Det er fjernet noen varer fra handlekurven din",
+          "message": "Disse varer er ikke tilgjengelige.",
+          "status_column_header": "Ikke tilgjengelig"
+        },
+        "unshippable_product": {
+          "title": "Ingen levering tilgjengelig",
+          "header": {
+            "one": "Ingen levering tilgjengelig for %{count} vare",
+            "other": "Ingen levering tilgjengelig for %{count} varer"
+          }
+        }
       }
     }
   }
