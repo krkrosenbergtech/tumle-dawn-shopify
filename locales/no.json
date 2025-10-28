@@ -3753,7 +3753,85 @@
         "search": "Søk etter lokasjoner",
         "clear_search": "Rydd søkningen",
         "try_new_search": "Prøv en ny søkekjøring",
-        "search_location_title": "Velg en lokasjon"
+        "search_location_title": "Velg en lokasjon",
+        "selection_continue_button": "Fortsett",
+        "description_switch_later": "Du kan alltid bytte senere",
+        "title_choose_location": "Velg en lokasjon"
+      },
+      "addresses": {
+        "add_billing_address_button": "Legg til faktureringsadresse",
+        "add_billing_address_section_accessibility_label": "Legg til faktureringsadresse",
+        "add_shipping_address_button": "Legg til leveringsadresse",
+        "add_shipping_address_section_accessibility_label": "Legg til leveringsadresse",
+        "billing_address_card_title": "Faktureringsadresse",
+        "cancel_adding_billing_address_accessibility_label": "Avbryt tillegg av faktureringsadresse",
+        "cancel_adding_shipping_address_accessibility_label": "Avbryt tillegg av leveringsadresse",
+        "save_new_billing_address_accessibility_label": "Lagre faktureringsadresse",
+        "save_new_shipping_address_accessibility_label": "Velg leveringsadresse",
+        "shipping_address_card_title": "Leveringsadresse"
+      },
+      "orders": {
+        "draft_order_list": {
+          "hide_all": "Skjul alle",
+          "show_all": "Vis alle",
+          "hide_all_accessibility_label": "Skjul alle ordrer under gjennomgang",
+          "show_all_accessibility_label": "Vis alle ordrer under gjennomgang",
+          "title": "Afventer",
+          "pagination": {
+            "nav_accessibility_label": "Navigasjonsknapper for ordre under gjennomgang"
+          },
+          "show_all_orders_in_review": "Vis alle ordrer under gjennomgang",
+          "show_less_orders_in_review": "Vis færre ordrer under gjennomgang",
+          "pending_tab_accessibility_label": {
+            "no_pending_orders": "Du har ingen ventende ordrer",
+            "pending_orders": {
+              "one": "Du har {{count}} ventende ordre",
+              "other": "Du har {{count}} ventende ordre"
+            },
+            "more_than_pagination_length": "Du har mer enn {{count}} ventende ordre"
+          },
+          "pending_orders_count_more_than_pagination_length": "Mer enn {{count}}"
+        },
+        "order_list_column_headers_location": "Lokasjon",
+        "order_list_column_headers_contact": "Kontakt",
+        "removed_company_contact_tooltip": "Fjernet fra firma",
+        "order_list_column_headers_status": "Status"
+      },
+      "draft_order_details": {
+        "draft_order_subtitle": "Bekreftet {{date}} fra ordren {{draftOrderName}}",
+        "loading": "Laster inn ordreopplysninger",
+        "loading_finished_accessibility_message": "Ordreopplysningene er blitt lastet inn",
+        "payment_status": {
+          "draft": {
+            "description": "Betalingsdetaljene bestemmes, når ordren bekreftes.",
+            "title": "Betalingen er ikke forfalt ennå",
+            "in_review": {
+              "description": "Betalingsdetaljene bestemmes, når ordren bekreftes.",
+              "title": "Betalingen er ikke forfalt ennå"
+            },
+            "submitted": {
+              "description": "Send inn betaling for å bekrefte denne bestillingen.",
+              "title": "Betal for å bekrefte",
+              "deposit": {
+                "title": "Betalingen er forfalt",
+                "due_later": "Vilkårene for saldoen er i henhold til {{translatedName}}, og saldoen forfalder {{dueDate}}.",
+                "due_on_fulfillment": "Saldoen forfaller når alle varer i denne bestillingen er klare.",
+                "due_on_receipt": "Du mottar en faktura på restsaldoen.",
+                "due_on_date": "Saldoen forfaller {{dueDate}}."
+              }
+            },
+            "deposit": {
+              "due_later": "{{depositAmount}} skal betales når din bestilling er bekreftet. Betalingsbetingelsene for saldoen vil være {{translatedName}}.",
+              "due_on_fulfillment": "{{depositAmount}} skal betales når din bestilling er bekreftet. Saldoen forfaller når bestillingen er klar.",
+              "due_on_receipt": "{{depositAmount}} skal betales når bestillingen din er bekreftet. Restbeløpet forfaller senere.",
+              "due_on_date": "{{depositAmount}} skal betales når bestillingen din er bekreftet. Restbeløpet forfaller {{dueDate}}."
+            }
+          },
+          "paid": {
+            "description": "Din ordre er fullt betalt.",
+            "title": "Betalt"
+          }
+        }
       }
     }
   }
