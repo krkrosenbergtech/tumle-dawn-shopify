@@ -3829,9 +3829,79 @@
           },
           "paid": {
             "description": "Din ordre er fullt betalt.",
-            "title": "Betalt"
-          }
+            "title": "Betalt",
+            "title_with_date": "Betalt den {{date}}"
+          },
+          "pay_now": "Betal nå",
+          "title": "Betalingsstatus",
+          "pending": {
+            "banner_overdue": {
+              "one": "Din betaling er forfalt med {{count}} dag",
+              "other": "Din betaling er forfalt med {{count}} dager"
+            },
+            "banner_due": {
+              "one": "Din betaling forfaller om {{count}} dag",
+              "other": "Din betaling forfaller om {{count}} dager"
+            },
+            "banner_due_today": "Betalingen din forfaller i dag",
+            "title": "Betaling forfalt",
+            "title_with_date": "Forfalt betaling: {{date}}",
+            "description_overdue": "Din betaling er forfalt.",
+            "description_partially_paid": "Denne bestillingen ble delvis betalt. Du har en restsaldo.",
+            "description_authorized": "Din betalingsmetode vil bli belastet på forfallsdatoen. Du kan også velge å betale nå.",
+            "title_due_on_receipt": "Betalingen forfaller ikke ennå",
+            "description_due_on_receipt": "Du mottar en faktura når betalingen forfaller.",
+            "title_due_on_fulfillment": "Betalingen forfaller ved klargjøring",
+            "description_due_on_fulfillment": "Betalingen forfaller når alle varer i denne bestillingen er klare.",
+            "description_waiting_for_manual_payment": "Denne bestillingen har en ventende betaling. Saldoen oppdateres når betalingen er mottatt.",
+            "description_due_on_receipt_partially_paid": "Denne bestillingen ble delvis betalt. Du har en restsaldo. Du mottar en faktura når betalingen forfaller.",
+            "description_due_on_fulfillment_partially_paid": "Denne bestillingen ble delvis betalt. Du har en restsaldo. Betalingen forfaller når alle varer i denne bestillingen er klargjort."
+          },
+          "refund": {
+            "title": "Refundert",
+            "title_with_date": "Refunderet den {{date}}",
+            "description_full_refund": "Du mottok en full refusjon for denne bestillingen.",
+            "description_single_refund": "Du mottok en delvis refusjon for denne bestillingen.",
+            "description_multiple_refunds": "Du mottok delvise refusjoner for denne bestillingen."
+          },
+          "canceled": {
+            "title": "Betaling avbrutt",
+            "description": "Du er ikke blitt belastet."
+          },
+          "pay_now_accessibility_label": "Betal nå for ordren {{orderName}}"
+        },
+        "subtitle": "Sendt den {{date}}",
+        "title": "Ordre {{name}}",
+        "order_timeline": {
+          "expand_events_label": "Vis detaljer",
+          "expand_events_accessibility_label": "Vis ordrekladdens opplysninger",
+          "hide_events_label": "Skjul detaljer",
+          "hide_events_accessibility_label": "Skjul ordrekladdens opplysninger"
         }
+      },
+      "payment_methods": {
+        "payment_delete": {
+          "description_without_replacement": "Denne betalingsmetoden vil ikke lenger være tilgjengelig for fremtidige kjøp fra dette stedet.",
+          "description_with_replacement": "Hvis du sletter denne betalingsmetoden, påvirker det forhåndsgodkjente betalinger for dette stedet. Erstatt den med en alternativ betalingsmetode for å fortsette å motta kommende bestillinger."
+        },
+        "payment_details": {
+          "order_label": "Ordren {{name}}",
+          "draft_label": "Ordrekladden {{name}}"
+        }
+      },
+      "purchase_order_number": {
+        "add_accessibility_label": "Legg til kjøpsordrenummer",
+        "add_modal_title": "Legg til kjøpsordrenummer",
+        "cancel": "Annuller",
+        "close_modal_accessibility_label": "Lukk modus med kjøpsordrenummer",
+        "discard": "Fortryd",
+        "discard_changes_modal_title": "Vil du forkaste endringene?",
+        "edit_accessibility_label": "Rediger kjøpsordrenummer",
+        "edit_modal_title": "Rediger kjøpsordrenummer",
+        "empty_state": "Intet kjøpsordrenummer",
+        "modal_po_number_input_label": "Køpsordrenummer",
+        "modal_po_number_input_max_length_error": "Ordrenumrene kan maksimalt være på {{maxLength}} tegn.",
+        "save": "Edelsten"
       }
     }
   }
