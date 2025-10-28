@@ -3160,6 +3160,74 @@
         "orders_title": "Bekreftet",
         "pagination": {
           "nav_accessibility_label": "Navigasjonsknapper til ordrer",
+          "next": "Neste",
+          "next_accessibility_label": "Neste ordrer",
+          "previous": "Forrige",
+          "previous_accessibility_label": "Forrige ordrer",
+          "load_more": "Last inn mer",
+          "load_more_accessibility_label": "Last inn flere bestillinger"
+        },
+        "sort_by": "Sorter etter: {{option}}",
+        "sort_hide_options_accessibility_label": "Skjul sorteringsmulighetene for bekreftede ordre.",
+        "sort_show_options_accessibility_label": "Vis sorteringsmulighetene for bekreftede ordre.",
+        "sort_title": "Sortér",
+        "sort": {
+          "date": {
+            "newest": "Nyest til eldst",
+            "oldest": "Eldst til nyest"
+          },
+          "location": {
+            "ascending": "Lokasjon (A-Å)",
+            "descending": "Lokasjon (Å-A)"
+          },
+          "order_number": {
+            "ascending": "Ordrenummer (lav til høy)",
+            "descending": "Ordrenummer (høy til lav)"
+          },
+          "order_total": {
+            "ascending": "Ordrer i alt (lav til høy)",
+            "descending": "Ordrer i alt (høy til lav)"
+          }
+        },
+        "one_images_accessibility_label": "Ordren inneholder {{lineItemName1}}",
+        "two_images_accessibility_label": "Ordren inneholder {{lineItemName1}}, {{lineItemName2}}",
+        "three_images_accessibility_label": "Ordren inneholder {{lineItemName1}}, {{lineItemName2}}, {{lineItemName3}}",
+        "four_images_accessibility_label": "Ordren inneholder {{lineItemName1}}, {{lineItemName2}}, {{lineItemName3}}, {{lineItemName4}}",
+        "no_filtered_results_description": "Fjern eller juster filtre for å se dine ordrer",
+        "no_filtered_results_title": "Ingen filtrerte resultater",
+        "estimated_shortform": "Forventet d. {{date}}",
+        "payment_status": {
+          "list_view": {
+            "overdue": "Forfalden",
+            "due": "Forfaller {{date}}",
+            "due_today": "Forfaller i dag",
+            "due_without_date": "Forfalden",
+            "due_on_fulfillment": "Forfalder ved klargjøring",
+            "pay_to_confirm": "Betal for å bekrefte",
+            "payment_not_due": "Ikke forfalt ennå",
+            "paid": "Betalt"
+          },
+          "gallery_view": {
+            "overdue": "Betaling er forsinket",
+            "due": "Forfalden betaling: {{date}}",
+            "due_today": "Betaling forfaller i dag",
+            "due_without_date": "Betaling forfalt",
+            "due_on_fulfillment": "Betalingen forfaller ved klargjøring",
+            "pay_to_confirm": "Betal for å bekrefte",
+            "payment_not_due": "Betalingen er ikke forfalt ennå"
+          }
+        },
+        "sort_currently_sorted_by_accessibility_label": "For øyeblikket sortert etter: {{option}}",
+        "carousel": {
+          "one_products_accessibility_label": "Ordren inneholder {{lineItemName1}} (antall {{lineItemQuantity1}})",
+          "two_products_accessibility_label": "Ordren inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}})",
+          "three_products_accessibility_label": "Ordren inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}}), {{lineItemName3}} (antall {{lineItemQuantity3}})",
+          "four_products_accessibility_label": "Ordren inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}}), {{lineItemName3}} (antall {{lineItemQuantity3}}), {{lineItemName4}} (antall {{lineItemQuantity4}})",
+          "five_products_accessibility_label": "Ordren inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}}), {{lineItemName3}} (antall {{lineItemQuantity3}}), {{lineItemName4}} (antall {{lineItemQuantity4}}), {{lineItemName5}} (antall {{lineItemQuantity5}})",
+          "six_products_accessibility_label": "Bestillingen inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}}), {{lineItemName3}} (antall {{lineItemQuantity3}}), {{lineItemName4}} (antall {{lineItemQuantity4}}), {{lineItemName5}} (antall {{lineItemQuantity5}}), {{lineItemName6}} (antall {{lineItemQuantity6}})",
+          "six_and_more_products_accessibility_label": "Bestillingen inneholder {{lineItemName1}} (antall {{lineItemQuantity1}}), {{lineItemName2}} (antall {{lineItemQuantity2}}), {{lineItemName3}} (antall {{lineItemQuantity3}}), {{lineItemName4}} (antall {{lineItemQuantity4}}), {{lineItemName5}} (antall {{lineItemQuantity5}}), {{lineItemName6}} (antall {{lineItemQuantity6}}) og mer",
+          "view_order_details": "Se ordreoplysninger",
+          "previous": "Forrige",
           "next": "Neste"
         }
       }
