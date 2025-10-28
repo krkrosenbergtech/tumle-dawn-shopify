@@ -3570,7 +3570,73 @@
         "pickup": "Henting",
         "pickup_location": "Hentested",
         "pickup_point": "Avhentingssted"
-      }
+      },
+      "paid_with_shop_pay_installments_card": {
+        "paid_with_shop_pay_installments": "Betalt med Shop Pay Avbetaling",
+        "description": "Hold styr på din betalingsplan med påminnelser i Shop-appen.",
+        "payment_reminders_button": "Få betalingspåminnelser",
+        "desktop_qr_code_content": {
+          "title": "Skann etter påminnelser",
+          "description": "Få påminnelser om dine ratebetalinger med Shop."
+        }
+      },
+      "order_details": "Ordreoplysninger",
+      "contact_information": "Kontaktinformasjon",
+      "login_to_view_all_order_details": "Logg inn for å se alle ordredetaljer.",
+      "log_in": "Logg inn",
+      "paid_amount": "Betalt",
+      "remaining_amount": "Resterende",
+      "order_details_skeleton_accessibility_label": "Logg inn for å se alle ordredetaljer.",
+      "tip": "Tips",
+      "logged_in_account_no_permission_to_order": "Du er logget inn som {{email}}. Denne kontoen har ikke tillatelse til å administrere denne bestillingen.",
+      "log_in_to_a_different_account": "Logg inn på en annen konto",
+      "duties": "Toll",
+      "ok_duties_tooltip": "Denne bestillingen sendes fra et annet land, så det er lagt til toll på din totale bestilling.",
+      "error_duties_tooltip": "Denne bestillingen sendes fra et annet land, så det kan bli krevd toll og skatter ved levering.",
+      "zero_duties_tooltip": "Denne bestillingen sendes fra et annet land. Det påløper ingen toll ved levering.",
+      "group_title_label": "En del av: {{groupTitle}}",
+      "fees": {
+        "restocking_fee": "Returgebyr",
+        "return_shipping_fee": "Returlevering"
+      },
+      "vat_invoices": {
+        "title": "Momsfakturaer"
+      },
+      "taxes_included": "Inklusive {{amount}} i skatt",
+      "duties_and_taxes_included": "Det samlede beløpet inkluderer toll og skatter. Ingen ekstra gebyrer ved levering.",
+      "grouped_view_components": {
+        "expand_line_items": "Vis {{count}} varer",
+        "collapse_line_items": "Skjul {{count}} varer",
+        "line_item_summary": "{{refundableQuantity}} x {{productTitle}}",
+        "line_item_summary_accessibility_label": "{{productTitle}}, antall: {{refundableQuantity}}",
+        "line_item_summary_list_accessibility_label": "Varer i sampakken {{productTitle}}"
+      },
+      "cash_rounding": "Avrunding ved kontant",
+      "adjusted_payment": "Justert betaling",
+      "adjusted_total": "Justert totalbeløp",
+      "login_card": {
+        "log_in": "Logg inn",
+        "link_expired": "Linket er utløpt",
+        "resend_link_only": "For å se dine ordreopplysninger må du få tilsendt en ny lenke til e-posten eller telefonnummeret som ble brukt ved betaling.",
+        "resend_link_and_login": "For å se dine ordreopplysninger må du logge inn eller sende en ny lenke til den e-postadressen eller det telefonnummeret som ble brukt ved betaling.",
+        "resend_link": "Send ny link"
+      },
+      "link_sent": "Linket er sendt",
+      "view_controls": {
+        "gallery": "Galleri",
+        "list": "Liste"
+      },
+      "company_and_location": "Firma og lokasjon",
+      "due_on_date": "Forfaller den {{date}}",
+      "due_on_fulfillment": "Forfalder ved klargjøring",
+      "due_on_receipt": "Forfaller ved mottakelse",
+      "group_title_label_with_parent": "For: {{groupTitle}}"
+    },
+    "addresses": {
+      "add_button": "Legg til adresse",
+      "address_deleted_notification": "Adressen ble slettet",
+      "cancel_adding_address_accessibility_label": "Avbryt tillegg av adresse",
+      "cancel_deletion_button": "Annuller"
     }
   }
 }
