@@ -3091,7 +3091,77 @@
         "edit_accessibility_label": "Rediger profil",
         "email_help_text": "Mail kan ikke redigeres",
         "first_name": "Fornavn",
-        "last_name": "Etternavn"
+        "last_name": "Etternavn",
+        "phone_number_help_text": "Telefonnummer kan ikke redigeres",
+        "save": "Edelsten",
+        "save_accessibility_label": "Lagre profil",
+        "title": "Profil",
+        "no_name_provided_accessibility_label": "Intet navn tilføjet",
+        "email": "E-postadresse",
+        "errors": {
+          "name_too_long": "{{fieldName}} er for lang (maks 255 tegn)",
+          "name_cannot_contain_url": "{{fieldName}} må ikke inneholde en nettadresse",
+          "name_cannot_contain_html_tags": "{{fieldName}} må ikke inneholde HTML-tagger",
+          "email_cant_be_blank": "Mailadressen må ikke være tom",
+          "invalid_email_format": "Angi en gyldig e-postadresse"
+        },
+        "editable_email_help_text": "Denne e-postadressen brukes til pålogging og ordreoppdateringer."
+      },
+      "profile_update_confirmation_message": "Profilen er oppdatert",
+      "title": "Profil",
+      "people": {
+        "pagination": {
+          "load_more": "Last inn mer",
+          "load_more_accessibility_label": "Last inn flere personer",
+          "loading_accessibility_label": "Laster inn personer"
+        }
+      },
+      "add_button": "Legg til",
+      "verify_new_email_modal": {
+        "title": "Bekreft e-postadresse",
+        "description": "Angi koden som er sendt til {{email}}",
+        "one_time_password_label": "6-sifret kode",
+        "email_resend_button": "Gjenutsend kode",
+        "email_resend_button_accessibility_label": "Send bekreftelseskode på nytt",
+        "verify_button": "Bekreft",
+        "verify_button_accessibility_label": "Bekreft engangskode",
+        "cancel_button": "Annuller",
+        "cancel_button_accessibility_label": "Avbryt redigering av e-postadresse",
+        "email_resend_button_success_toast_message": "Bekreftelseskoden er sendt",
+        "email_resend_button_error_banner_message": "Bekreftelseskoden kunne ikke sendes"
+      },
+      "email_update_success_modal": {
+        "title": "Bekreft e-postadresse",
+        "description": "E-postadressen ble oppdatert. Omdirigerer til pålogging."
+      },
+      "email_update_confirmation_message": "E-postadressen er oppdatert til {{email}}"
+    },
+    "orders": {
+      "list_layout_accessibility_label": "Layoutinnstillinger",
+      "list_title": "Ordrer",
+      "order_list": {
+        "column_headers": {
+          "total": "Totalt",
+          "order": "Ordre",
+          "actions_accessibility_label": "Handlinger",
+          "products_accessibility_label": "Produkter"
+        },
+        "delivered": "Leveret den {{date}}",
+        "empty_state_order_source_description": "Det er kun ordrer, som er avgitt av {{email}}, som vises her.",
+        "empty_state_subtitle": "Gå til butikken for å legge inn en bestilling.",
+        "empty_state_title": "Ingen ordrer ennå",
+        "estimated_delivery": "Forventet {{date}}",
+        "items": {
+          "one": "{{count}} vare",
+          "other": "{{count}} varer"
+        },
+        "order_link": "Se ordre {{name}}",
+        "order_number": "Ordre {{name}}",
+        "orders_title": "Bekreftet",
+        "pagination": {
+          "nav_accessibility_label": "Navigasjonsknapper til ordrer",
+          "next": "Neste"
+        }
       }
     }
   }
