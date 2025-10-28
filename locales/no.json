@@ -793,7 +793,73 @@
           "label": "%{price}/stk."
         },
         "updated_shipping_method": "Oppdatert leveringsmetode: %{shipping_method}",
-        "discount_not_found": "Kunne ikke finne en gyldig rabattkode som matcher den inntastede koden"
+        "discount_not_found": "Kunne ikke finne en gyldig rabattkode som matcher den inntastede koden",
+        "total_savings": "Samlede besparelser",
+        "return_restocking_fee_label": "Returgebyr",
+        "return_shipping_fee_label": "Returlevering",
+        "enter_shipping_address": "Angi leveringsadresse",
+        "shipping_discount_title": "Leveringsrabat",
+        "discount_code_applied": "Rabattkoden ble brukt",
+        "gift_card_applied": "Gavekortet ble brukt",
+        "duties_included_label": "Det samlede beløpet inkluderer skatter og toll. Ingen ytterligere belastning ved levering.",
+        "deferred_balance_info": {
+          "title": "Saldo på {{amount_due}} skal betales {{due_at}}",
+          "due_on_fulfillment_title": "Saldo på {{amount_due}} skal betales etter klargjøring"
+        },
+        "eligible_customer_missing_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong>-rabatkode krever en kvalifisert kunde",
+        "subtotal_label_with_quantity": {
+          "one": "Delsum · %{count} vare",
+          "other": "Delsum · %{count} varer"
+        },
+        "cost_table_item_column_header": "Vare",
+        "cost_table_value_column_header": "Verdi",
+        "product_image_quantity_label": "Antall",
+        "more_items_modal": {
+          "clear_search": "Rydd søkningen",
+          "empty_results": "Det ble ikke funnet noen resultater for “%{searchText}”. Kontroller stavemåten, eller bruk et annet ord eller uttrykk.",
+          "number_items_shown": "%{shownNumber} av %{totalNumber} varer",
+          "search_item": "Søk"
+        },
+        "number_items": {
+          "one": "%{count} vare",
+          "other": "%{count} varer"
+        },
+        "view_all_items": {
+          "one": "Se %{count} vare",
+          "other": "Se alle %{count} varer"
+        },
+        "price_before_discount_aria_text": "Opprinnelig pris",
+        "price_after_discount_aria_text": "Pris med rabatt",
+        "discount_code_aria_text": "Rabatkode",
+        "pickup_unavailable_banner_body": {
+          "ship_to_address": "Send til adresse",
+          "ship_to_address_instead_html": "%{link} i stedet"
+        },
+        "pickup_unavailable_banner_title": {
+          "one": "Det finnes ingen butikker med varen din",
+          "other": "Det finnes ingen butikker med varene dine"
+        },
+        "deposit_label": "Depositum",
+        "total_due_today_label": "Samlet betaling i dag",
+        "total_due_later_label": "Samlet betaling senere",
+        "discount_code_allocations_mismatch": "Rabattkoden<strong style=\"text-transform:uppercase\">%{code}</strong> er endret. Gå gjennom handlekurven din, og prøv igjen.",
+        "deferred_total_due_date_label_next": "Forfaller %{date}",
+        "total_due_label": "Beløp til betaling",
+        "total_price_label": "Samlet pris",
+        "for_add_on": "For: %{group_title}",
+        "unconfirmed_label": "Ikke bekreftet",
+        "total_paid_label": "Totalt betalt",
+        "from_shop_heading": "Fra %{shop_name}",
+        "from_other_stores_heading": "Fra andre butikker",
+        "add_discount_or_gift_card": "Legg til rabattkode eller gavekort",
+        "order_discounts_apply_to_local_shop": "Ordrerabatter gjelder kun for varer fra %{shop_name}",
+        "gift_cards_apply_to_local_shop": "Gavekort gjelder kun for varer fra %{shop_name}",
+        "estimated_taxes_label_short": "Estimert"
+      },
+      "shipping": {
+        "title": "Levering",
+        "shipping_method_title": "Leveringsmetode",
+        "waiting_on_rate_notice": "Henter tilgjengelige leveringspriser ..."
       }
     }
   }
