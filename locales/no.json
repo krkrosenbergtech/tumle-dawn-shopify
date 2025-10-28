@@ -354,7 +354,71 @@
           },
           "fx_reconciliation_override": {
             "shop_currency_mismatch": "Det mottatte beløpet skal være i butikkvalutaen."
+          },
+          "checkout_source": {
+            "revoked": "Denne betalingsside er ikke lenger tilgjengelig."
           }
+        },
+        "full_price": "Full pris:",
+        "title": "Betaling – {{shopName}}",
+        "full_title": "{{pageTitle}} – {{shopName}} – betaling",
+        "loading_title": "Betaling – {{shopName}}",
+        "google_map_title": "Google-kort",
+        "submit_order_button_label": "Send ordre",
+        "submit_for_review_button_label": "Send til gjennomgang",
+        "submit_for_review_notice_label": "Betalingen forfaller ikke før bestillingen din er gjennomgått",
+        "continue_to_payment_plans_button_label": "Fortsett til betalingsplaner",
+        "back_button_label": "Returnering",
+        "choose_delivery_strategy": "Velg en leveringsmetode",
+        "autocomplete_zero_item": "Ingen tilgjengelige varer",
+        "autocomplete_powered_by_google": "Drevet av {{brandName}}",
+        "submit": "Send",
+        "processing": "Behandler …",
+        "stepper": {
+          "increase": "Øk {{type}}",
+          "decrease": "Sænk {{type}}",
+          "minimum_reached": "Du har nådd minimumsgrensen på {{value}}",
+          "maximum_reached": "Du har nådd maksimumsgrensen på {{value}}"
+        },
+        "remove_item": "Fjern %{label}",
+        "remove_tag": "Fjern tag",
+        "dates": {
+          "weekdays": {
+            "monday": "Mandag",
+            "tuesday": "Tirsdag",
+            "wednesday": "Onsdag",
+            "thursday": "Torsdag",
+            "friday": "Fredag",
+            "saturday": "Lørdag",
+            "sunday": "Søndag"
+          },
+          "weekdays_abbreviation": {
+            "monday": "Ma",
+            "tuesday": "Ti",
+            "wednesday": "På",
+            "thursday": "Til",
+            "friday": "Fr",
+            "saturday": "Lø",
+            "sunday": "Sø"
+          },
+          "months": {
+            "january": "Januar",
+            "february": "Februar",
+            "march": "Mars",
+            "april": "april",
+            "may": "Maj",
+            "june": "Juni",
+            "july": "Juli",
+            "august": "august",
+            "september": "September",
+            "october": "Oktober",
+            "november": "November",
+            "december": "Desember"
+          }
+        },
+        "datepicker": {
+          "show_previous_month": "Vis tidligere måned, {{month}} {{year}}",
+          "show_next_month": "Vis neste måned, {{month}} {{year}}"
         }
       }
     }
