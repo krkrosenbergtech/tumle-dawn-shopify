@@ -3229,7 +3229,71 @@
           "view_order_details": "Se ordreoplysninger",
           "previous": "Forrige",
           "next": "Neste"
-        }
+        },
+        "show_order_actions_accessibility_label": "Vis ordrehandlinger for ordren {{name}}",
+        "empty_state_title_for_pending_orders": "Ingen ventende ordrer",
+        "more_than_four_products_accessibility_label": "Ordren inneholder {{lineItemName1}}, {{lineItemName2}}, {{lineItemName3}} og {{numberOfAdditionalProducts}} ytterligere produkter",
+        "plus_more_products": "+{{numberOfAdditionalProducts}} produkter",
+        "order_status_message": {
+          "list_view": {
+            "view_order_for_details": "Se opplysninger på ordren",
+            "estimated_delivery": "Forventet {{date}}",
+            "last_updated": "Sist oppdatert den {{date}}"
+          },
+          "table_view": {
+            "estimated_delivery": "Est. levering {{date}}"
+          }
+        },
+        "more_than_three_products_accessibility_label": "Ordren inkluderer {{lineItemName1}}, {{lineItemName2}} og {{numberOfAdditionalProducts}} ytterligere produkter.",
+        "filter_title": "Filtrer",
+        "filter": {
+          "clear_section": "Rydd seksjon",
+          "clear_all": "Rydd alt",
+          "apply": "Bruk",
+          "date": {
+            "start_date": "Startdato",
+            "end_date": "Sluttdato",
+            "title": "Ordredato",
+            "today": "I dag",
+            "last_7_days": "Siste 7 dager",
+            "last_30_days": "Siste 30 dager",
+            "last_90_days": "Seneste 90 dager",
+            "last_365_days": "Seneste 12 måneder",
+            "custom": "Tilpasset"
+          }
+        },
+        "no_order_banner": "Opprett en ordre for å teste utvidelsen din på ordrestatussiden.",
+        "location_filter_picker": {
+          "all_location": "Alle lokasjoner",
+          "current_location": "Aktuell lokasjon",
+          "switch_view": "Skift visning"
+        },
+        "empty_state_with_location_title": "Ingen ordrer for {{locationName}}"
+      },
+      "order_status": {
+        "canceled_label": "Annullert",
+        "canceled_title": "Ordren din er blitt kansellert",
+        "come_back": "Gå tilbake til denne siden for å se oppdateringer av forsendelsesstatusen din.",
+        "company_tracking_number": "{{company}}-sporingsnummer:",
+        "confirmed_label": "Bekreftet",
+        "confirmed_title": "Din ordre er bekreftet",
+        "delivered_label": "Levert",
+        "estimated_delivery": "Forventet {{date}}",
+        "in_review_label": "Under gjennomgang",
+        "in_review_title": "Din ordre blir gjennomgått",
+        "no_tracking_number": "Det finnes ikke noe sporingsnummer for denne forsendelsen.",
+        "on_its_way_label": "På vei",
+        "out_for_delivery_label": "Ute til levering",
+        "resume_tracking": "Fortsett sporing",
+        "submitted_label": "Sendt",
+        "track_shipment": "Spor forsendelse",
+        "request_return": "Anmod om returnering",
+        "attempted_delivery_label": "Forsøkt levering",
+        "preparing_for_shipping_label": "Klargjøres til levering",
+        "ready_for_pickup_label": "Klar til henting",
+        "ready_for_pickup_description": "Disse varene er klare til henting. Ta med din ordrebekreftelse når du henter din ordre.",
+        "picked_up_label": "Afhentet",
+        "submitted_description": "Gå gjennom bestillingen og betalingsinformasjonen."
       }
     }
   }
