@@ -2082,6 +2082,80 @@
         },
         "review_and_confirm_title": "Gå gjennom og bekreft",
         "account_more_actions": "Flere handlinger for denne konto"
+      },
+      "marketing": {
+        "accept_marketing_checkbox_label": "Send e-poster med nyheter og tilbud",
+        "unsubscribe": {
+          "title": "Du har avmeldt",
+          "description": "Du vil ikke motta flere kurvpåminnelser fra oss."
+        },
+        "accept_sms_checkbox_label": "Send sms-beskjeder til meg om nyheter og tilbud",
+        "sms": {
+          "disclaimer": {
+            "privacy_policy": "Politikk om beskyttelse av persondata",
+            "terms_of_service": "Servicevilkår",
+            "description_html": "Ved å registrere deg via sms godtar du å motta automatiserte markedsføringsmeldinger, inkludert påminnelser om handlekurver, på det angitte telefonnummeret. Samtykke er ikke en betingelse for kjøp. Svar STOPP for å melde deg av. Svar HJELP for å få hjelp. Meldingsfrekvensen kan variere. Det kan påløpe sms- og datakostnader. Se vår %{privacy_policy_link} og %{terms_of_service_link}.",
+            "description_transactional_html": "Du kan motta tekstmeldinger om ordrebekreftelse og oppdateringer angående levering. Svar STOPP for å melde deg av. Svar HJELP for å få hjelp. Hyppigheten av meldinger kan variere. Det kan påløpe SMS- og datakostnader. Se vår %{privacy_policy_modal_link} og %{terms_of_service_modal_link}."
+          },
+          "mobile_phone_number": "Mobilnummer",
+          "get_offers_by_text": "Få tilbud via sms"
+        },
+        "post_accept_marketing_checkbox_label": "Du abonnerer på å motta nyheter og tilbud via e-post",
+        "pending_accept_marketing_checkbox_label": "Sjekk e-posten din for å bekrefte abonnementet ditt på nyheter og tilbud",
+        "accept_shop_pay_marketing_checkbox_label": "Meld meg på nyheter og tilbud fra denne butikken",
+        "disclaimer": {
+          "privacy_policy": "Politikk om beskyttelse av persondata",
+          "terms_of_service": "Servicevilkår"
+        }
+      },
+      "shop_policies": {
+        "refund_policy": "Refusjonspolitikk",
+        "privacy_policy": "Politikk om beskyttelse av persondata",
+        "terms_of_service": "Servicevilkår",
+        "legal_notice": "Juridisk meddelelse",
+        "shipping_policy": "Levering",
+        "terms_of_sale": "Salgsvilkår",
+        "subscription_policy": "Annulleringer",
+        "purchase_options_policy": "Politikk for kjøpsmuligheter",
+        "contact_information": "Kontakt",
+        "purchase_options_cancellation_policy": "Annulleringer",
+        "cookie_preferences": "Informasjonskapsler",
+        "policy_label": "Politikk",
+        "policies_label": "Politikker",
+        "select_policy_label": "Velg en politikk"
+      },
+      "notifications": {
+        "title": "Meddelelser"
+      },
+      "order_payment_collection": {
+        "custom_line_item_description": "Forfaldent beløp for ordre %{order_name}",
+        "changes_summary": {
+          "added": {
+            "one": "Lagt til",
+            "other": "La til %{count}"
+          },
+          "removed": "Fjernet",
+          "subtracted": "Fjernet %{count}",
+          "returned": "Returnerte %{count}",
+          "return_line_item_removed": "Fjernet %{count} fra returneringen"
+        },
+        "additional_payment_requested": "Det skal betales %{total_outstanding}",
+        "checkout_review_and_pay": "Din ordre %{order_name} er blitt oppdatert. Gå gjennom disse endringene, og fullfør betalingen for å bekrefte din ordre.",
+        "order_updated_on": "Din ordre ble oppdatert den %{last_edited_at}.",
+        "order_review_and_pay": "Din bestilling er blitt oppdatert. Gå gjennom og betal bestillingen for å bekrefte den.",
+        "pay_now": "Betal nå"
+      },
+      "change_currency": {
+        "credit_card_will_be_charged_html": "Det blir trukket %{amount} på kredittkortet ditt",
+        "payment_total_label": "Betaling i alt",
+        "change_currency_link": "Skift til %{currency_name}",
+        "card_provider_fx_charges_warning": "Din kortutsteder kan muligens belaste gebyrer på transaksjoner i %{currency_code}.",
+        "currency_not_supported_by_shop": "Den valgte valutaen er ikke lenger tilgjengelig. Alle priser vises nå i %{currency_code}."
+      },
+      "tips": {
+        "title": "Legg til tips",
+        "description": "Vis din støtte til teamet hos %{shop_name}",
+        "presets_description": "Velg en prosent for tips"
       }
     }
   }
