@@ -4120,9 +4120,75 @@
           "amount_label": "Beløp",
           "expirable_balance_info": "Noe av saldoen din utløper i fremtiden",
           "expirable_amount_label": "Samlet beløp som kan utløpe",
-          "expirable_amounts_info": "Beløp som utløper først, brukes først til betalingen"
-        }
+          "expirable_amounts_info": "Beløp som utløper først, brukes først til betalingen",
+          "expired_amounts_button": "Vis beløp som har utløpt",
+          "pagination": {
+            "load_more_label": "Last inn mer",
+            "load_more_accessibility_label": "Last inn flere beløp som kan utløpe"
+          },
+          "date_label": "Dato",
+          "expirable_amounts_button": "Se",
+          "event_label": "Begivenhet",
+          "events": {
+            "adjustment": "Justering",
+            "order_payment": "Ordrebetaling",
+            "order_refund": "Refusjon av ordre",
+            "payment_failure": "Betalingsfeil",
+            "payment_returned": "Betaling returnert",
+            "order_cancellation": "Avbestilling av ordre",
+            "tax_finalization": "Færdigbehandling av skatt"
+          }
+        },
+        "expirable_amounts_label": "Beløp som kan utløpe"
+      },
+      "three_d_secure": {
+        "title": "3D Secure"
+      },
+      "pay_pal": {
+        "iframe_title_accessibility_label": "Legg til betalingsmetoden PayPal",
+        "loading_accessibility_message": "Laster PayPal"
+      },
+      "card_update_consent_subscriptions": "Denne betalingsmetoden lagres for fremtidige kjøp og kan brukes til gjentatte eller utsatte kjøp.",
+      "add_payment_method_dropdown": {
+        "bank_account_consent": "Når du legger til en betalingsmetode, gir du tillatelse til at kortet ditt eller bankkontoen din belastes ved fremtidige kjøp du godkjenner, inntil du avbryter."
+      },
+      "replacement_payment_method_title": "Erstatningsbetalingsmetode",
+      "bank_account": {
+        "loading_accessibility_message": "Knapp til bankkonto lastes inn",
+        "iframe_title_accessibility_label": "Oppsett av bankkonto",
+        "display_name": "Bankkonto",
+        "generic_error": "Bankkontoen kunne ikke legges til. Prøv igjen senere."
+      },
+      "update_payment_method": {
+        "title": "Oppdater betalingsmetode",
+        "button_title": "Oppdater",
+        "billing_address": "Faktureringsadresse",
+        "disclaimer": "Denne betalingsmetoden lagres for fremtidige kjøp og kan brukes til gjentatte eller utsatte kjøp.",
+        "error_message": "Betalingsmetoden kunne ikke oppdateres",
+        "current": "Nuværende"
       }
+    },
+    "payment_method_brands": {
+      "visa": "Visa",
+      "mastercard": "Mastercard",
+      "shoppay": "Shop Pay",
+      "applepay": "Apple Pay",
+      "googlepay": "Google Pay",
+      "paypal": "PayPal",
+      "americanexpress": "American Express",
+      "discover": "Oppdag",
+      "dinersclub": "Diners Club",
+      "jcb": "JCB",
+      "elo": "Elo",
+      "visaelectron": "Visa Electron",
+      "maestro": "Maestro",
+      "forbrugsforeningen": "Forbrugsforeningen",
+      "dankort": "Dankort",
+      "hipercard": "Hipercard",
+      "unionpay": "UnionPay",
+      "laser": "Laser",
+      "storecredit": "Tilgodebevis",
+      "bogus": "Fiktiv"
     }
   }
 }
