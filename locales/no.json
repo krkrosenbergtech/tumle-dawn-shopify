@@ -1771,7 +1771,65 @@
         "delivered_title": "Din ordre er levert",
         "delivered_description_html": "Din bestilling er levert til adressen du har oppgitt. %{contact_us}, hvis du ikke har mottatt den eller opplever andre problemer.",
         "contact_us": "Kontakt oss",
-        "contact_us_lowercase": "kontakt oss"
+        "contact_us_lowercase": "kontakt oss",
+        "contact_us_html": "Trenger du hjelp? %{contact_us}",
+        "updated_time": "Oppdatert %{time_ago} siden",
+        "failure": "Ikke levert",
+        "failed_title": "Din ordre kunne ikke leveres",
+        "failed_contact_merchant": "Kontakt %{company} for å avtale levering.",
+        "failed_contact_merchant_no_company": "Kontakt oss for å avtale levering.",
+        "non_shippable_title": "Din ordre er fullført",
+        "login_title": "Logg inn for å se alle ordredetaljer",
+        "login_description": "Du kan finne ordrenummeret ditt i kvitteringen du har mottatt via e-post.",
+        "login_description_phone": "Du kan finne ordrenummeret i kvitteringen du mottok via tekstmelding.",
+        "login_not_customer_html": "Ikke %{name}? Du kan %{link}",
+        "login_reorder_link_text": {
+          "one": "kjøp også dette produktet",
+          "other": "kjøp også disse produktene"
+        },
+        "customer_information_hidden_fields_message": "Logg inn for å se alle kundeopplysninger.",
+        "cancelled_title": "Ordren din er blitt kansellert",
+        "cancelled_description": "Din ordre ble kansellert den %{date}. Kontakt oss hvis du har spørsmål.",
+        "order_number_label": "Ordrenummer",
+        "customer_validation_error": "Skriv inn en gyldig e-postadresse eller et ordrenummer.",
+        "customer_validation_error_phone": "Tast inn et gyldig telefonnummer eller ordrenummer.",
+        "login": "Logg inn",
+        "unfulfilled_items_title": "Klargjøres til levering",
+        "unfulfilled_items_description": "Vi er i gang med å klargjøre disse varene for levering.",
+        "marker": {
+          "current": "Forsendelsens aktuelle lokasjon",
+          "shipping": "Leveringsadresse"
+        },
+        "fulfillment": {
+          "fulfilled_table_title": "Varer i denne forsendelsen",
+          "unfulfilled_table_title": "Varer, der klargjøres til levering",
+          "product_image_label": "Produktbilde",
+          "description_label": "Beskrivelse",
+          "quantity_label": "Antall"
+        },
+        "order_updates_description_missing": "Du mottar ikke oppdateringer angående levering.",
+        "order_updates_subscribe_to_email_notifications": "Få oppdateringer vedrørende levering via e-post",
+        "order_updates_subscribe_to_email_or_phone_notifications": "Få oppdateringer vedrørende levering via e-post eller sms",
+        "order_updates_subscribe_to_phone_notifications": "Få oppdateringer vedrørende levering via sms",
+        "order_updates_submit_subscription": "Send inn",
+        "track_shipment": "Følg forsendelse",
+        "order_status_confirmed_order_with_email_pick_up": "Du mottar en e-post når bestillingen din er klar for henting.",
+        "order_status_confirmed_order_with_phone_pick_up": "Du mottar en sms når bestillingen din er klar for henting.",
+        "order_status_confirmed_order_with_email_and_phone_pick_up": "Du mottar en e-post og en sms når bestillingen din er klar for henting.",
+        "pick_up_in_store_marker": {
+          "current": "Forsendelsens aktuelle lokasjon",
+          "shipping": "Hentested"
+        },
+        "thank_you_confirmed_order_with_email_pick_up": "Du mottar en e-post når bestillingen din er klar for henting.",
+        "thank_you_confirmed_order_with_phone_pick_up": "Du mottar en sms når bestillingen din er klar for henting.",
+        "thank_you_confirmed_order_with_email_and_phone_pick_up": "Du mottar en e-post når bestillingen din er klar for henting.",
+        "ready_for_pickup_title": "Ordren din er klar for henting",
+        "ready_for_pickup_description": "Din ordre er klar for henting. Ta med ordrebekreftelsen din når du henter ordren.",
+        "picked_up_title": "Din ordre er hentet",
+        "picked_up_description_html": "Din ordre ble hentet på %{location_name} den %{date}.",
+        "other_options": "Andre muligheter",
+        "shop_phone_description": "Du mottar en sms med en lenke til Shop-appen, så du kan spore bestillingen din.",
+        "ready_for_delivery_title": "Din ordre er klar til levering"
       }
     }
   }
