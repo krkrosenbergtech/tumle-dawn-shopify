@@ -2559,9 +2559,75 @@
             "shipping_address": "Skriv inn en gyldig leveringsadresse",
             "billing_address": "Skriv inn en gyldig faktureringsadresse",
             "shipping_option": "Velg et gyldig leveringsalternativ",
-            "email": "Skriv inn en gyldig e-postadresse"
-          }
+            "email": "Skriv inn en gyldig e-postadresse",
+            "zone": "Angi en gyldig stat/provins",
+            "postal_code": "Angi et gyldig postnummer",
+            "reduction_code": "Skriv inn en gyldig rabattkode eller et gyldig gavekort",
+            "billing_must_match_shipping": "Skal matche leveringsadressen",
+            "phone": "Skriv inn et gyldig telefonnummer",
+            "emirate": "Angi et gyldig emirat",
+            "billing_zone": "Angi en gyldig stat/provins for faktureringsadressen",
+            "billing_phone": "Angi et gyldig telefonnummer for faktureringsadressen",
+            "billing_zip": "Angi et gyldig postnummer for faktureringsadressen"
+          },
+          "missing": {
+            "first_name": "Skriv inn fornavn",
+            "last_name": "Skriv inn etternavn",
+            "address1": "Skriv inn adresse",
+            "address2": "Skriv inn leilighet, romnummer osv.",
+            "city": "Skriv inn by",
+            "province": "Skriv inn stat/provins",
+            "country": "Velg et land/et område",
+            "zip": "Skriv inn postnummer",
+            "phone": "Oppgi et telefonnummer",
+            "billing_first_name": "Angi et fornavn for faktureringsadressen",
+            "billing_address1": "Oppgi en faktureringsadresse",
+            "billing_address2": "Angi leilighet, etasje osv. for faktureringsadressen",
+            "billing_city": "Angi en by for faktureringsadressen",
+            "billing_province": "Velg stat/provins for faktureringsadressen",
+            "billing_zip": "Oppgi postnummer for faktureringsadressen",
+            "contact_info": "Oppgi kontaktinformasjon"
+          },
+          "formatting": {
+            "name_contains_emojis": "Slett emoji fra navnet ditt",
+            "postal_code_contains_emoji": "Slett emoji fra postnummeret ditt",
+            "first_name_too_long": "Fornavnet inneholder for mange bokstaver",
+            "last_name_too_long": "Etternavnet inneholder for mange bokstaver",
+            "address_too_long": "Adresselinjen er for lang"
+          },
+          "select_different_shipping_address_to_resolve_errors": "Din leveringsadresse er ugyldig. Velg en annen leveringsadresse, eller bruk en ny.",
+          "unavailable_terminal": {
+            "instructions": "{{walletName}} er ikke tilgjengelig for bestillingen din for øyeblikket. Velg en annen betalingsmetode for å fortsette kjøpet ditt."
+          },
+          "discount_code": "Denne rabatkoden kan ikke brukes. Gå gjennom koden din, og prøv igjen."
+        },
+        "redirection_notice": "Når du har klikket på \"{{buttonLabel}}\", vil du bli videresendt til {{walletName}} for å fullføre kjøpet ditt sikkert.",
+        "return_to_checkout": "Tilbake til betaling",
+        "scrim": {
+          "continue_purchase_in_window": "Fortsett kjøpet ditt i {{walletName}}-vinduet",
+          "and_return_to_checkout": "og gå tilbake til betalingen",
+          "cancel": "Annuller"
         }
+      },
+      "markets": {
+        "invalid_market_manager_error": "Gå gjennom kontaktopplysningene dine før du fullfører betalingen"
+      },
+      "store_credit_errors": {
+        "generic_error": "Det var et problem med din butikkreditt. Prøv igjen, eller last siden på nytt."
+      },
+      "note": {
+        "length_exceeds_maximum": "Reduser størrelsen på notatet til 5000 tegn eller mindre."
+      },
+      "billing": {
+        "billing_address_title": "Fakturer til",
+        "same_as_shipping": "Samme adresse som leveringsadressen",
+        "add_address": "Bruk en annen adresse",
+        "edit": "Rediger",
+        "delete": "Slett",
+        "address_more": "Flere handlinger for denne adresse",
+        "address_edit": "Rediger adresse",
+        "address_delete": "Slett adresse",
+        "address_confirm": "Er du sikker på at du vil slette denne adressen fra kontoen din?"
       }
     }
   }
