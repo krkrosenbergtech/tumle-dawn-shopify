@@ -2627,7 +2627,97 @@
         "address_more": "Flere handlinger for denne adresse",
         "address_edit": "Rediger adresse",
         "address_delete": "Slett adresse",
-        "address_confirm": "Er du sikker på at du vil slette denne adressen fra kontoen din?"
+        "address_confirm": "Er du sikker på at du vil slette denne adressen fra kontoen din?",
+        "address_form": {
+          "add_address": "Legg til adresse",
+          "save": "Edelsten",
+          "cancel": "Annuller"
+        },
+        "billing_address_rollup_accessibility_label": "Muligheter for faktureringsadresse"
+      },
+      "address_management": {
+        "confirm_address_deletion": "Er du sikker på at du vil slette adressen {{address}}?"
+      },
+      "redeemable_errors": {
+        "gift_card": {
+          "duplicate": "Gavekortet er allerede blitt brukt på bestillingen din",
+          "insufficient_funds": "Det er ikke flere penger igjen på gavekortet",
+          "expired": "Dette gavekortet er utløpt",
+          "not_available": "Dette gavekortet er ikke lenger tilgjengelig",
+          "invalid": "Skriv inn et gyldig gavekort",
+          "currency_mismatch": "Det godtas kun gavekort i %{shop_currency}",
+          "generic": "Gavekortet kunne ikke legges til betalingsprosessen",
+          "throttle_limit_exceeded": "Du har overskredet det maksimale antall forsøk. Prøv igjen senere.",
+          "no_longer_available": "Dette gavekortet kan ikke lenger brukes med denne betalingen"
+        },
+        "shop_cash": {
+          "currency_mismatch": "Valutaen er endret. Gå gjennom din Shop Cash og tilbud."
+        }
+      },
+      "vaulted": {
+        "change_button": "Skift"
+      },
+      "shop_pay_external": {
+        "errors": {
+          "problem_loading": "Det oppstod en feil under innlastingen av Shop Pay",
+          "try_again_later": "Sjekk forbindelsen din, eller lukk dette vinduet, og prøv igjen om noen minutter.",
+          "checkout_has_expired": "Din betalingsøkt er utløpt. Lukk dette vinduet, og prøv å betale igjen fra {{shopName}}."
+        },
+        "return_to_store": "Gå tilbake til {{shopName}}",
+        "return_to_store_simple": "Gå tilbake til butikken",
+        "title": "Shop Pay-betaling"
+      },
+      "company_location": {
+        "location_title": "Firmalokasjon",
+        "location_rollup_accessibility_label": "Valgmuligheter for firmalokasjon"
+      },
+      "one": {
+        "errors": {
+          "merchandise": {
+            "gift_card_price_must_be_greater_than_zero": "Gavekortprisen skal være høyere enn 0.",
+            "subtotal_limit_reached": "Det maksimale antall varelinjer er nådd.",
+            "gift_card_price_must_not_exceed_limit": "Gavekortprisen må ikke overstige %{gift_card_limit}.",
+            "signature_mismatch": "Vareunderskriften stemmer ikke overens for linje %{stable_id}."
+          }
+        }
+      },
+      "clipboard": {
+        "copied": "Kopiert",
+        "failed_to_copy": "Kunne ikke kopiere"
+      },
+      "payment_challenge_modal": {
+        "instructions": "Fullfør kjøpet ditt med din {{paymentMethod}}-kode",
+        "timer_message": "Du har {{timeLeft}} til å betale",
+        "copy_text": "Kopier {{paymentMethod}}-koden",
+        "header": "Betal med {{paymentMethod}}",
+        "qr_code": {
+          "instructions": "Fullfør kjøpet ditt med din {{paymentMethod}}-kode"
+        },
+        "external": {
+          "instructions": "Bekreft betalingen i appen din for å fullføre dette kjøpet"
+        },
+        "close": "Ta utfordringen",
+        "open_app_text": "Åpne {{paymentMethod}}-appen"
+      },
+      "artifact_errors": {
+        "artifact_dissatisfaction_without_violation": "Det oppstod et problem med behandlingen av bestillingen din. Prøv igjen om noen få minutter."
+      },
+      "merchant_instruction_errors": {
+        "empty_stable_id": "Vareinstruksjonen %{position} %{name} inneholder en tom stable-id.",
+        "invalid_stable_id_target": "Vareinstruksjonen %{position} %{name} refererer til stable-id %{stable_id}, men det stable-id er ikke i varelinjene.",
+        "duplicate_variant_id": "Vareinstruksjonen %{position} %{name} inneholder en duplisert variant-id %{variant_id}.",
+        "invalid_variant_id_target": "Vareinstruksjonen %{name} refererer til variant-id %{variant_id}, men den varianten finnes ikke i varelinjene.",
+        "invalid_price_override_target": "Vareinstruksjonen for pristilsidesettelse for varelinje %{stable_id} er ugyldig, da det er en sampakkomponent."
+      },
+      "merchandise_unavailable_in_buyer_location": {
+        "banner_title": {
+          "some_products_one": "Dette produktet er ikke tilgjengelig for levering til %{location_name}.",
+          "some_products_other": "Disse produktene er ikke tilgjengelige for levering til %{location_name}.",
+          "all_products_one": "Produktet i handlekurven din er ikke tilgjengelig for levering til %{location_name}.",
+          "all_products_other": "Produktene i handlekurven din er ikke tilgjengelige for levering til %{location_name}."
+        },
+        "missing_country_fallback": "ditt land",
+        "indeterminate_location_fallback": "din lokasjon"
       }
     }
   }
