@@ -1313,7 +1313,73 @@
           "confirmation": "Er du sikker på at du vil slette {{brandName}}, som slutter på {{lastDigits}}?",
           "cancel": "Annuller",
           "delete": "Slett"
-        }
+        },
+        "order_edit_banner_items_added": {
+          "one": "Lagt til",
+          "other": "La til %{count}"
+        },
+        "order_edit_banner_items_removed": {
+          "in_full": "Fjernet",
+          "with_quantities": "Fjernede {{delta}} av {{quantity}}"
+        },
+        "order_edit_banner_items_returned": {
+          "in_full": "Returnerte {{quantity}}",
+          "with_quantities": "Returnerte {{delta}} av {{quantity}}"
+        },
+        "saved_credit_card_actions": {
+          "edit": "Rediger",
+          "delete": "Slett"
+        },
+        "edit_credit_card_modal": {
+          "title": "Rediger kort",
+          "done": "Utført",
+          "cancel": "Annuller",
+          "description": "Du kan kun endre faktureringsadressen for kortet ditt.",
+          "fields": {
+            "default": "Angi som standard",
+            "card_number": "Kortnummer",
+            "expiry": "Utløpsdato",
+            "security_code": "Sikkerhedskode",
+            "name": "Navn på kortet",
+            "billing": "Fakturer til"
+          }
+        },
+        "payment_method": "Betalingsmetode",
+        "expired_payment_method": "Den valgte betalingsmetoden er utløpt",
+        "subscription_heading": "Abonnementsavtale",
+        "use_order_billing_address_label": "Bruk ordrenes faktureringsadresse",
+        "use_location_billing_address_label": "Bruk stedets faktureringsadresse",
+        "use_location_shipping_address_label": "Bruk stedets leveringsadresse",
+        "purchase_options_agreement_label_wallets": "Hvis du fortsetter med betalingen din, godtar du de fremtidige belastningene som er angitt på denne siden, samt oppsigelsespolitikken.",
+        "gift_card_store_credit": {
+          "add_label": "Legg til et gavekort eller tilgodebevis",
+          "manage_label": "Administrer gavekort eller tilgodebevis"
+        },
+        "saved_credit_card_cvv_verification": "Skriv inn kortets sikkerhetskode slik at det kan godkjennes.",
+        "order_edit_banner_updated_order_label": "Oppdatert ordre",
+        "afterpay_label": "Afterpay",
+        "cashapppay_label": "Cash App Betal",
+        "card_nickname_label": "Kallenavn (valgfritt)",
+        "order_edit_banner_items_return_line_item_removed": {
+          "in_full": "Fjernet fra returnering",
+          "with_quantities": "Fjernet {{delta}} fra returverdien"
+        },
+        "order_edit_banner_single_item_return_line_item_removed": "Fjernet fra returnering",
+        "order_edit_banner_multiple_items_return_line_item_removed": "Fjernet {{amount}} fra returneringen",
+        "proposed_gateway_unavailable": "Den foreslåtte betalingsgatewayen er ikke tilgjengelig",
+        "pay_in_installments_split_pay_short": "4 betalinger på %{amount}",
+        "payment_method_not_available_for_shipping_address_error": "Betalingsmetoden er ikke tilgjengelig for den valgte leveringsadressen. Velg en annen betalingsmetode.",
+        "shop_pay_ideal_unavailable_error": "iDEAL er ikke tilgjengelig for denne bestillingen. Velg en annen betalingsmetode.",
+        "paypal_disconnect": "Fjern tilknytning",
+        "paypal_wallet_label": "PayPal-tegnebok",
+        "payment_method_update_failed": "Oppdatering av betalingsmetoden mislyktes.",
+        "alternative_payment_currency_total_manual_payment_notice": "Merk: Det konverterte beløpet er %{amount_due}.",
+        "gift_cards_unavailable": "Dette gavekortet kan ikke lenger brukes på denne bestillingen og har blitt fjernet",
+        "network_card_payment_options": "Velg et kredittkortnettverk",
+        "payment_flexibility_terms_id_mismatch": "Id'erne for vilkårene for betalingsfleksibilitet stemmer ikke overens",
+        "offsite_gateway_review_page_redirect_hint": "Når du har gjennomgått bestillingen din, vil du bli videresendt til %{gateway_label}, for å fullføre kjøpet ditt sikkert.",
+        "przelewy24_label": "Przelewy24",
+        "twint_label": "TWINT"
       }
     }
   }
