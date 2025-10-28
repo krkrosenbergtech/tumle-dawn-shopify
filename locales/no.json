@@ -1379,7 +1379,73 @@
         "payment_flexibility_terms_id_mismatch": "Id'erne for vilkårene for betalingsfleksibilitet stemmer ikke overens",
         "offsite_gateway_review_page_redirect_hint": "Når du har gjennomgått bestillingen din, vil du bli videresendt til %{gateway_label}, for å fullføre kjøpet ditt sikkert.",
         "przelewy24_label": "Przelewy24",
-        "twint_label": "TWINT"
+        "twint_label": "TWINT",
+        "gift_card_checkbox_label": "Use gift card",
+        "blik_label": "Blik",
+        "simulated_express_checkout": "Lommebøker er utilgjengelige i forhåndsvisning i redigeringsprogrammet på grunn av ditt område eller din nettleser",
+        "vipps_label": "Vipps",
+        "grabpay_label": "GrabPay",
+        "kcp_creditcard_label": "KCP kredittkort",
+        "offsite_gateway_redirect_hint_no_button_label": "Når du fortsetter, vil du bli videresendt til %{gateway_label}, for å fullføre kjøpet ditt sikkert.",
+        "swish_label": "Swish",
+        "network_card_persistence_description": "Det valgte nettverket lagres med betalingsmetoden din for fremtidige transaksjoner.",
+        "usdc_label": "USDC",
+        "payment_method_incompatible_with_payment_terms": "Betalingsmetoden er inkompatibel med betalingsvilkårene.",
+        "payment_option": {
+          "accessibility_label": "Velg en betalingsmåte"
+        },
+        "billing_address_rollup_accessibility_label": "Valgmuligheter for faktureringsadresse",
+        "payment_method_rollup_accessibility_label": "Valgmuligheter for betalingsmetode",
+        "crypto_modal": {
+          "header": "Betal %{shop_name} %{total_price} USDC",
+          "error": {
+            "refresh": "Oppdater",
+            "close": "luk",
+            "sandbox_error": "Det oppstod en feil",
+            "web_component_error": "Det oppstod et problem ved innlastingen av denne siden"
+          }
+        },
+        "bank_account_type": {
+          "checking": "Kontrollerer",
+          "savings": "Besparelser"
+        },
+        "bank_account_choose": "Velg en konto for å fullføre kjøpet ditt på en sikker måte",
+        "bank_account_connect_another": "Knytt en annen bankkonto",
+        "bank_account_connect": "Tilknyt bankkonto",
+        "crypto_payment_method": {
+          "description": "Opprett en sikker forbindelse til din digitale lommebok på Base-nettverket",
+          "tooltip": "Saldoen på din digitale lommebok og din adresse vil ikke bli delt, og kun det forespurte beløpet kan bli trukket"
+        },
+        "bank_account_missing": "Bankkontoen skal være tilsluttet",
+        "usdc_cashback_title": "1 % kontant tilbakebetaling",
+        "usdc_cashback_additional_info": "Få 1 % tilbake i USDC direkte i din digitale lommebok.",
+        "usdc_cashback_terms": "Vilkår gjelder",
+        "markets_pro_disclaimer_label_express_checkout": "Når du foretar et kjøp, godtar du %{markets_pro_terms} og %{privacy_policy} for Global-e, vår internasjonale tjenesteleverandør",
+        "markets_pro_disclaimer_express_terms_and_conditions": "vilkår",
+        "markets_pro_disclaimer_express_privacy_policy": "politikk om beskyttelse av persondata",
+        "discount_show_more_warnings": {
+          "one": "Vis %{count} mer",
+          "other": "Vis %{count} mer"
+        },
+        "separate_payments_label": "Dine varer kommer fra mer enn én butikk. Du blir belastet i %{separate_payments_link}.",
+        "separate_payments_text": "separate betalinger",
+        "payments": "Betalinger",
+        "business_customer_with_bank_account_vaulting_payment_label": "Lagre denne betalingsmetoden i betalingsflyten, og gi %{company} tillatelse til å belaste kontoen din ved fremtidige kjøp som du godkjenner for denne lokasjonen, inntil du avbryter. Alle kontakter knyttet til denne lokasjonen kan bruke betalingsmetoden.",
+        "new_bank_account_disclaimer": "Når du fullfører bestillingen din, godkjenner du at %{shop_name} kan belaste kontoen nedenfor via ACH for de viste beløpene og på det viste tidspunktet.",
+        "bank_account_disclaimer": "Det kan ta opptil 4 virkedager å behandle ACH-betalinger.",
+        "bank_account_vaulted_company_location": "Bankkonto lagret for denne lokasjon",
+        "bank_account_generic_error": "Bankkontoen kunne ikke legges til. Prøv igjen senere."
+      },
+      "payment_summary": {
+        "gift_card_current_balance_notice": "Nuværende saldo %{amount}",
+        "credit_card_expires_on_notice": "Utløper den %{month}/%{year}",
+        "express_payment_gateway_label": "Ekspres",
+        "manual_payment_gateway_label": "Manuel",
+        "billing_address_title": "Faktureringsadresse",
+        "free_label": "Gratis"
+      },
+      "field_errors": {
+        "handle_phone_invalid": "Skriv inn et gyldig telefonnummer"
       }
     }
   }
