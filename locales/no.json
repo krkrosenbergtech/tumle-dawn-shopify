@@ -2401,7 +2401,87 @@
             "permission_not_allowed": "Tillat deling av din lokasjon.",
             "permission_denied": "Kunne ikke finne din lokasjon. Prøv igjen."
           }
+        },
+        "no_business_hours": "Det er ingen tilgjengelige åpningstider",
+        "open_twenty_four_hours": "Åpen døgnet rundt",
+        "address_label": "Adresse",
+        "pickup_unavailable_banner_title": {
+          "one": "Det finnes ingen hentesteder for varen din",
+          "other": "Det finnes ingen hentesteder for varene dine"
         }
+      },
+      "error_page": {
+        "terminal": {
+          "title": "Det oppstod et problem med betalingsprosessen vår",
+          "message": "Oppdater siden, eller prøv igjen om et par minutter",
+          "action": {
+            "cta": "Oppdater siden"
+          },
+          "request_id": "Anmodnings-id: {{requestId}}"
+        }
+      },
+      "notice_banner": {
+        "return_to_cart_link_text": "Gå tilbake til handlekurven",
+        "return_to_cart_to_update_quantities": "%{return_to_cart_link_text} for å oppdatere antallene",
+        "subscription_changed": "Et av abonnementene dine har endret seg.",
+        "company_location_changed": "Din handlekurv er oppdatert. Gå gjennom bestillingen din før du sender den.",
+        "violations_title": "{{violation}} mangler eller er ugyldig",
+        "individual_violations_title": {
+          "DeliveryViolations": "Leveringsadresse",
+          "PaymentViolations": "Faktureringsadresse",
+          "OtherViolations": "Ordreoplysninger",
+          "UnhandledViolations": "Ordreoplysninger"
+        },
+        "all_violations_content": "Kontakt oss via telefon eller {{emailLink}} for å oppdatere disse opplysningene og fullføre bestillingen din:",
+        "all_violations_email_link": "e-post",
+        "editable_shipping_address_violations_message_title": "Legg til denne informasjonen for å fullføre bestillingen din:",
+        "editable_shipping_address_violations_message_footer": "{{emailLink}} for å oppdatere adressen for denne lokasjonen permanent.",
+        "editable_shipping_address_violations_email_link": "Kontakt oss",
+        "company_location_changed_product_removed": "Din handlekurv har blitt oppdatert fordi noen produkter ikke er tilgjengelige på dette stedet. Gå gjennom bestillingen din før du sender den.",
+        "shipping_address_incomplete_title": "Leveringsadressen er ufullstendig",
+        "calculating_shipping": "Levering beregnes fortsatt. Prøv igjen om noen sekunder. Du har ikke blitt belastet.",
+        "calculating_taxes": "Skatt beregnes fortsatt. Prøv igjen om noen sekunder. Du har ikke blitt belastet.",
+        "generic_processing_error": {
+          "title": "Det oppstod et problem med behandlingen av bestillingen din",
+          "body": "Beløpet er ikke belastet. Prøv igjen, eller bruk en annen betalingsmetode."
+        },
+        "contact_information": {
+          "title": "Kontaktoplysninger er ugyldige",
+          "header": "{{emailLink}} for å oppdatere dine opplysninger.",
+          "email_link": "Kontakt oss"
+        },
+        "payment_method_not_available_with_payment_terms": "Den valgte betalingsmetoden er ikke lenger tilgjengelig, da betalingen for denne bestillingen nå følger {{paymentTerms}}-vilkårene",
+        "payment_method_not_available_with_fulfillment_terms": "Den valgte betalingsmetoden er ikke lenger tilgjengelig, da betalingen for denne bestillingen nå forfaller ved klargjøring",
+        "payment_method_not_available_with_fixed_terms": "Den valgte betalingsmetoden er ikke lenger tilgjengelig, da betalingen for denne bestillingen forfaller senere",
+        "payment_method_not_available_with_review_requirement": "Den betalingsmetoden du har valgt, er ikke lenger tilgjengelig, fordi betalingen forfaller når bestillingen din bekreftes."
+      },
+      "review_address_modal": {
+        "title": "Gjennomgå adresse",
+        "subtitle_no_match": "Denne adressen samsvarer ikke med noen av dine lagrede adresser.",
+        "subtitle_must_use": "Din ordre blir sendt til denne adressen.",
+        "continue": "Fortsett med denne adressen",
+        "use_saved_address": "Bruk en annen adresse",
+        "return_to_cart": "Tilbake til handlekurven",
+        "subtitle": {
+          "one": "Denne bestillingen sendes til adressen oppgitt av {{merchant}}.",
+          "other": "Denne bestillingen sendes til en adresse oppgitt av {{merchant}}. Velg leveringsadresse."
+        }
+      },
+      "marketplaces": {
+        "legal_notice": {
+          "legal_text": "Gjennomgang",
+          "link_label": "Vilkår og betingelser for {{partnerDisplayName}}"
+        }
+      },
+      "online_store_chat": {
+        "title": "Har du spørsmål? Chat med oss"
+      },
+      "local_pickup": {
+        "location_information": {
+          "one": "Det er %{count} lokasjon med lagerbeholdning i nærheten av deg",
+          "other": "Det er %{count} lokasjoner med lagerbeholdning i nærheten av deg"
+        },
+        "toggle_location": "Skift lokasjon"
       }
     }
   }
