@@ -3293,7 +3293,85 @@
         "ready_for_pickup_label": "Klar til henting",
         "ready_for_pickup_description": "Disse varene er klare til henting. Ta med din ordrebekreftelse når du henter din ordre.",
         "picked_up_label": "Afhentet",
-        "submitted_description": "Gå gjennom bestillingen og betalingsinformasjonen."
+        "submitted_description": "Gå gjennom bestillingen og betalingsinformasjonen.",
+        "last_updated": "Sist oppdatert den {{date}}",
+        "multiple_shipments_label": "Flere forsendelser",
+        "view_order_for_details": "Se opplysninger på ordren",
+        "confirmed_description_digital": "Du mottar en e-post når bestillingen din er klar.",
+        "delivered_description_gift_card": {
+          "one": "Gavekortet ble sendt via e-post.",
+          "other": "Gavekortene ble sendt via e-post."
+        },
+        "gift_card_label": {
+          "one": "Gavekort",
+          "other": "Gavekort"
+        },
+        "ready_for_pickup_location": "Din ordre er klar til henting på lokasjonen",
+        "confirmed_description_pickup": "Du mottar en e-post når bestillingen din er klar for henting.",
+        "confirmed_gift_card_additional_description": {
+          "one": "Gavekort sendes i en separat mail.",
+          "other": "Hvert gavekort sendes i en separat mail."
+        },
+        "confirmed_description_gift_card_text": "Du mottar en sms når bestillingen din er klar.",
+        "delivered_description_gift_card_text": {
+          "one": "Gavekortet ble sendt via sms.",
+          "other": "Gavekortene ble sendt via sms."
+        },
+        "confirmed_gift_card_additional_description_text": {
+          "one": "Gavekort sendes i en separat sms..",
+          "other": "Hvert gavekort sendes i en separat sms."
+        },
+        "gift_resend_success": {
+          "one": "Gavekortet ble sendt igjen",
+          "other": "Gavekortene ble sendt igjen"
+        },
+        "gift_resend_failure": {
+          "one": "Det oppstod et problem ved sendingen av gavekortet ditt igjen. Prøv igjen, eller kontakt oss.",
+          "other": "Det oppstod et problem ved sendingen av gavekortene dine igjen. Prøv igjen, eller kontakt oss."
+        },
+        "amazon_buy_with_prime": {
+          "order_tracking_link": {
+            "text": "Administrer med Amazon",
+            "new_window_disclaimer": "(åpner et nytt vindu)"
+          }
+        },
+        "attempted_to_deliver_label": "Forsøkte å levere",
+        "there_was_a_problem_label": "Det oppstod et problem",
+        "buy_with_prime_logo_accessibility_label": "Amazons logo for Kjøp med Prime",
+        "delivered": "Ankommet {{date}}",
+        "complete_label": "Fullført",
+        "multiple_statuses_label": "Flere ordrestatusser",
+        "status_timestamp": "Oppdatert {{date}}",
+        "delivery_promise": {
+          "claim_shop_cash_cta": {
+            "no_shop_app_label": "{{appDownloadLink}} for å gjøre krav på Shop Cash",
+            "has_shop_app_label": "Gjør krav på din Shop Cash",
+            "download_shop_app_label": "Last ned butikk"
+          },
+          "promise_line": {
+            "single_brand_label": "Levering støttet af",
+            "mixed_brands_label": "Garantert levering",
+            "not_delivered_by_label": "Ikke levert senest {{date}}",
+            "modal_accessibility_button_label": "Informasjon om leveringstilsagn"
+          },
+          "details_modal": {
+            "title": "Levering støttet af",
+            "modal_accessiblity_label": "Informasjon om leveringstilsagn",
+            "delivery_by_label": "Levering senest {{date}}",
+            "delivery_guaranteed_by_label": "Levering er garantert senest {{date}}",
+            "shop_cash_claim": {
+              "may_be_eligible_label": "Shop Promise garanterer rask og pålitelig levering. Send en anmeldelse til Shop Cash, hvis bestillingen din leveres for sent.",
+              "may_be_eligible_not_authorized_label": "Du er muligens kvalifisert til å kreve Shop Cash fordi denne bestillingen ble levert for sent. Logg inn for å se informasjon.",
+              "redeemed_label": "Du har allerede gjort krav på Shop Cash, fordi denne ordre ble levert sent.",
+              "expired_label": "Denne bestillingen kvalifiserer ikke for et krav om sen levering, fordi garantien på 30 dager er utløpt.",
+              "no_shop_cash_label": "Denne bestillingen kvalifiserer ikke for et krav om sen levering, fordi den ikke ble betalt med Shop Pay.",
+              "no_longer_guaranteed_label": "Disse varer støttes ikke lenger av en leveringsgaranti.",
+              "claim_shop_cash_title": "Skann for å gjøre krav på {{amount}} i Shop Cash",
+              "claim_shop_cash_description": "Du kan bruke din Shop Cash på fremtidige kjøp i Shop-appen."
+            },
+            "delivery_guarantee_label": "Garanti for levering"
+          }
+        }
       }
     }
   }
