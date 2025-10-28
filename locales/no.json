@@ -602,8 +602,76 @@
           "header": {
             "one": "Ingen levering tilgjengelig for %{count} vare",
             "other": "Ingen levering tilgjengelig for %{count} varer"
+          },
+          "message": {
+            "one": "Denne varen fjernes fra handlekurven din fordi det ikke finnes noen leveringsmetoder tilgjengelig for adressen din.",
+            "other": "Disse varer fjernes fra din handlekurv, fordi det ikke finnes noen leveringsmetoder tilgjengelig for din adresse."
+          },
+          "status_column_header": "Ingen levering"
+        },
+        "price_update": {
+          "title": "Prisopdatering",
+          "description": "Prisene for disse varene er endret og er blitt oppdatert i handlekurven din.",
+          "updated_price": "Oppdatert pris"
+        },
+        "return_to_store_label": "Gå tilbake til butikken",
+        "item_label": {
+          "one": "{{count}} vare",
+          "other": "{{count}} varer"
+        },
+        "continue_cta_label": "Fortsett betalingen",
+        "out_of_stock": {
+          "description": "Disse varer er ikke lenger tilgjengelige og har blitt fjernet fra handlekurven din.",
+          "items_unavailable": "Noen varer er ikke lenger tilgjengelige og har blitt fjernet fra handlekurven din."
+        },
+        "unfulfillable_product": {
+          "title": "Levering er ikke tilgjengelig",
+          "message": {
+            "one": "%{delivery_method} er ikke lenger tilgjengelig for denne varen.",
+            "other": "%{delivery_method} er ikke lenger tilgjengelig for disse varene."
+          },
+          "default_message": {
+            "one": "Den valgte leveringsmetoden er ikke lenger tilgjengelig for denne varen.",
+            "other": "Den valgte leveringsmetoden er ikke lenger tilgjengelig for disse varene."
           }
-        }
+        },
+        "price_and_quantity_update": {
+          "title": "Oppdatering av pris og antall",
+          "description": "Prisene og de tilgjengelige antallene av disse varene har endret seg og blitt oppdatert i handlekurven din."
+        },
+        "out_of_stock_in_context_label": "Dette produktet er ikke tilgjengelig i ditt land/område."
+      },
+      "order_summary": {
+        "title": "Ordreoversikt",
+        "order_name_label": "Ordre %{name}",
+        "shopping_cart_label": "Handlekurv",
+        "discount_title": "Rabatt",
+        "discount_label": "Rabatkode",
+        "discount_placeholder": "Rabatkode",
+        "gift_card_title": "Gavekort",
+        "gift_card_label": "Gavekort",
+        "gift_card_placeholder": "Gavekort",
+        "gift_card_and_discount_title": "Rabatkode eller gavekort",
+        "gift_card_and_discount_label": "Rabatkode eller gavekort",
+        "gift_card_and_discount_placeholder": "Rabatkode eller gavekort",
+        "remove_gift_card_label": "Fjern gavekort",
+        "remove_discount_label": "Fjern rabatt",
+        "free_shipping_discount_label": "Gratis levering",
+        "apply_discount_button_label": "Bruk",
+        "applied_discount_message": "%{amount} i rabatt på den samlede ordrepris",
+        "discount_has_been_applied": "Tilbud er blitt brukt",
+        "discount_has_been_removed": "Tilbud er blitt fjernet",
+        "gift_card_has_been_applied": "Gavekort er blitt brukt",
+        "gift_card_has_been_removed": "Gavekort er blitt fjernet",
+        "discount_already_applied": "Det er blitt brukt en rabatt på denne bestillingen. Du kan ikke bruke en rabatt til.",
+        "cart_does_not_meet_discount_requirements_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong>-rabatkoden gjelder ikke for varene du har i handlekurven din",
+        "discount_requires_customer_notice": "Skriv inn leveringsinformasjonen din for å bruke rabattkoden <strong style=\"text-transform:uppercase\">%{code}</strong>",
+        "customer_does_not_meet_discount_requirements_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong>-rabatkoden kan ikke brukes for øyeblikket",
+        "shipping_information_does_not_meet_discount_requirements_notice": "<strong style=\"text-transform:uppercase\">%{code}</strong>-rabatkoden kan ikke brukes på din leveringsadresse",
+        "customer_already_used_once_per_customer_discount_notice": "Rabattkoden <strong style=\"text-transform:uppercase\">%{code}</strong> er allerede brukt",
+        "subtotal_label": "Delsum",
+        "shipping_label": "Levering",
+        "tip_label": "Tips"
       }
     }
   }
