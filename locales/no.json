@@ -1069,7 +1069,61 @@
         "unbranded_default_description": "Klar til avsendelse",
         "prime_not_available": {
           "default": "Prime-levering er ikke tilgjengelig for din ordre. Dine forsendelsesmuligheter er blitt oppdatert."
-        }
+        },
+        "split_shipping_first_shipment_notice": "Du mottar din første ordre i %{quantity_shipments}",
+        "shipping_method_rollup_accessibility_label": "Valgmuligheter for leveringsmetode",
+        "shipping_address_rollup_accessibility_label": "Valgmuligheter for leveringsadresse"
+      },
+      "payment": {
+        "amazon_payments_label": "Amazon Pay",
+        "amazon_payments_login_hint": "Du blir bedt om å logge inn med Amazon.",
+        "amazon_payments_logout": "Logg ut av Amazon Pay",
+        "amazon_payments_failed_mfa_challenge": "Den valgte betalingsmetoden kunne ikke brukes. Velg en annen metode, eller kontakt banken din eller kortutstederen.",
+        "amazon_payments_abandoned_mfa_challenge": "Din betaling kunne ikke gjennomføres. Prøv en annen betalingsmetode, eller kontakt banken din eller kortutstederen.",
+        "amazon_payments_could_not_enqueue_authorize": "Det oppstod et problem under behandlingen av betalingen din. Prøv igjen eller bruk en annen betalingsmetode.",
+        "title": "Betaling",
+        "amount_left_to_pay_label": "Betaling forfalt:",
+        "discount_button_action_label": "Bruk rabattkode",
+        "gift_card_code_label": "Gavekortskode",
+        "apply_gift_card_button_label": "Bruk",
+        "gift_card_balance_label": "Saldo:",
+        "supported_card_brands_more_label": "og mere...",
+        "detected_card_brand": "Funnet kortmerke: {brand}",
+        "card_number_label": "Kortnummer",
+        "card_number_placeholder": "Kortnummer",
+        "card_pay_with": "Betal med:",
+        "card_security_notice": "Alle transaksjoner er sikre og krypterte.",
+        "name_on_card_label": "Navn på kortet",
+        "name_on_card_placeholder": "Navn på kortet",
+        "card_expiry_label": "Utløpsdato (MM/ÅÅ)",
+        "card_expiry_placeholder": "Utløpsdato (MM/ÅÅ)",
+        "card_verification_value_label": "Sikkerhedskode",
+        "card_verification_value_placeholder": "Sikkerhedskode",
+        "card_expiry_date_explanation": "Kredittkort utløpsdato i format: måned, måned, år, år",
+        "card_verification_value_explanation": "3-sifret sikkerhetskode som du vanligvis finner på baksiden av kortet ditt. American Express-kort har en 4-sifret kode på forsiden av kortet.",
+        "card_verification_value_explanation_amex": "4-sifret sikkerhetskode som du normalt vil finne på forsiden av kortet ditt.",
+        "card_verification_value_explanation_other": "3-sifret sikkerhetskode som du normalt vil finne på baksiden av kortet ditt",
+        "card_start_label": "Utstedelsesdato (MM / ÅÅ)",
+        "card_start_placeholder": "Utstedelsesdato (MM / ÅÅ)",
+        "card_issue_number_label": "Utstedelsesnummer",
+        "card_issue_number_placeholder": "Utstedelsesnummer",
+        "card_change_label": "Skift",
+        "ends_with_label": "Slutter med %{last_digits}",
+        "saved_by_payment_method": "Sparet med %{payment_method}",
+        "pay_with_payment_method": "Betal med %{payment_method}",
+        "same_billing_address_label": "Samme adresse som leveringsadressen",
+        "different_billing_address_label": "Bruk en annen faktureringsadresse",
+        "free_order_notice_html": "Din ordre er <strong>gratis</strong>. Betaling ikke nødvendig.",
+        "express_checkout_free_order": "Du blir ikke belastet for en gratis bestilling",
+        "order_covered_by_gift_cards_notice": {
+          "one": "Din ordre er betalt med ditt gavekort.",
+          "other": "Din ordre er betalt med dine gavekort."
+        },
+        "offsite_gateway_redirect_hint": "Når du har klikket på “%{button_label}”, vil du bli videresendt til %{gateway_label}, for å fullføre kjøpet ditt sikkert.",
+        "offsite_gateway_redirect_hint_multi_currency_html": "%{gateway_label} total %{total_shop_price}",
+        "billing_address_title": "Faktureringsadresse",
+        "billing_address_description": "Velg adressen som samsvarer med kortet eller betalingsmetoden din.",
+        "billing_address_description_no_shipping_address": "Skriv inn adressen som samsvarer med kortet eller betalingsmetoden din."
       }
     }
   }
