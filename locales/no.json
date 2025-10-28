@@ -3694,7 +3694,67 @@
       "section_title_accessibility_label": "Legg til adresse",
       "update_success_notification": "Adressen ble oppdatert",
       "attention": "Merk",
-      "attention_help_text": "Navnet på en person eller avdeling"
+      "attention_help_text": "Navnet på en person eller avdeling",
+      "loading_form_accessibility_message": "Laster inn adresseformular",
+      "attention_company": "Firma/att."
+    },
+    "B2B": {
+      "account_information": {
+        "company_card_name_label": "Firmanavn",
+        "company_card_section_accessibility_label": "Firma"
+      },
+      "locations": {
+        "contact_email": "E-postadresse",
+        "contact_list_title": "Personer",
+        "contact_name": "Navn",
+        "contact_permissions": "Tillatelser",
+        "contact_phone_number": "Telefonnummer",
+        "location_picker_label": "Navn på lokasjon",
+        "net_payment_terms_description": "{{name}}: Betalinger forfaller om {{numberOfDays}} dager",
+        "payment_details_title": "Betalingsopplysninger",
+        "payment_terms": "Betalingsfrister",
+        "permissions_label": "Dine tillatelser",
+        "permissions_title": "Tillatelser",
+        "section_title": "Lokasjon",
+        "shipping_address_required": "Legg til en leveringsadresse til dette stedet for å begynne å legge inn bestillinger.",
+        "tax_details_title": "Skatteoplysninger",
+        "tax_id": "Skatte-id",
+        "tax_exemptions": "Skattefritagelser",
+        "multiple_tax_exemptions": "{{taxExemptionsCount}} mer",
+        "multiple_tax_exemptions_and": "og",
+        "tax_exemptions_modal_close": "Lukk",
+        "taxes_none": "Ingen",
+        "tax_exemption_not_applicable": "I/R",
+        "tax_exemptions_modal_button_accessibility_label": "Se alle skattefritakelser",
+        "pagination": {
+          "load_more": "Last inn mer",
+          "load_more_accessibility_label": "Last inn flere steder"
+        },
+        "own_role_contact_name": "Grav",
+        "staff_and_permissions_title": "Medarbeidere og tillatelser",
+        "location_picker_accessibility_label": "Lokasjonsnavn: {{locationName}}",
+        "deposit_percentage": "{{percentage}} i depositum"
+      },
+      "location_selection": {
+        "description": "Hvis du allerede har varer i din kurv, kan det påvirke priser og antall i kurven, hvis du endrer lokasjon.",
+        "list_accessibility_label": "Lokasjonsliste",
+        "list_item_without_address_accessibility_label": "{{name}}: Ingen adresse",
+        "list_loading_accessibility_message": "Laster inn liste over lokasjoner",
+        "list_loading_address_accessibility_message": "Laster adresse for {{locationName}}",
+        "list_loading_finished_accessibility_message": "Listen over lokasjoner er blitt lastet inn",
+        "loading_store_accessibility_message": "Går til butikk",
+        "selection_cancel_button": "Annuller",
+        "selection_confirmation_button": "Velg lokasjon",
+        "title": "Hvilken lokasjon kjøper du til?",
+        "continue_to_store": "Fortsett til butikk",
+        "no_location_title": "Kun personlige ordrer",
+        "no_location_description": "Du har ikke lenger tillatelse til å legge inn bestillinger for {{company}}. Du kan fortsatt legge inn personlige bestillinger.",
+        "no_locations_found": "Det ble ikke funnet noen lokasjoner",
+        "search": "Søk etter lokasjoner",
+        "clear_search": "Rydd søkningen",
+        "try_new_search": "Prøv en ny søkekjøring",
+        "search_location_title": "Velg en lokasjon"
+      }
     }
   }
 }
