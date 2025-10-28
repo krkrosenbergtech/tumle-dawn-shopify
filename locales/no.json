@@ -1891,7 +1891,69 @@
           "title": "Abonnement",
           "description": "Fortsett til kontoen din for å se og administrere abonnementene dine.",
           "button_label": "Administrer abonnementet ditt"
-        }
+        },
+        "manage_order_label": "Administrer din ordre",
+        "gift_card_confirmation_by_text_typ": {
+          "one": "Du mottar en sms med gavekortet ditt innen et par minutter.",
+          "other": "Du mottar en sms med dine gavekort innen et par minutter."
+        },
+        "gift_card_confirmation_by_email_typ": {
+          "one": "Du mottar en e-post med gavekortet ditt innen et par minutter.",
+          "other": "Du mottar en e-post med dine gavekort innen et par minutter."
+        },
+        "gift_card_email_title": {
+          "one": "Gavekortet ble sendt via e-post",
+          "other": "Gavekortene ble sendt via e-post"
+        },
+        "gift_card_text_title": {
+          "one": "Gavekortet ble sendt via sms-tekstmelding",
+          "other": "Gavekortene ble sendt via sms-tekstmelding"
+        },
+        "resend_gift_cards_by_email": "Send e-post igjen",
+        "resend_gift_cards_by_text": "Send sms igjen",
+        "gift_card_resent_confirmation": {
+          "one": "Gavekortet er sendt igjen.",
+          "other": "Gavekortene er sendt igjen."
+        },
+        "gift_card_resend_failure": {
+          "one": "Det oppstod et problem ved sendingen av gavekortet ditt igjen. Prøv igjen, eller kontakt oss.",
+          "other": "Det oppstod et problem ved sendingen av gavekortene dine igjen. Prøv igjen, eller kontakt oss."
+        },
+        "failed_pending_payment_page_title": "Det oppstod et problem med betalingen din",
+        "thank_you_title_payments_app_pending_default": "Din betaling behandles",
+        "thank_you_title_payments_app_pending_buyer_action_required": "Din bestilling ble mottatt",
+        "thank_you_title_payments_app_failed_pending_payment": "Betalingen din kunne ikke behandles",
+        "thank_you_payments_app_failed_pending_payment": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven din for å gjennomgå bestillingen og betale igjen.",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_email": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_phone": "Vi sender en bekreftelse til deg via sms innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone": "Når du har fullført betalingen din, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email": "Når du har fullført betalingen din, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_phone": "Når du har fullført betalingen din, får du en bekreftelsesmelding. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_failed_pending_payment": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven din for å gjennomgå bestillingen og betale igjen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_pick_up": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "thank_you_confirmed_order_with_missing_payment": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_confirmed_order_with_missing_pick_up": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_confirmed_order_with_draft_payment": "Vi kontakter deg hvis vi trenger mer informasjon, eller når bestillingen din er bekreftet.",
+        "thank_you_confirmed_order_with_draft_pick_up": "Vi kontakter deg hvis vi trenger mer informasjon, eller når bestillingen din er bekreftet.",
+        "thank_you_payments_app_failed_pending_payment_payment": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven for å gjennomgå bestillingen din og betale på nytt.",
+        "thank_you_payments_app_failed_pending_payment_pick_up": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven for å gjennomgå bestillingen din og betale på nytt.",
+        "order_status_payments_app_pending_payment_description_default_with_missing": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_default_with_missing_payment": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_default_with_missing_pick_up": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone_payment": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_email_payment": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_email_pick_up": "Vi sender en bekreftelse til deg via e-post innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_phone_payment": "Vi sender en bekreftelse til deg via sms innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_default_with_phone_pick_up": "Vi sender en bekreftelse til deg via sms innen kort tid. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_missing": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_missing_payment": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_missing_pick_up": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "Når du har fullført betalingen din, får du en bekreftelsesmelding. Spor bestillingen din ved hjelp av Shop-appen."
       }
     }
   }
