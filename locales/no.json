@@ -2717,7 +2717,83 @@
           "all_products_other": "Produktene i handlekurven din er ikke tilgjengelige for levering til %{location_name}."
         },
         "missing_country_fallback": "ditt land",
-        "indeterminate_location_fallback": "din lokasjon"
+        "indeterminate_location_fallback": "din lokasjon",
+        "cart_updated": "Din handlekurv er blitt oppdatert.",
+        "change_address_only": "Skift leveringsadressen for å fortsette.",
+        "change_address_or_remove": "Skift leveringsadressen eller %{remove_action}.",
+        "empty_cart_action": "tøm handlekurven, og gå tilbake til butikken",
+        "remove_items_action": {
+          "one": "fjern utilgjengelig vare",
+          "other": "fjern utilgjengelige varer"
+        }
+      },
+      "b2b_errors": {
+        "lost_b2b_purchasing_permissions": "Du har ikke lenger tillatelse til å legge inn B2B-bestillinger. %{logout_url} for å legge inn en personlig bestilling i stedet.",
+        "log_out_link_text": "Logg ut",
+        "lost_permissions_subtitle": "Du har ikke lenger tillatelse til å legge inn B2B-bestillinger. Logg ut for å legge inn en personlig bestilling.",
+        "lost_permissions_title": "Ingen lokasjonstillatelser"
+      },
+      "units": {
+        "milligram": "mg",
+        "gram": "g",
+        "kilogram": "kg",
+        "milliliter": "ml",
+        "centiliter": "cl",
+        "liter": "l",
+        "cubic_meter": "m³",
+        "millimeter": "mm",
+        "centimeter": "cm",
+        "meter": "m",
+        "square_meter": "m²",
+        "ounce": "oz",
+        "pound": "pund",
+        "fluid_ounce": "fl oz",
+        "pint": "pt",
+        "quart": "qt",
+        "gallon": "gal",
+        "inch": "tommer",
+        "foot": "fot",
+        "yard": "yd",
+        "square_foot": "fod²",
+        "item": "vare"
+      },
+      "memberships": {
+        "delivery_promise_unfulfillable": "Adressen støttes ikke med det aktuelle medlemskapet.",
+        "items_split_across_locations_unsupported": "Prime-levering er ikke tilgjengelig for din ordre. Dine forsendelsesmuligheter er blitt oppdatert."
+      },
+      "editor": {
+        "navigation": {
+          "store_logo_accessibility_label": "Naviger til Nettbutikk"
+        }
+      },
+      "tooltip": {
+        "accessibility_label_context": "Mer informasjon om %{context}",
+        "additional_payment_methods": "betalingsmetoder mer"
+      },
+      "remote": {
+        "errors": {
+          "only_remote_merchandise_lines": "Betalingen inneholder kun fjernvarer. Det kreves en omdirigering til den eksterne butikken for å fullføre betalingen.",
+          "currency_mismatch": "Denne varen kan ikke legges til i handlekurven din fordi den er fra en butikk som bruker en annen valuta.",
+          "max_remote_shops_exceeded": "Produktet kan ikke legges til fordi handlekurven din allerede inneholder maksimalt antall fra andre butikker.",
+          "currency_mismatch_removal": "En vare ble fjernet fra handlekurven din fordi den kommer fra en butikk som bruker en annen valuta."
+        }
+      },
+      "remote_merchandise_only": {
+        "title": "Fullfør kjøpet ditt",
+        "remote_only_notice": "Disse varer selges og sendes av andre butikker. Betal hos hver enkelt butikk for å fullføre kjøpet ditt.",
+        "return_to_store_label": "Gå tilbake til butikken",
+        "checkout_on_shop_label": "Betal hos %{shop_name}",
+        "single_shop_transition": "Du blir omdirigert til %{advertiser} for å fullføre kjøpet ditt.",
+        "detail_item_label": {
+          "one": "{{count}} vare",
+          "other": "{{count}} varer"
+        }
+      },
+      "remote_policies": {
+        "unavailable_policy": "Det er ikke angitt noen %{policy_name} for denne butikken. Kontakt %{shop_name} direkte for mer informasjon."
+      },
+      "offsite_payment_failed": {
+        "payment_not_processed_title": "Betalingen mislyktes"
       }
     }
   }
