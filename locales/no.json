@@ -3989,7 +3989,69 @@
         "payment_method_expired_on": "Utløper den {{expiryDate}}",
         "loading_shop_pay": "Laster Shop Pay",
         "invalid_payment_method": "Ugyldig betalingsmetode",
-        "invalid_payment_method_message": "Bruk et nytt kredittkort for å fortsette å motta kommende bestillinger."
+        "invalid_payment_method_message": "Bruk et nytt kredittkort for å fortsette å motta kommende bestillinger.",
+        "replace_payment_method": "Erstatt betalingsmetode",
+        "checkout_card_banner": "Denne betalingsmetode kan kun brukes til forhåndsgodkjente betalinger. Den vises ikke ved betaling, hvis du er logget inn i denne butikken.",
+        "default_checkbox": "Angi som standard",
+        "default_checkbox_accessibility_label": "Angi denne betalingsmetoden som standard",
+        "replace_payment_method_button": "Erstat"
+      },
+      "delete_payment_method_button": "Slett",
+      "delete_payment_method_button_accessibility_label": "Slett {{paymentMethodName}}",
+      "back_button": "Tilbake",
+      "back_button_accessibility_label": "Tilbake til {{paymentMethodStepTitle}}",
+      "generic_card": "Kort",
+      "payment_delete": {
+        "title": "Slett betalingsmetode",
+        "description_without_replacement": "Denne betalingsmetoden vil ikke lenger være tilgjengelig for fremtidige kjøp.",
+        "description_with_replacement": "Hvis du sletter denne betalingsmetode, påvirker det forhåndsgodkjente betalinger. Du kan også velge å erstatte den med en annen betalingsmetode for å fortsette å motta kommende bestillinger.",
+        "payment_method_selector_placeholder": "Velg en erstatningsbetalingsmetode (valgfritt)",
+        "replace_method_with_new_method_description": "Din {{currentPaymentMethodName}} vil bli slettet og erstattet med din {{newPaymentMethodName}}.",
+        "error_when_deleting": "Vi beklager, men noe gikk galt, og vi kunne ikke slette denne betalingsmetoden. Prøv igjen senere, eller oppdater siden.",
+        "delete_and_replace_button": "Slett og erstatt",
+        "delete_and_replace_button_accessibility_label": "Slett {{currentPaymentMethodName}}, og erstatt den med {{newPaymentMethodName}}.",
+        "deleted_successfully": "Betalingsmetoden ble slettet.",
+        "payment_method_selector_no_alternative_payment": "Ingen erstatningsmetode",
+        "loading_available_payment_methods_accessibility_label": "Laster tilgjengelige betalingsmetoder",
+        "warning_message_with_replacement": {
+          "with_pending_orders_and_subscriptions": "Hvis du sletter denne betalingsmetode, påvirker det forhåndsgodkjente betalinger. Denne betalingsmetode vil fortsatt bli belastet utestående saldoer for eksisterende bestillinger, med mindre du velger en alternativ betalingsmetode. Hvis du velger en alternativ betalingsmetode, får du mulighet til å velge kommende abonnementsbestillinger uten avbrudd.",
+          "with_pending_orders": "Hvis du sletter denne betalingsmetode, fjernes den fra kontoen din, og den vil ikke lenger være tilgjengelig for fremtidige kjøp. Den vil fortsatt bli belastet utestående saldoer for eksisterende bestillinger, med mindre du velger en alternativ betalingsmetode.",
+          "with_subscriptions": "Hvis du sletter denne betalingsmetoden, påvirker det forhåndsgodkjente betalinger. Erstatt den med en alternativ betalingsmetode for å fortsette å motta kommende bestillinger."
+        },
+        "warning_message_without_replacement": {
+          "with_pending_orders_and_subscriptions": "Hvis du sletter denne betalingsmetoden, påvirker det forhåndsgodkjente betalinger. Denne betalingsmetoden vil fortsatt bli belastet utestående saldoer for eksisterende bestillinger, men du vil ikke motta kommende abonnementsbestillinger. Legg til en alternativ betalingsmetode for å fortsette å motta abonnementsbestillinger.",
+          "with_pending_orders": "Hvis du sletter denne betalingsmetode, fjernes den fra kontoen din, og den vil ikke lenger være tilgjengelig for fremtidige kjøp. Den vil fortsatt bli belastet utestående saldoer for eksisterende bestillinger.",
+          "with_subscriptions": "Hvis du sletter denne betalingsmetode, påvirker det forhåndsgodkjente betalinger. Legg til en alternativ betalingsmetode for å fortsette å motta kommende bestillinger."
+        }
+      },
+      "edit_payment_method": {
+        "title": "Rediger betalingsmetoden",
+        "save_payment_method_button": "Edelsten",
+        "cancel_edit_payment_method_button": "Annuller",
+        "payment_method_updated_toast": "Betalingsmetoden er oppdatert",
+        "billing_address": "Faktureringsadresse",
+        "billing_address_add_new": "Legg til ny",
+        "billing_address_choose_from_list": "Velg fra listen",
+        "future_purchases_notice": "Denne betalingsmetoden lagres for fremtidige kjøp.",
+        "generic_error": "Det oppstod et problem med oppdateringen. Prøv igjen."
+      },
+      "card_fields": {
+        "card_number_label": "Kortnummer",
+        "card_number_placeholder": "Kortnummer",
+        "name_on_card_label": "Navn på kortet",
+        "name_on_card_placeholder": "Navn på kortet",
+        "card_expiry_label": "Utløpsdato (MM/ÅÅ)",
+        "card_expiry_placeholder": "Utløpsdato (MM/ÅÅ)",
+        "card_verification_value_label": "Sikkerhedskode",
+        "card_verification_value_placeholder": "Sikkerhedskode",
+        "card_start_label": "Utstedelsesdato (MM / ÅÅ)",
+        "card_start_placeholder": "Utstedelsesdato (MM / ÅÅ)",
+        "tooltip": {
+          "tooltip_accessibility_label": "For ytterligere opplysninger",
+          "card_verification_value_explanation_amex": "4-sifret sikkerhetskode på forsiden av kortet ditt",
+          "card_verification_value_explanation_other": "3-sifret sikkerhetskode på baksiden av kortet ditt",
+          "card_verification_value_explanation": "3-sifret sikkerhetskode, som du normalt kan finne på baksiden av kortet ditt. American Express-kort har en 4-sifret kode på forsiden."
+        }
       }
     }
   }
