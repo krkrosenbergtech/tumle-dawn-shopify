@@ -3437,7 +3437,71 @@
       "loading": "Laster inn ordreopplysninger",
       "loading_finished_accessibility_message": "Ordreopplysningene er blitt lastet inn",
       "payment": {
-        "status_in_review": "Betalingen forfaller etter gjennomgangen"
+        "status_in_review": "Betalingen forfaller etter gjennomgangen",
+        "status_unpaid": "Betaling forfaller den {{date}}",
+        "title": "Betaling",
+        "card_payment_details": "der slutter med {{lastDigits}} – {{formattedTransactionAmount}}",
+        "shop_pay_installments": {
+          "paid_in_installments": "Betalt med Shop Pay Avbetaling",
+          "view_schedule": "Se tidsplan"
+        },
+        "gift_card_payment_details": "der slutter med {{lastDigits}} – {{formattedTransactionAmount}}",
+        "manual_payment_methods": {
+          "money_order": "Postanvisning - {{formattedTransactionAmount}}",
+          "cash_on_delivery": "Kontant ved levering (Cash On Deliver, COD) - {{formattedTransactionAmount}}",
+          "bank_deposit": "Bankinnbetaling - {{formattedTransactionAmount}}",
+          "manual": "Manuelt – {{formattedTransactionAmount}}"
+        },
+        "store_credit_payment_details": "Butikskreditt – {{formattedTransactionAmount}}",
+        "transactions": {
+          "show_all": "Vis alle",
+          "show_less": "Vis færre",
+          "details": "Detaljer",
+          "payment_details": "Betalingsoplysninger"
+        },
+        "emv_details": {
+          "auth": "AUTORISER:",
+          "aid": "AID:",
+          "source": "KILDE:"
+        },
+        "payment_type": {
+          "gift_card": "Gavekort",
+          "store_credit": "Tilgodebevis",
+          "money_order": "Postanvisning",
+          "cash_on_delivery": "Etterkrav",
+          "bank_deposit": "Bankinnbetaling",
+          "manual": "Manuelt"
+        }
+      },
+      "shipping": {
+        "address": "Leveringsadresse",
+        "address_map_marker": "Leveringsadresse",
+        "method": "Leveringsmetode",
+        "summary": "Levering",
+        "free": "Gratis",
+        "free_shipping_discount": "Gratis levering",
+        "one_time": "Engangslevering",
+        "subscription": "Abonnementslevering"
+      },
+      "show_items": "Vis varer",
+      "subtitle": "Bekreftet den {{date}}",
+      "subtotal": "Delsum",
+      "summary_list_title_accessibility_label": "Ordrevarer",
+      "summary_title": "Ordreoversikt",
+      "summary_totals_title_accessibility_label": "Ordren i alt",
+      "taxes": "Skatter",
+      "title": "Ordre {{name}}",
+      "total": "Totalt",
+      "unit_price": "{{price}}/stk.",
+      "location": "Lokasjon",
+      "not_applicable": "I/R",
+      "fully_refunded_label": "REFUNDERET",
+      "partially_refunded_label": "DELVIS REFUNDERT",
+      "refunded_amount": "Refundert",
+      "discount": "Rabatt",
+      "no_data": "Ingen",
+      "pagination": {
+        "load_more": "Last inn mer"
       }
     }
   }
