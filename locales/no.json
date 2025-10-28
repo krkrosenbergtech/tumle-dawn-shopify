@@ -930,8 +930,84 @@
           "free_for_first_n_order": {
             "one": "For første ordre",
             "other": "For de første %{count} ordrer"
+          },
+          "subscription_free_with_frequency_label": "Gratis levering %{delivery_frequency}",
+          "free_shipping_cycles": {
+            "one": "Fri frakt på %{count} levering mer",
+            "other": "Fri frakt på %{count} leveranser til"
+          },
+          "free_shipping_cycles_delivery_not_included": {
+            "one": "Fri frakt på %{count} levering",
+            "other": "Fri frakt på %{count} leveranser"
+          },
+          "first_n_order_free_with_cycle": {
+            "one": "Fri frakt på %{count} levering mer og deretter %{recurring_order_shipping_price}",
+            "other": "Fri frakt på %{count} leveranser til og deretter %{recurring_order_shipping_price}"
+          },
+          "first_n_order_free_with_cycle_delivery_not_included": {
+            "one": "Fri frakt på %{count} levering og deretter %{recurring_order_shipping_price}",
+            "other": "Fri frakt på %{count} leveranser og deretter %{recurring_order_shipping_price}"
+          },
+          "max_cycles_base_shipping": {
+            "one": "%{count} levering mer for %{shipping_price}",
+            "other": "%{count} leveranser til for %{shipping_price} per stykk"
+          },
+          "max_cycles_base_shipping_delivery_not_included": {
+            "one": "%{count} levering for %{shipping_price}",
+            "other": "%{count} leveranser til for %{shipping_price} per stykk"
+          },
+          "prepaid_free_shipping_with_cycles": {
+            "one": "Fri frakt i de første %{cycle} og deretter %{recurring_order_shipping_price}",
+            "other": "Fri frakt i de første %{cycle} og deretter %{recurring_order_shipping_price}"
+          },
+          "prepaid_order_one_cycle": {
+            "one": "%{shipping_price} for %{count} levering mer",
+            "other": "%{shipping_price} for %{count} leveringer mere (%{per_delivery_cost})"
+          },
+          "prepaid_order_one_cycle_delivery_not_included": {
+            "one": "%{shipping_price} for %{count} levering",
+            "other": "%{shipping_price} for %{count} leveranser (%{per_delivery_cost})"
+          },
+          "prepaid_order_no_cycle": {
+            "one": "%{shipping_price} for %{count} levering mer og deretter %{recurring_order_shipping_price}",
+            "other": "%{shipping_price} for %{count} flere leveranser (%{per_delivery_cost}) og deretter %{recurring_order_shipping_price}"
+          },
+          "prepaid_order_no_cycle_delivery_not_included": {
+            "one": "%{shipping_price} for %{count} levering og deretter %{recurring_order_shipping_price}",
+            "other": "%{shipping_price} for %{count} leveranser (%{per_delivery_cost}) og deretter %{recurring_order_shipping_price}"
           }
-        }
+        },
+        "one_time_purchase_shipping": "Engangslevering",
+        "estimated_delivery_time": "Anslått levering %{time}",
+        "estimated_delivery_time_range": "Anslått levering %{min_time}–%{max_time}",
+        "arrives_time": "Ankommer kl. %{time}",
+        "arrives_time_range": "Ankommer kl. %{min_time}–%{max_time}",
+        "estimated_time": "Forventet leveringsdato: %{time}",
+        "estimated_time_range": "Anslått %{min_time}-%{max_time}",
+        "subscription_local_delivery": "Abonnement – lokal levering",
+        "subscription_pickup": "Abonnement – henting",
+        "delivery_today": "Levering samme dag %{time}",
+        "delivery_tomorrow": "Levering neste dag %{time}",
+        "two_day_delivery": "2-dagers levering %{time}",
+        "delivery": "Levering kl. %{time}",
+        "duties_and_taxes_title": "Told og skatter",
+        "shipping_information_required_notice": "Leveringsinformasjon kreves. {{link}}.",
+        "shipping_information_redirect_link": "Angi opplysningene her",
+        "loading_progressive_rates": "Søker etter flere priser…",
+        "no_other_methods_available": "Ingen andre tilgjengelige metoder",
+        "duties_and_taxes_options": {
+          "ddu_title": "Betal ved levering",
+          "ddu_caption": "Ytterligere gebyrer kan være gjeldende",
+          "ddp_title": "Betal nå",
+          "ddp_caption": "Ingen ytterligere gebyrer ved levering"
+        },
+        "shipping_method_combinations": {
+          "combination": "%{rest} og %{current}"
+        },
+        "shipping_used_as_billing_notice": "Denne brukes også som din faktureringsadresse for denne ordre.",
+        "address_update": "Oppdater adresse",
+        "shipping_address_title": "Send til",
+        "add_address": "Bruk en annen adresse"
       }
     }
   }
