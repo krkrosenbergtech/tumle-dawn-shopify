@@ -418,8 +418,74 @@
         },
         "datepicker": {
           "show_previous_month": "Vis tidligere måned, {{month}} {{year}}",
-          "show_next_month": "Vis neste måned, {{month}} {{year}}"
-        }
+          "show_next_month": "Vis neste måned, {{month}} {{year}}",
+          "range_start": "Start på intervall",
+          "in_range": "Innenfor intervallet",
+          "range_end": "Slutning på intervallet"
+        },
+        "list_formatter": {
+          "and": {
+            "lastWordConnector": "{{previousWords}} og {{lastWord}}",
+            "twoWordConnector": "{{firstWord}} og {{secondWord}}"
+          },
+          "or": {
+            "lastWordConnector": "{{previousWords}} eller {{lastWord}}",
+            "twoWordConnector": "{{firstWord}} eller {{secondWord}}"
+          }
+        },
+        "map": {
+          "cluster_title": {
+            "one": "En klynge på {{number}} markør",
+            "other": "En klynge på {{number}} markører"
+          }
+        },
+        "sheet": {
+          "expand": "Utvid"
+        },
+        "confirm_order_button_label": "Bekreft bestillingen",
+        "qr_code": "QR-kode",
+        "dropzone": {
+          "add_file": "Legg til fil",
+          "invalid_file_type": "Filtype understøttes ikke",
+          "dragged_over": "Skyv fil for å laste opp"
+        },
+        "loading": "Laster inn ...",
+        "remove_chip": "Fjern vare"
+      },
+      "contact": {
+        "title": "Opplysninger",
+        "address_title": "Adresse",
+        "delivery_option_title": "Leveringsmetode",
+        "contact_method_title": "Kontaktoplysninger",
+        "email_label": "E-post",
+        "email_placeholder": "E-post",
+        "email_or_phone_label": "Mailadresse eller mobilnummer",
+        "email_or_phone_placeholder": "Mailadresse eller mobilnummer",
+        "stored_addresses_label": "Gemte adresser",
+        "new_address_label": "Bruk en ny adresse",
+        "first_name_label": "Fornavn",
+        "optional_first_name_label": "Fornavn (valgfri)",
+        "last_name_label": "Etternavn",
+        "company_label": "Firma",
+        "optional_company_label": "Firma (valgfri)",
+        "address1_label": "Adresse",
+        "address2_label": "Leilighet, etasje osv.",
+        "optional_address2_label": "EAN (kun til offentlige institusjoner)",
+        "city_label": "Av",
+        "country_label": "Land/område",
+        "country_code": "Lande-/områdekode",
+        "province_label": "Provins",
+        "province_placeholder": "Provins",
+        "county_label": "Egn",
+        "county_placeholder": "Egn",
+        "state_label": "Stat",
+        "state_placeholder": "Stat",
+        "region_label": "Egn",
+        "region_placeholder": "Egn",
+        "prefecture_label": "Prefektur",
+        "prefecture_placeholder": "Prefektur",
+        "governorate_label": "Guvernement",
+        "governorate_placeholder": "Guvernement"
       }
     }
   }
