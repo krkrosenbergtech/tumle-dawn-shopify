@@ -3029,6 +3029,70 @@
         "price_descending": "Pris, høy til lav"
       },
       "error": "Det oppstod et problem under innlastingen av søkeresultatene dine. Last siden på nytt, eller prøv igjen senere."
+    },
+    "subscriptions": {
+      "buyer_consent_product": "Dette produktet er et tilbakevendende eller utsatt kjøp. Ved å fortsette godtar jeg %{cancellationPolicyLink} og gir dere tillatelse til å belaste betalingsmetoden min for prisene, med den hyppigheten og på de datoene som er angitt på denne siden, inntil bestillingen min er klar, eller inntil jeg sier opp, dersom dette er tillatt.",
+      "buyer_consent_cart": "En eller flere av varene i handlekurven din er et tilbakevendende eller utsatt kjøp. Ved å fortsette godtar jeg %{cancellationPolicyLink} og gir dere tillatelse til å belaste betalingsmetoden min til de prisene, med den hyppigheten og på de datoene som er angitt på denne siden, inntil bestillingen min er klar, eller inntil jeg sier opp, dersom dette er tillatt.",
+      "cancellation_policy": "oppsigelsespolitikken"
+    }
+  },
+  "customer_accounts": {
+    "navigation_and_structure": {
+      "account_menu": {
+        "hide_accessibility_label": "Skjul kontomenu",
+        "label": "Konto",
+        "show_accessibility_label": "Vis kontomenu",
+        "nav_accessibility_label": "Kontonavigasjon",
+        "open_menu_accessibility_label": "Åpne kontonavigasjon",
+        "close_menu_accessibility_label": "Lukk kontonavigasjon",
+        "loading_message": "Laster kontonavigasjon"
+      },
+      "action_menu_accessibility_label": "Flere handlinger",
+      "close_menu_accessibility_label": "Lukk hovednavigasjon",
+      "contact_email_subject": "Kontakt fra webshoppen {{shopName}}",
+      "contact_link": "Kontaktinformasjon",
+      "delete_confirmation": {
+        "cancel": "Annuller",
+        "delete": "Slett"
+      },
+      "dismiss_toast": "Avvis",
+      "document_title": "{{sectionName}} – {{shopName}} – Konto",
+      "go_to_store_link": "Gå til butikk",
+      "loading_message": "Laster inn",
+      "log_out_link": "Logg ut",
+      "logout_overlay_label": "Logger ut …",
+      "nav_label_accessibility_label": "Hovednavigation",
+      "navigation_accessibility_message": "Du navigerte til {{sectionName}}",
+      "open_menu_accessibility_label": "Åpne hovednavigasjon",
+      "orders_link_label": "Ordrer",
+      "shop_logo_accessibility_label": "{{shopName}}-logo",
+      "subscriptions_link_label": "Abonnementer",
+      "settings_link": "Innstillinger",
+      "country_switcher_toast_message": "Land skiftet til {{countryName}}",
+      "switch_country": "Skift land",
+      "search": "Søk",
+      "location_switcher_toast_message": "Lokasjonen ble endret til {{locationName}}",
+      "switch_location": "Skift lokasjon",
+      "view_details": "Se detaljer",
+      "company_location": "Firmalokasjon",
+      "no_countries_found": "Ingen land funnet",
+      "no_locations_found": "Det ble ikke funnet noen lokasjoner",
+      "try_new_search": "Prøv en ny søkekjøring",
+      "skip_to_content": "Gå til innhold",
+      "loading_policy_content_accessibility_label": "Laster inn policyinnhold"
+    },
+    "account_information": {
+      "loading_accessibility_message": "Laster kontoinformasjon",
+      "loading_finished_accessibility_message": "Kontoopplysningene er blitt lastet inn",
+      "profile_card": {
+        "cancel": "Annuller",
+        "cancel_accessibility_label": "Avbryt redigering av profil",
+        "edit": "Rediger",
+        "edit_accessibility_label": "Rediger profil",
+        "email_help_text": "Mail kan ikke redigeres",
+        "first_name": "Fornavn",
+        "last_name": "Etternavn"
+      }
     }
   }
 }
