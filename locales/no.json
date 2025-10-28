@@ -2793,8 +2793,74 @@
         "unavailable_policy": "Det er ikke angitt noen %{policy_name} for denne butikken. Kontakt %{shop_name} direkte for mer informasjon."
       },
       "offsite_payment_failed": {
-        "payment_not_processed_title": "Betalingen mislyktes"
+        "payment_not_processed_title": "Betalingen mislyktes",
+        "payment_not_processed_text": "Prøv å skanne QR-koden igjen. Hvis det fortsatt ikke fungerer, gi beskjed til våre ansatte, og prøv en annen betalingsmetode.",
+        "payment_link_expired_title": "Betalingslinket er utløpt",
+        "payment_link_expired_text": "Prøv å skanne QR-koden igjen.",
+        "title": "Ekstern betaling mislyktes"
       }
+    },
+    "pagination": {
+      "previous": "Forrige",
+      "next": "Neste"
+    },
+    "links": {
+      "powered_by_shopify": "Drevet av Shopify",
+      "learn_more": "Få mer å vite"
+    },
+    "feed": {
+      "more": "Mer"
+    },
+    "attributes": {
+      "email": "e-post",
+      "password": "adgangskode",
+      "password_confirmation": "Bekreftelse av passordet",
+      "first_name": "fornavn",
+      "last_name": "etternavn",
+      "body": "kropp",
+      "signature": "Adresse"
+    },
+    "addresses": {
+      "zip_code": "Postnummer",
+      "postal_code": "Postnummer",
+      "postcode": "Postnummer",
+      "pincode": "Postnummer",
+      "region": "Egn",
+      "prefecture": "Prefektur",
+      "province": "Provins",
+      "state": "Stat",
+      "state_and_territory": "Stat/område",
+      "county": "Egn",
+      "emirate": "Emirat",
+      "governorate": "Guvernement",
+      "confirm": "Er du sikker på at du ønsker å slette denne adressen?"
+    },
+    "collections": {
+      "sorting": {
+        "manual": "Fremhevet",
+        "best_selling": "Bestselgere",
+        "az": "Alfabetisk, A-Å",
+        "za": "Alfabetisk, Å-A",
+        "price_ascending": "Pris, lav til høy",
+        "price_descending": "Pris, høy til lav",
+        "date_ascending": "Dato, eldre til nyere",
+        "date_descending": "Dato, nyere til eldre"
+      }
+    },
+    "errors": {
+      "blank": "må ikke være tom",
+      "credit_card_session_expired": "Kredittkortautorisasjonen er utløpt, vennligst oppgi betalingsinformasjonen din på nytt. Kortet ditt har ikke blitt belastet.",
+      "empty": "må ikke være tom",
+      "invalid_email": "skal være en gyldig e-postadresse",
+      "discount_disabled": "Denne rabatten er blitt deaktivert",
+      "discount_expired": "Denne rabatten er ikke gyldig lenger",
+      "discount_limit_reached": "Denne rabatten har nådd sin bruksgrense",
+      "discount_not_found": "Kunne ikke finne en gyldig rabattkode som matcher den inntastede koden",
+      "customer_already_used_once_per_customer_discount_notice": "Denne rabatten har nådd sin bruksgrense",
+      "gift_card_already_applied": "Koden er allerede blitt brukt i din kasse",
+      "gift_card_code_invalid": "Koden er ugyldig",
+      "gift_card_currency_mismatch": "Ditt gavekort er i %{gift_card_currency}. Kontakt oss hvis du ønsker å få det utstedt igjen i %{checkout_currency}.",
+      "gift_card_depleted": "Det er ingen midler igjen på dette gavekortet"
     }
   }
 }
