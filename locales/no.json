@@ -1953,7 +1953,65 @@
         "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
         "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
         "order_status_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "Når du har fullført betalingen, får du en bekreftelsesmail. Spor bestillingen din ved hjelp av Shop-appen.",
-        "order_status_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "Når du har fullført betalingen din, får du en bekreftelsesmelding. Spor bestillingen din ved hjelp av Shop-appen."
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "Når du har fullført betalingen din, får du en bekreftelsesmelding. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_pending_payment_description_buyer_action_required_with_phone_pick_up": "Når du har fullført betalingen din, får du en bekreftelsesmelding. Spor bestillingen din ved hjelp av Shop-appen.",
+        "order_status_payments_app_failed_pending_payment_payment": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven for å gjennomgå bestillingen din og betale på nytt.",
+        "order_status_payments_app_failed_pending_payment_pick_up": "Du ble ikke belastet for bestillingen din. Gå tilbake til handlekurven for å gjennomgå bestillingen din og betale på nytt.",
+        "order_status_confirmed_order_local_pick_up": "Vi gjør bestillingen din klar.",
+        "order_status_confirmed_order_local_payment": "Vi gjør bestillingen din klar.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_payment": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_default_with_missing_pick_up": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_payment": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_and_phone_pick_up": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_email": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_payment": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_email_pick_up": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone": "Du vil snart motta en bekreftelsesmelding med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_payment": "Du vil snart motta en bekreftelsesmelding med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_default_with_phone_pick_up": "Du vil snart motta en bekreftelsesmelding med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_payment": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_missing_pick_up": "Kontakt oss via e-post eller telefon for å få din ordrebekreftelse.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_payment": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_and_phone_pick_up": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_payment": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_email_pick_up": "Når du har fullført betalingen, mottar du en bekreftelsesmail med ditt ordrenummer.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone": "Når du har fullført betalingen din, mottar du en bekreftelsesmelding med ordrenummeret ditt.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_payment": "Når du har fullført betalingen din, mottar du en bekreftelsesmelding med ordrenummeret ditt.",
+        "thank_you_payments_app_pending_payment_description_buyer_action_required_with_phone_pick_up": "Når du har fullført betalingen din, mottar du en bekreftelsesmelding med ordrenummeret ditt.",
+        "vat_invoices": {
+          "title": "Momsfakturaer"
+        },
+        "thank_you_payments_app_pending_payment_description_provider_action_required_default": "Din betaling behandles. Du får en e-post når din betaling er bekreftet.",
+        "verify_shop_account_title": "Bekreft din Shop-konto",
+        "verify_shop_account_message": "Dine opplysninger ble lagret i Shop. Verifiser kontoen din for automatisk å bruke dem i millioner av butikker.",
+        "verify_shop_account_cta": "Bekreft kontoen din",
+        "verify_shop_account_confirmation": "Betalingsopplysningene er lagret",
+        "company_location_section_title": "Firma og lokasjon",
+        "announcement": {
+          "close": "Luk",
+          "expand": "Utvid",
+          "collapse": "Skjul"
+        },
+        "confirmed_items_count": "%{confirmed_count} av %{total_count} varer er bekreftet",
+        "thank_you_confirmed_orders_with_email": "Du vil snart motta separate bekreftelses-e-poster med dine ordrenumre",
+        "thank_you_confirmed_orders_with_phone": "Du vil snart motta separate bekreftelsesmeldinger med dine ordrenumre",
+        "thank_you_confirmed_orders_with_email_and_phone": "Du vil snart motta separate bekreftelses-e-poster med dine ordrenumre",
+        "track_your_order_link_text": "Spor din ordre",
+        "checkout_on_remote_shop_link_text": "Betal hos %{remoteShopName}",
+        "confirmed_orders_title": "Dine ordrer er bekreftet",
+        "thank_you_unconfirmed_items_heading": {
+          "one": "1 vare er ikke bekreftet",
+          "other": "Noen varer er ikke bekreftet"
+        },
+        "thank_you_unconfirmed_items_description": {
+          "one": "Du er ikke blitt belastet for dette",
+          "other": "Du er ikke blitt belastet for disse"
+        }
       }
     }
   }
