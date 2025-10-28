@@ -1244,9 +1244,75 @@
         "card_fields": {
           "errors": {
             "required": {
-              "issue_date": "Angi en gyldig utstedelsesdato"
+              "issue_date": "Angi en gyldig utstedelsesdato",
+              "issue_number": "Angi et gyldig utstedelsesnummer"
+            },
+            "invalid": {
+              "verification_value": "Angi en gyldig CVV eller sikkerhetskode"
             }
           }
+        },
+        "simulated_checkout": "Forhåndsvisning kommer snart",
+        "vaulting_agreement_label": "Lagre mine betalingsopplysninger hos %{company} for å få en raskere betalingsprosess.",
+        "business_customer_vaulting_payment_label": "Lagre denne betalingsmetoden ved betaling, og gi %{company} tillatelse til å belaste den for fremtidige kjøp for denne lokasjonen. Alle kontakter som er knyttet til denne lokasjonen, kan bruke betalingsmetoden.",
+        "purchase_options_and_vaulting_agreement_label": "Én eller flere varer i handlekurven din er et utsatt kjøp eller et abonnementskjøp. Hvis du fortsetter med betalingen, godtar du at betalingsmetoden din automatisk belastes til prisen og med den hyppigheten som er angitt på denne siden, inntil det opphører, eller du sier det opp. Alle oppsigelser er underlagt vår %{cancellation_policy_label}.",
+        "purchase_options_cancellation_policy_label": "oppsigelsespolitikk",
+        "use_different_credit_card_label": "Bruk et annet kort",
+        "saved_credit_card": "Ditt lagrede kredittkort",
+        "saved_credit_card_info": "Siste fire sifre",
+        "saved_credit_cards_modal": {
+          "view_all_label": "Se alle lagrede kort",
+          "done": "Utført",
+          "cancel": "Annuller"
+        },
+        "expired_cards_info": {
+          "one": "Det er %{count} utløpte kort, som du kan se og redigere på kontoen din.",
+          "other": "Det er %{count} utløpte kort som du kan se og redigere på kontoen din."
+        },
+        "local_payment_method_receiver_notice": "Du mottar betalingsinformasjonen når du har lagt inn bestillingen din. Foreta betalingen i en minibank eller på nett innen {{dueDays}} dager.",
+        "order_edit_banner_title": "Det skal betales {{amount_owed}}",
+        "order_edit_banner_subtitle": "Din ordre {{order_number}} er blitt oppdatert. Gå gjennom disse endringene, og fullfør betalingen for å bekrefte din ordre.",
+        "order_edit_banner_single_item_added": "Lagt til",
+        "order_edit_banner_multiple_items_added": "La til {{amount}}",
+        "order_edit_banner_single_item_removed": "Fjernet",
+        "order_edit_banner_multiple_items_removed": "Fjernede {{amount}}",
+        "order_edit_banner_single_item_returned": "Returnert",
+        "order_edit_banner_multiple_items_returned": "Returnerte {{amount}}",
+        "gift_card_wrapper": {
+          "heading": "Gavekort",
+          "apply_gift_card_label": "Anvend et gavekort",
+          "payment_tag": "Gavekort",
+          "apply_another_gift_card_label": "Bruk et annet gavekort",
+          "gift_card_label": "Gavekort %{identifier}",
+          "add_label": "Legg til et gavekort",
+          "manage_label": "Administrer gavekort"
+        },
+        "custom_onsite_payment_method_modal": {
+          "title": "Tilpasset bekreftelse av fysisk betaling"
+        },
+        "markets_pro_disclaimer_label": "Ved å klikke nedenfor og fullføre bestillingen din godtar du å kjøpe varene dine fra Global-e som registrert butikkseier for denne transaksjonen i henhold til Global-e's %{markets_pro_terms} og %{privacy_policy}. Global-e er en internasjonal distribusjonstjenesteleverandør for %{shop_name}.",
+        "markets_pro_disclaimer_terms_and_conditions": "Vilkår og betingelser",
+        "markets_pro_disclaimer_privacy_policy": "Politikk om beskyttelse av persondata",
+        "markets_pro_disclaimer_terms_and_conditions_title": "Vilkår og betingelser for registrerte shopeiere",
+        "markets_pro_disclaimer_privacy_policy_title": "Personvernerklæring for registrerte butikkeiere",
+        "purchase_order_number": {
+          "title": "Køpsordrenummer",
+          "label": "Køpsordrenummer (valgfritt)"
+        },
+        "alternative_payment_currency_total_notice": "Merk: Du blir belastet %{amount_due}.",
+        "waiting_on_taxes_message": "Hvis skattene dine ikke beregnes innen de neste par sekundene, må du oppdatere siden.",
+        "waiting_on_taxes_notice": "Beregner skatt",
+        "shop_pay_installments_label": "Shop Pay Avbetaling",
+        "add_credit_card_modal": {
+          "title": "Legg til kort",
+          "cancel": "Annuller",
+          "save": "Edelsten"
+        },
+        "delete_credit_card_modal": {
+          "title": "Slett kort",
+          "confirmation": "Er du sikker på at du vil slette {{brandName}}, som slutter på {{lastDigits}}?",
+          "cancel": "Annuller",
+          "delete": "Slett"
         }
       }
     }
