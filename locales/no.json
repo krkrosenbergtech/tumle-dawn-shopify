@@ -2935,6 +2935,100 @@
         "link_expired": "Lenken er utløpt",
         "link_no_longer_exists": "Lenken finnes ikke lenger."
       }
+    },
+    "page_titles": {
+      "checkpoint": "Kontrollpunkt",
+      "search_results": {
+        "one": "Søking: %{count} resultat funnet for \"%{terms}\"",
+        "other": "Søking: %{count} resultater funnet for \"%{terms}\""
+      },
+      "blog_or_article_with_error": "Feil – %{title}"
+    },
+    "cart": {
+      "discounts_with_count": "%{count} rabatter er blitt brukt"
+    },
+    "challenge": {
+      "message": "For å fortsette, la oss vite at du ikke er en robot.",
+      "error": "Svaret ditt er ikke korrekt, vennligst prøv igjen.",
+      "submit_button_text": "Send inn"
+    },
+    "checkpoint": {
+      "message": "Løs Captcha-gåten for å fortsette",
+      "error": "Captcha-godkjenning mislyktes",
+      "submit_button_text": "Send inn"
+    },
+    "email_marketing": {
+      "subscribed": {
+        "confirmation": "Takk, fordi du har meldt deg på vår adresseliste.",
+        "disclaimer": "Du kan melde deg av når som helst.",
+        "unsubscribe": "Avmeld"
+      },
+      "unsubscribed": {
+        "confirmation": "Du har meldt deg av vår adresseliste.",
+        "disclaimer": "Du vil ikke motta flere markedsføringsoppdateringer fra oss. Du kan melde deg på igjen når som helst.",
+        "preview": "Du ser et eksempel på, hva kundene ser når de melder seg av."
+      },
+      "open_tracking": {
+        "opt_in": {
+          "opted_in_html": "<b>Du har meldt deg på sporing av åpning av e-poster.</b>",
+          "visibility": "Åpningsrater for e-poster rapporteres anonymt. Vi kan kun se om du har åpnet en e-post som en del av en samlet åpningsrate for e-poster.",
+          "opt_out_html": "Du kan <a style='text-decoration:underline;' href='%{link}'>framelde</a> sporing av åpning av e-poster, hvis du ikke ønsker å dele disse opplysningene.",
+          "preview_bar": "Du ser et eksempel på, hva kundene dine ser når de registrerer seg for åpningstracking."
+        },
+        "opt_out": {
+          "opted_out_html": "<b>Du har frameldt sporing av åpninger av e-poster.</b>",
+          "visibility": "Vi vil ikke kunne se, om du har åpnet våre e-poster.",
+          "opt_in_html": "<a style='text-decoration:underline;' href='%{link}'>Meld</a> deg på sporing av åpning av e-poster.",
+          "preview_bar": "Du ser et eksempel på, hva dine kunder ser, når de framelder sporing av åpninger."
+        },
+        "no_longer_track": {
+          "status_html": "<b>Vi sporer ikke lenger åpninger av e-poster.</b>",
+          "privacy_policy": "Vi oppdaterte vår personvernerklæring etter utsendelsen av denne e-posten, og vi sporer ikke lenger åpning av e-poster."
+        },
+        "track": {
+          "status_html": "<b>Sporing av åpning av e-poster rapporteres.</b>",
+          "visibility": "Vi kan kun se, om du har åpnet e-posten som en del av en samlet åpningsrate for e-poster."
+        },
+        "updated_policy": {
+          "status_html": "<b>Sporing av åpning av e-poster rapporteres.</b>",
+          "visibility": "Vi har oppdatert vår politikk og sporer nå åpninger av e-poster. Åpningsrater for e-poster rapporteres anonymt. Vi kan kun se om du har åpnet en e-post som en del av en samlet åpningsrate for e-poster.",
+          "opt_out_html": "Du kan <a style='text-decoration:underline;' href='%{link}'>avmelde</a>, hvis du ikke vil dele disse opplysningene."
+        }
+      }
+    },
+    "store_availability": {
+      "pick_up_time": {
+        "one_hour": "Normalt klar innen 1 time",
+        "two_hours": "Normalt klar innen 2 timer",
+        "four_hours": "Normalt klar innen 4 timer",
+        "twenty_four_hours": "Normalt klar innen 24 timer",
+        "two_to_four_days": "Normalt klar innen 2-4 dager",
+        "five_or_more_days": "Normalt klar innen 5+ dager",
+        "zero_to_two_hours": "Normalt klar innen 2 timer",
+        "two_to_four_hours": "Normalt klar innen 4 timer",
+        "immediately": "Klar til henting nå",
+        "next_day": "Klar for henting neste dag"
+      }
+    },
+    "filters": {
+      "availability": {
+        "value": {
+          "in_stock": "På lager",
+          "out_of_stock": "Ikke på lager"
+        }
+      },
+      "boolean": {
+        "true_label": "Ja",
+        "false_label": "Nei"
+      }
+    },
+    "search": {
+      "sorting": {
+        "relevance": "Relevans",
+        "price_ascending": "Pris, lav til høy",
+        "price_descending": "Pris, høy til lav"
+      },
+      "error": "Det oppstod et problem under innlastingen av søkeresultatene dine. Last siden på nytt, eller prøv igjen senere."
     }
   }
 }
