@@ -4325,6 +4325,90 @@
         "enabled": "Kundene kan selv be om og administrere returer.",
         "disabled": "Kundene skal kontakte butikkseieren for å be om retur."
       }
+    },
+    "privacy_banner": {
+      "cookie_preferences_link": "Cookiepreferanser"
+    },
+    "announcement_bar": {
+      "expand_label": "Utvid meldingslinje",
+      "collapse_label": "Skjul meddelelseslinje",
+      "close_label": "Lukk meddelelseslinje"
+    },
+    "subscriptions": {
+      "update_payment_instrument": {
+        "title": "Erstatt betalingsmetode",
+        "loading": "Laster betalingsmetoder",
+        "no_payment_methods_available": "Ingen tilgjengelige betalingsmetoder",
+        "select_new_payment_method": "Velg en ny betalingsmetode",
+        "current_method": "Nuværende",
+        "cancel": "Annuller",
+        "save": "Edelsten",
+        "success": "Betalingsmetoden er oppdatert",
+        "use_new_payment_method": "+ Bruk ny betalingsmetode"
+      },
+      "subscription_contracts": {
+        "title": "Bruk betalingsmetode for tilbakevendende bestillinger",
+        "subscription_contracts_updated": "Oppdaterte {{succeeded}} av {{total}} abonnementer",
+        "product_details": "Produktdetaljer",
+        "load_more": "Last inn mer",
+        "more_items": {
+          "one": "{{count}} ekstra produkt",
+          "other": "{{count}} flere produkter"
+        },
+        "product_count": {
+          "one": "{{count}} produkt",
+          "other": "{{count}} produkter"
+        }
+      },
+      "contracts_update_failed": "Noen abonnementsavtaler kunne ikke oppdateres",
+      "updating_contracts": {
+        "one": "Oppdaterer {{count}} abonnementsavtale …",
+        "other": "Oppdaterer {{count}} abonnementsavtaler …"
+      },
+      "contracts_updated": {
+        "one": "{{count}} abonnementsavtale ble oppdatert",
+        "other": "{{count}} abonnementsavtaler ble oppdatert"
+      },
+      "invalid_wallet_type_error": "Ugyldig type av digital lommebok.",
+      "update_success": {
+        "title": "Betalingsmetoden er oppdatert",
+        "done_button": "Fortsett å handle"
+      }
+    },
+    "sign_in": {
+      "brand_logo_alt_text": "%{shop_name}-logo",
+      "step_one": {
+        "page_title": "Logg inn – %{shop_name}",
+        "heading": "Logg inn",
+        "subheading": "Oppgi din e-post, så sender vi en bekreftelseskode til deg",
+        "input_field_label": "E-post",
+        "button": "Fortsett",
+        "subheading_with_sign_in_options": "Velg hvordan du vil logge inn",
+        "or": "eller"
+      },
+      "step_two": {
+        "page_title": "Skriv inn kode – %{shop_name}",
+        "heading": "Skriv inn kode",
+        "subheading": "Sendt til %{email}",
+        "restart_link": "Logg inn med en annen e-post",
+        "input_field_label": "6-sifret kode",
+        "button": "Send"
+      },
+      "error": {
+        "invalid": {
+          "invalid_email": "Angi en gyldig e-postadresse",
+          "invalid_code": "Angi den korrekte 6-sifrede koden"
+        }
+      },
+      "processing": "Behandler…"
+    }
+  },
+  "general": {
+    "password_page": {
+      "login_form_heading": "Bruk passord for å få tilgang til butikken:",
+      "login_password_button": "Bruk passord for å få tilgang",
+      "login_form_password_label": "Adgangskode",
+      "login_form_password_placeholder": "Din adgangskode"
     }
   }
 }
