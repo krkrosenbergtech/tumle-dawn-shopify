@@ -2860,7 +2860,81 @@
       "gift_card_already_applied": "Koden er allerede blitt brukt i din kasse",
       "gift_card_code_invalid": "Koden er ugyldig",
       "gift_card_currency_mismatch": "Ditt gavekort er i %{gift_card_currency}. Kontakt oss hvis du ønsker å få det utstedt igjen i %{checkout_currency}.",
-      "gift_card_depleted": "Det er ingen midler igjen på dette gavekortet"
+      "gift_card_depleted": "Det er ingen midler igjen på dette gavekortet",
+      "shop_404": {
+        "ctas": {
+          "store_owner": {
+            "caption": "Har du problemer med å få tilgang til butikken din? Prøv funksjonen %{forgot_your_store_link}. Hvis du ønsker å reaktivere butikken din, må du kontakte %{shopify_support_link}.",
+            "shopify_support_link_text": "Shopify-støtte"
+          }
+        }
+      }
+    },
+    "notices": {
+      "customer": {
+        "password_reset_error": "Feil ved tilbakestilling av passord",
+        "no_account_found": "Ingen konto funnet med denne e-posten.",
+        "invalid_credentials": "Feil e-post eller passord.",
+        "denylisted_reset_password": "Du kunne ikke få tilgang til kontoen din fordi det nåværende passordet ikke er sikkert. Du vil motta en e-post med instruksjoner for å tilbakestille passordet ditt.",
+        "signup_disabled": "Opprettelse av kundekonto er blitt deaktivert.",
+        "subscribe_error": "Det oppstod en feil ved påmelding",
+        "unsubscribe_error": "Det oppstod en feil ved avmelding"
+      },
+      "address": {
+        "updated": "Adresse ble oppdatert med suksess",
+        "error_updating": "Feil ved oppdatering av adressen",
+        "created": "Adresse opprettet med suksess",
+        "error_creating": "Feil ved opprettelse av adresse.",
+        "deleted": "Slettet adresse med suksess",
+        "error_deleting": "Feil ved sletting av adresse."
+      },
+      "order": {
+        "not_available": "Denne bestillingen er ikke tilgjengelig",
+        "financial_status": {
+          "authorized": "Autorisert",
+          "pending": "Afventer",
+          "paid": "Betalt",
+          "unpaid": "Ikke betalt",
+          "voided": "Annullert",
+          "partially_paid": "Delvis betalt",
+          "partially_refunded": "Delvis refundert",
+          "refunded": "Refundert",
+          "expired": "Utløpt"
+        },
+        "fulfillment_status": {
+          "fulfilled": "Klargjort",
+          "complete": "Fullført",
+          "partial": "Delvis",
+          "unfulfilled": "Ikke-klargjort",
+          "restocked": "Refylt"
+        },
+        "transaction_status": {
+          "success": "Suksess",
+          "pending": "Afventer",
+          "failure": "Feil",
+          "error": "Feil"
+        },
+        "cancel_reason": {
+          "declined": "Betaling avvist",
+          "inventory": "Varene er ikke tilgjengelige",
+          "fraud": "Svigagtig ordre",
+          "customer": "Kunden endret/avbestilte sin ordre",
+          "other": "Annet",
+          "staff": "Medarbeiderfeil"
+        },
+        "cash_on_delivery": "Kontant ved levering (COD)"
+      },
+      "cart": {
+        "only_n_items_available": "Du kan kun legge til %{count} %{name} i handlekurven.",
+        "too_many_items_in_cart": "Du kan ikke legge flere %{name} i handlekurven.",
+        "all_items_in_cart": "Alle %{count} %{name} er i handlekurven din.",
+        "empty_update": "kan ikke oppdatere en tom handlekurv",
+        "missing_parameters": "ingen gyldige id eller linjeparametre",
+        "generic_error": "Feil i handlekurv",
+        "too_many_line_items_error": "Din handlekurv kan ikke inneholde mer enn %{max} vare.",
+        "link_expired": "Lenken er utløpt",
+        "link_no_longer_exists": "Lenken finnes ikke lenger."
+      }
     }
   }
 }
