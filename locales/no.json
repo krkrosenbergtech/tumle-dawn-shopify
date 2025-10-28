@@ -1829,7 +1829,69 @@
         "picked_up_description_html": "Din ordre ble hentet på %{location_name} den %{date}.",
         "other_options": "Andre muligheter",
         "shop_phone_description": "Du mottar en sms med en lenke til Shop-appen, så du kan spore bestillingen din.",
-        "ready_for_delivery_title": "Din ordre er klar til levering"
+        "ready_for_delivery_title": "Din ordre er klar til levering",
+        "ready_for_delivery_description": "Vi har klargjort din ordre.",
+        "order_status_confirmed_order_local": "Vi gjør bestillingen din klar for levering.",
+        "delivery_information_label": "Leveringsoplysninger:",
+        "gift_card_sent_confirmation": "Gavekortene er sendt",
+        "out_for_delivery_local_title": "Din ordre er ute til levering",
+        "out_for_delivery_local_description_html": "Du vil snart motta bestillingen din.",
+        "delivered_local_title": "Din ordre er levert",
+        "delivered_local_description_html": "Har du ikke mottatt bestillingen din? %{let_us_know}.",
+        "let_us_know": "Gi oss beskjed",
+        "qr_code": {
+          "title": "Spor på mobilen",
+          "send_link_to_phone": "Eller send en lenke til telefonen din"
+        },
+        "gift_card_confirmation_by_text": "Hvis du ikke har mottatt det, må du sende SMS-en igjen eller kontakte oss.",
+        "gift_card_confirmation_by_email": "Hvis du ikke har mottatt det, må du sende e-posten igjen eller kontakte oss.",
+        "gift_card_title": "Gavekort",
+        "resend_gift_cards": "Send gavekort igjen",
+        "attempted_delivery_local_title": "Ikke mottatt levering",
+        "attempted_delivery_local_description_html": "Vi kunne ikke levere din ordre. %{contact_us} for å avtale en ny levering.",
+        "thank_you_title_payment": "Din betaling er bekreftet",
+        "thank_you_confirmed_order_with_email_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "thank_you_confirmed_order_with_phone_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "thank_you_confirmed_order_with_email_and_phone_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "order_status_confirmed_order_with_email_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "order_status_confirmed_order_with_phone_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "order_status_confirmed_order_with_email_and_phone_payment": "Du foretok en betaling av din ordre den %{date}.",
+        "shop_qr_with_sms_upsell": {
+          "qr_code": {
+            "title": "Skann med telefonen din"
+          },
+          "sms": {
+            "title": "Eller send en lenke til telefonen din"
+          }
+        },
+        "estimated_delivery": "Aktuelt leveringsestimat:",
+        "view_business_customer_account": "Se konto",
+        "company_location_title": "Lokasjon",
+        "thank_you_title_review": "Din bestilling er sendt til gjennomgang",
+        "thank_you_confirmed_order_with_draft": "Vi kontakter deg hvis vi trenger mer informasjon, eller når bestillingen din er bekreftet.",
+        "breadcrumbs_submitted": "Indsendt",
+        "breadcrumbs_in_review": "Under gjennomgang",
+        "breadcrumbs_confirmed": "Bekreftet",
+        "missing_shipping_address_banner": {
+          "title": "Ordren har ikke noen leveringsadresse",
+          "text_html": "%{contact_us} for å legge til adressen din",
+          "contact_us": "Kontakt oss"
+        },
+        "order_status_confirmed_with_installments_payment_return": "Vend oppmerksomheten tilbake til salgsmedarbeideren.",
+        "order_status_confirmed_with_installments_payment_confirm": "Du vil snart motta en bekreftelsesmail med ditt ordrenummer og informasjon om din avdragsplan.",
+        "first_payment_complete": "Den første betalingen er gjennomført",
+        "in_store_purchase": "Kjøp i butikk",
+        "choose_payment_method_later": "Velg betalingsmetode senere",
+        "purchase_order_number_title": "Køpsordrenummer #%{purchase_order_number}",
+        "thank_you_ready_for_picked_up": "Din ordre er blitt hentet på %{address}.",
+        "ready_for_delivery": "Klar til levering",
+        "order_updates_subscribe_to_email_notifications_failed": "Vi kan ikke lagre denne e-postadressen for oppdateringer. Prøv igjen, eller bruk en annen e-postadresse.",
+        "order_updates_subscribe_to_email_notifications_email_already_exists": "Den e-postadressen du har skrevet inn, finnes allerede.",
+        "subscriptions_management": {
+          "title": "Abonnement",
+          "description": "Fortsett til kontoen din for å se og administrere abonnementene dine.",
+          "button_label": "Administrer abonnementet ditt"
+        }
       }
     }
   }
