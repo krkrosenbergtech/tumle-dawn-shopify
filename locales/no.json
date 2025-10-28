@@ -3636,7 +3636,65 @@
       "add_button": "Legg til adresse",
       "address_deleted_notification": "Adressen ble slettet",
       "cancel_adding_address_accessibility_label": "Avbryt tillegg av adresse",
-      "cancel_deletion_button": "Annuller"
+      "cancel_deletion_button": "Annuller",
+      "cancel_deletion_button_accessibility_label": "Annuller sletting av {{address}}",
+      "default_address": {
+        "title": "Standardadresse",
+        "title_accessibility_label": "Standardadresse: {{address}}"
+      },
+      "delete_button": "Slett",
+      "delete_button_accessibility_label": "Slett {{address}}",
+      "delete_confirmation_button": "Slett adresse",
+      "delete_confirmation_button_accessibility_label": "Slett {{address}}",
+      "delete_confirmation_message": "Vil du slette adressen? Eksisterende ordrer påvirkes ikke.",
+      "edit_button": "Rediger",
+      "edit_button_accessibility_label": "Rediger {{address}}",
+      "edit_section_accessibility_label": "Rediger {{address}}",
+      "loading_accessibility_message": "Laster adresse",
+      "loading_addresses_accessibility_message": "Laster inn adresser",
+      "loading_billing_accessibility_message": "Laster faktureringsadresse",
+      "loading_finished_accessibility_message": "Det er lastet inn en ny side med adresser",
+      "loading_shipping_accessibility_message": "Laster leveringsadresse",
+      "pagination": {
+        "load_more": "Last inn mer",
+        "load_more_accessibility_label": "Last inn flere adresser"
+      },
+      "save_new_address_accessibility_label": "Lagre adresse",
+      "title": "Adresser",
+      "delete_confirmation_title": "Vil du slette adressen?",
+      "delete_confirmation_description": "Eksisterende ordrer påvirkes ikke.",
+      "edit_modal_title": {
+        "default": "Rediger adresse",
+        "billing": "Rediger faktureringsadresse",
+        "shipping": "Rediger leveringsadresse"
+      },
+      "add_address_banner": "Legg til adresser som skal brukes ved betaling",
+      "billing_address_dropdown_placeholder": "Faktureringsadresse",
+      "add_button_text": "Legg til",
+      "add_button_accessibility_label": "Legg til adresse",
+      "back_button": "Tilbake",
+      "back_button_accessibility_label": "Tilbake til redigering av adressen {{address}}",
+      "no_addresses_banner": "Det er ikke lagt til noen adresser"
+    },
+    "address_form": {
+      "auto_complete_close_accessibility_label": "Lukk forslag",
+      "auto_complete_title": "Anbefalinger",
+      "billing_address": "Bruk som faktureringsadresse",
+      "cancel": "Annuller",
+      "cancel_accessibility_label": "Avbryt redigering av adressen {{address}}",
+      "creation_success_notification": "Adressen ble lagt til",
+      "default_address": "Dette er min standardadresse",
+      "default_address_creation_success_notification": "Standardadressen ble lagt til",
+      "default_address_update_success_notification": "Standardadressen ble oppdatert",
+      "loading_add_form_accessibility_message": "Laster inn nytt adresseformular",
+      "loading_edit_form_accessibility_message": "Laster inn skjema for adresseendring",
+      "loading_finished_accessibility_message": "Adresseformularen er lastet inn",
+      "save": "Edelsten",
+      "save_accessibility_label": "Lagre adressen {{address}}",
+      "section_title_accessibility_label": "Legg til adresse",
+      "update_success_notification": "Adressen ble oppdatert",
+      "attention": "Merk",
+      "attention_help_text": "Navnet på en person eller avdeling"
     }
   }
 }
