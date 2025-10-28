@@ -859,7 +859,79 @@
       "shipping": {
         "title": "Levering",
         "shipping_method_title": "Leveringsmetode",
-        "waiting_on_rate_notice": "Henter tilgjengelige leveringspriser ..."
+        "waiting_on_rate_notice": "Henter tilgjengelige leveringspriser ...",
+        "waiting_on_pickup_location_notice": "Henter tilgjengelige steder for henting ...",
+        "no_rates_for_cart_or_destination_notice": "Det finnes ingen tilgjengelige leveringsmetoder for handlekurven eller adressen din",
+        "no_pickup_location_notice": "Minst ett av produktene dine er ikke tilgjengelig for henting",
+        "no_rates_for_country_notice": "Det ble ikke funnet noen leveringspriser for denne adressen.",
+        "no_rates_contact_notice": "Kontakt oss for mer informasjon",
+        "free_rate_label": "Gratis",
+        "cheapest_rate_label": "Billigst",
+        "please_enter_your_shipping_information_notice": "Vennligst skriv inn forsendelsesinformasjonen din.",
+        "estimated_delivery_date": {
+          "one": "%{count} arbeidsdag",
+          "other": "%{count} arbeidsdager"
+        },
+        "estimated_delivery_date_range": "%{minimum} til %{maximum} arbeidsdager",
+        "shipping_line_phone_label": "Mobilnummer (påkrevd)",
+        "shipping_line_phone": "Din kurer kan bruke dette nummeret til å kontakte deg.",
+        "other_method": {
+          "zero": "Ingen andre tilgjengelige metoder",
+          "one": "%{count} annen metode er tilgjengelig for",
+          "other": "%{count} andre metoder tilgjengelige fra"
+        },
+        "shipping_rate_discounted_amount": "Før: %{original_amount}. Nå: %{amount}",
+        "shipping_line_delivery_phone": "Du kan bli kontaktet med oppdateringer om leveringen din.",
+        "optional_shipping_line_delivery_instructions_label": "Leveringsinstruksjoner (valgfritt)",
+        "shipping_line_delivery_phone_label": "Mobilnummer",
+        "shipping_line_delivery_instructions": "Oppgi nødvendige opplysninger, som dørkoder eller leveringsinstruksjoner.",
+        "local_delivery": "Lokal levering",
+        "subscription_shipping": "Levering for abonnement",
+        "shipping_method_one_time_purchase_group_title": "Engangskøb",
+        "shipping_method_subscription_group_title": "Abonnement",
+        "subscription_delivery_description": {
+          "prepaid_delivery_frequency": {
+            "one": "for %{count} levering",
+            "other": "for %{count} leveringer"
+          },
+          "subscription_delivery_frequency": {
+            "day": {
+              "one": "hver dag",
+              "other": "hver %{count}. dag"
+            },
+            "week": {
+              "one": "hver uke",
+              "other": "hver %{count}. uke"
+            },
+            "month": {
+              "one": "hver måned",
+              "other": "hver %{count}. måned"
+            },
+            "year": {
+              "one": "hvert år",
+              "other": "hvert %{count}. år"
+            }
+          },
+          "multiple_subscriptions_shipping_price_label": "%{shipping_price} pr. levering",
+          "prepaid_shipping_price_label": "%{shipping_price} pr. levering x %{delivery_interval_count}",
+          "initial_order_discounted": "Første leveringsomkostning %{discounted_shipping_cost}, deretter %{frequency_description}",
+          "prepaid_initial_order_discounted": "Første leveringsomkostning %{discounted_shipping_price} %{prepaid_delivery_frequency}",
+          "prepaid_initial_order_discounted_with_per_delivery_price": "Første leveringsomkostning %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery})",
+          "prepaid_initial_order_discounted_with_renewal": "Første leveringsomkostning %{discounted_shipping_price} %{prepaid_delivery_frequency}, deretter %{shipping_price} %{billing_cycle}",
+          "prepaid_initial_order_discounted_with_per_delivery_price_and_renewal": "Første leveringsomkostning %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery}), deretter %{shipping_price} %{billing_cycle}",
+          "shipping_price_included": "Inkludert",
+          "recurring_order_shipping_price": "deretter %{recurring_order_shipping_price}",
+          "first_order_shipping_price_included": "Første ordre er inkludert, deretter %{recurring_order_shipping_price}",
+          "first_order_different_shipping_price": "%{first_order_shipping_price} (%{per_delivery_price} pr. levering), deretter %{recurring_order_shipping_price}",
+          "first_n_order_free": {
+            "one": "Den første ordre er gratis",
+            "other": "De første %{count} ordrer er gratis"
+          },
+          "free_for_first_n_order": {
+            "one": "For første ordre",
+            "other": "For de første %{count} ordrer"
+          }
+        }
       }
     }
   }
