@@ -4552,5 +4552,27 @@
         "open_media": "Åpne mediet {{ index }} i modus"
       }
     }
+  },
+  "gift_cards": {
+    "issued": {
+      "expiration_date": "Utløper {{ expires_on }}"
+    }
+  },
+  "recipient": {
+    "form": {
+      "checkbox": "Jeg vil sende som en gave",
+      "email_label": "Mottakerens e-postadresse",
+      "email": "E-post",
+      "name_label": "Mottakerens navn (valgfritt)",
+      "name": "Navn",
+      "message_label": "Beskjed (valgfritt)",
+      "message": "Besked",
+      "max_characters": "Høyest {{ max_chars }} tegn",
+      "email_label_optional_for_no_js_behavior": "Mottakerens e-postadresse (valgfritt)",
+      "send_on": "ÅÅÅÅ-MM-DD",
+      "send_on_label": "Send (valgfritt)",
+      "expanded": "Skjemaet for mottaker av gavekort er vist",
+      "collapsed": "Skjemaet for mottaker av gavekort er skjult"
+    }
   }
 }
