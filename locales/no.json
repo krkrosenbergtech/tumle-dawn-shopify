@@ -85,7 +85,36 @@
       "title": "Sidetittel"
     },
     "announcements": {
-      "previous_announcement": "Forrige meddelelse"
+      "previous_announcement": "Forrige meddelelse",
+      "next_announcement": "Neste melding",
+      "carousel": "Karrusel",
+      "announcement": "Meddelelse",
+      "announcement_bar": "Meddelelseslinje"
+    },
+    "quick_order_list": {
+      "product_total": "Delsum for produkt",
+      "view_cart": "Se handlekurv",
+      "each": "{{ money }}/stk.",
+      "product": "Produkt",
+      "variant": "Variant",
+      "variant_total": "Variant i alt",
+      "items_added": {
+        "one": "{{ quantity }} vare lagt til",
+        "other": "{{ quantity }} varer tilføjet"
+      },
+      "items_removed": {
+        "one": "{{ quantity }} vare fjernet",
+        "other": "{{ quantity }} varer fjernet"
+      },
+      "product_variants": "Produktvarianter",
+      "total_items": "Varer i alt",
+      "remove_all_items_confirmation": "Vil du fjerne alle {{ quantity }} varer fra din handlekurv?",
+      "remove_all": "Fjern alle",
+      "cancel": "Annuller",
+      "remove_all_single_item_confirmation": "Vil du fjerne 1 vare fra din handlekurv?",
+      "min_error": "Denne varen har en minimumsgrense på {{ min }}",
+      "max_error": "Denne varen har en maksimumgrense på {{ max }}",
+      "step_error": "Du kan kun legge til denne varen i intervaller på {{ step }}"
     }
   },
   "shopify": {
