@@ -2011,7 +2011,77 @@
         "thank_you_unconfirmed_items_description": {
           "one": "Du er ikke blitt belastet for dette",
           "other": "Du er ikke blitt belastet for disse"
-        }
+        },
+        "thank_you_item_label": {
+          "one": "%{count} vare",
+          "other": "%{count} varer"
+        },
+        "payment_method_not_charged": "Ikke belastet",
+        "thank_you_from_shop": "Fra %{shop_name}",
+        "thank_you_confirmed_items_with_email": {
+          "one": "Du vil snart motta en bekreftelsesmail",
+          "other": "Du vil snart motta bekreftelses-e-poster"
+        },
+        "thank_you_confirmed_items_with_phone": {
+          "one": "Du vil snart motta en bekreftelse via SMS",
+          "other": "Du vil snart motta bekreftelser via sms-er"
+        },
+        "items_fulfilled_by_store": {
+          "one": "Varene du har kjøpt, kommer fra %{remote_shop_name}.",
+          "other": "Varene du har kjøpt, kommer fra andre butikker."
+        },
+        "thank_you_confirmed_with_email_description": {
+          "single_store": "Du vil snart motta en bekreftelsesmail",
+          "multi_store": "Du vil snart motta separate bekreftelses-e-poster fra hver butikk"
+        },
+        "thank_you_confirmed_with_phone_description": {
+          "single_store": "Du vil snart motta en bekreftelse via SMS",
+          "multi_store": "Du vil snart motta bekreftelse via separate SMS-er fra hver butikk"
+        },
+        "thank_you_confirmed_with_email_and_phone_description": {
+          "single_store": "Du vil snart motta en bekreftelsesmail",
+          "multi_store": "Du vil snart motta separate bekreftelses-e-poster fra hver butikk"
+        },
+        "thank_you_from_other_store": "Fra en annen butikk",
+        "checkout_on_another_store": "Betal i en annen butikk"
+      },
+      "review": {
+        "title": "Gjennomgang",
+        "review_title": "Fullfør bestillingen",
+        "checkout_as_guest": "Betal som gjest",
+        "blocks": {
+          "contact_method_title": "Kontakt",
+          "billing_address_title": "Fakturering",
+          "shipping_address_title": "Send til",
+          "shipping_method_title": "Leveringsmetode",
+          "payment_method_title": "Betalingsmetode",
+          "change_link_label": "Skift",
+          "change_contact_method_link_label": "Rediger kontaktinformasjon",
+          "change_billing_address_link_label": "Rediger faktureringsadresse",
+          "change_shipping_address_link_label": "Skift leveringsadresse",
+          "change_shipping_method_link_label": "Rediger leveringsmetode",
+          "change_payment_method_link_label": "Rediger betalingsmetode",
+          "pick_up_in_store_shipping_method_html": "Afhentning i butikk · %{location_name}",
+          "purchase_order_number_title": "Køpsordrenummer",
+          "change_purchase_order_number_label": "Rediger kjøpsordrenummer",
+          "change_delivery_method_link_label": "Skift leveringsmetode",
+          "no_address": "(Ingen adresse)",
+          "no_purchase_order_number": "(Intet kjøpsordrenummer)",
+          "due_after_order_reviewed_html": "Forfalt, når ordren er gjennomgått",
+          "review_title_free_order": "Gå gjennom og fullfør bestillingen din",
+          "payment_method_saved_company_location": "Lagre kortet til denne lokasjonen",
+          "company_location": "Firmalokasjon",
+          "change_company_location_link_label": "Skift firmalokasjon"
+        },
+        "block_title": "Gå gjennom informasjonen din",
+        "checkout_a_different_way": "Betal på en annen måte",
+        "item_header": {
+          "change_value": "Skift verdi",
+          "section": "Avsnitt",
+          "value": "Verdi"
+        },
+        "review_and_confirm_title": "Gå gjennom og bekreft",
+        "account_more_actions": "Flere handlinger for denne konto"
       }
     }
   }
