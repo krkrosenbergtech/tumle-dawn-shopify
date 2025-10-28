@@ -2481,7 +2481,87 @@
           "one": "Det er %{count} lokasjon med lagerbeholdning i nærheten av deg",
           "other": "Det er %{count} lokasjoner med lagerbeholdning i nærheten av deg"
         },
-        "toggle_location": "Skift lokasjon"
+        "toggle_location": "Skift lokasjon",
+        "or": "ELLER",
+        "cancel": "Annuller",
+        "your_location": "din lokasjon",
+        "search_button": "Finn butikker",
+        "no_stores_found": "Det ble ikke funnet noen butikker",
+        "could_not_resolve_address": "Din adresse kunne ikke bli funnet. Prøv igjen, eller bruk en annen adresse",
+        "paginator": {
+          "accessibility_label": "Sideindeling for lokal afhenting",
+          "previous": "Forrige side",
+          "next": "Neste side",
+          "label": {
+            "one": "%{first} - %{last} av %{count} butikk",
+            "other": "%{first} - %{last} av %{count} butikker"
+          }
+        },
+        "reveal_more_label": {
+          "one": "Vis %{count} flere steder",
+          "other": "Vis %{count} flere lokasjoner"
+        },
+        "location_address_search_label": "Adresse",
+        "all_stores_far_away": {
+          "title": "De nærmeste lokasjonene er mer enn %{distance} unna",
+          "description": "Velg en lokasjon, eller %{ship_to_address_link}",
+          "ship_to_address_link": "send til adresse"
+        },
+        "selected_pickup_option_no_longer_available": {
+          "title": "Din tidligere valgte lokasjon er ikke lenger tilgjengelig",
+          "description": "Velg en ny lokasjon, eller %{ship_to_address_link}",
+          "ship_to_address_link": "send til din adresse"
+        }
+      },
+      "captcha": {
+        "title": "Fullfør CAPTCHA for å fortsette",
+        "errors": {
+          "not_solved": "Fullfør CAPTCHA for å fortsette"
+        }
+      },
+      "discount_errors": {
+        "generic_error": "Din ordre kunne ikke behandles, fordi din rabattkode ikke lenger er tilgjengelig. Gå gjennom ordretotalen din, og prøv igjen."
+      },
+      "wallets": {
+        "return_to_store": "Gå tilbake til butikken",
+        "redirect_hint": "Du blir bedt om å logge inn med {{walletName}}.",
+        "logged_in": "Knyttet til {{email}}",
+        "shipping_line_label": "Levering",
+        "connect_shipping_methods": "{{method1}} og {{method2}}",
+        "payment_in_progress_title": "Betaling er i gang",
+        "payment_in_progress_body": "Din betaling behandles. Din bestilling vil snart bli fullført.",
+        "call_to_action": "Betal med {{walletName}}",
+        "errors": {
+          "unavailable": {
+            "title": "Det oppstod et problem med {{walletName}}.",
+            "description": "{{walletName}} var ikke tilgjengelig. Bruk en annen betalingsmetode, eller prøv igjen senere.",
+            "instructions": "Det oppstod et problem med {{walletName}}. Gå tilbake til butikken for å prøve igjen, eller betal på en annen måte.",
+            "unavailable_for_country": "{{walletName}} er ikke tilgjengelig i {{countryName}}. Velg en annen betalingsmetode for å fullføre kjøpet ditt"
+          },
+          "generic": "Det oppstod et problem med {{walletName}}. Prøv igjen, eller bruk en annen betalingsmetode.",
+          "terminal": "Det oppstod et problem med {{walletName}}. Bruk en annen betalingsmetode.",
+          "detour": {
+            "stock_problems": "Noen varer er ikke lenger tilgjengelige. Lukk {{walletName}}, og prøv igjen.",
+            "price_change": "Noen varepriser har blitt endret. Lukk {{walletName}} for å gjennomgå bestillingen din, og prøv igjen.",
+            "queue": "Du har blitt plassert i en kø til kassen. Lukk {{walletName}} for å fortsette.",
+            "currency_change": "Du kan ikke bruke en annen adresse med {{walletName}}. Bruk den opprinnelige adressen, eller prøv en annen betalingsmetode."
+          },
+          "unsupported": {
+            "address": "Shopejeren kan ikke levere til din valgte leveringsadresse.",
+            "postal_code": "Denne plasseringen støttes ikke",
+            "wallet_is_unavailable": "{{walletName}} kan ikke brukes med denne adressen. Velg en annen adresse, eller lukk {{walletName}} for å fullføre kjøpet ditt"
+          },
+          "outdated": {
+            "shipping_method": "Leveringsmulighetene har blitt endret for bestillingen din. Gå gjennom valget ditt.",
+            "payment_terms": "Betalingsvilkårene er endret. Gå gjennom bestillingen din"
+          },
+          "invalid": {
+            "shipping_address": "Skriv inn en gyldig leveringsadresse",
+            "billing_address": "Skriv inn en gyldig faktureringsadresse",
+            "shipping_option": "Velg et gyldig leveringsalternativ",
+            "email": "Skriv inn en gyldig e-postadresse"
+          }
+        }
       }
     }
   }
