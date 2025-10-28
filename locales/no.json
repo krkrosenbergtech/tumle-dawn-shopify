@@ -2215,7 +2215,107 @@
         "page_title": "Etter kjøp",
         "title": "Etter kjøp",
         "escape_confirmation": "Du har betalt for din ordre.",
-        "escape_action": "Se ordrebekreftelse ›"
+        "escape_action": "Se ordrebekreftelse ›",
+        "components": {
+          "close": "Luk",
+          "expand": "Se flere",
+          "processing": "Behandler …",
+          "submit": "Send"
+        }
+      },
+      "change_country": {
+        "cart_updated_based_on_country": "Din handlekurv har blitt oppdatert etter leveringslandet ditt.",
+        "cart_and_currency_updated_based_on_country": "Din handlekurv og valuta er blitt oppdatert i samsvar med ditt leveringsland."
+      },
+      "subscriptions": {
+        "recurring_totals": "%{total_price} hver(t) %{interval}",
+        "recurring_totals_with_policies": {
+          "first_cycles": {
+            "one": "Første betaling er %{total_price}",
+            "other": "Første %{count} betalinger på %{total_price} hver"
+          },
+          "following_cycles": ", deretter %{total_price} hver(t) %{interval}"
+        },
+        "recurring_total_intervals": {
+          "day": {
+            "one": "dag",
+            "other": "%{count} dager"
+          },
+          "week": {
+            "one": "uke",
+            "other": "%{count} uker"
+          },
+          "month": {
+            "one": "måned",
+            "other": "%{count} måneder"
+          },
+          "year": {
+            "one": "år",
+            "other": "%{count} år"
+          }
+        },
+        "recurring_totals_with_initial_order_shipping_discount": "Første betaling %{total_price_with_discount}, deretter %{recurring_total}",
+        "recurring_totals_with_initial_order_shipping_discount_with_policies": {
+          "first_cycles": {
+            "one": ", deretter %{count} betaling på %{total_price}",
+            "other": ", deretter %{count} betalinger på %{total_price} hver"
+          }
+        }
+      },
+      "customer_payment_methods": {
+        "page_title": "Betalingsmetoder",
+        "title": "Betalingsmetoder",
+        "update_card_button_label": "Oppdater kort",
+        "delete_customer_mandate": {
+          "generic_error": "Det oppstod et problem under behandlingen av forespørselen din.",
+          "success_message": "Din betalingsmetode er blitt slettet"
+        }
+      },
+      "mor_policies": {
+        "terms_and_conditions": "Registrert butikkseier – vilkår og betingelser",
+        "privacy_policy": "Registrert butikkseier – personvernbeskyttelsespolitikk"
+      },
+      "contextual_availability": {
+        "title": {
+          "one": "Ikke-tilgjengelig produkt",
+          "other": "Ikke-tilgjengelige produkter"
+        },
+        "products_not_available": {
+          "one": "Dette produktet vil bli fjernet fra handlekurven fordi det ikke er tilgjengelig i ditt land/område.",
+          "other": "Disse produktene vil bli fjernet fra din handlekurv, fordi de ikke er tilgjengelige i ditt land/område."
+        },
+        "all_products_in_cart_unavailable": {
+          "one": "Dette produktet er ikke tilgjengelig i ditt land/område.",
+          "other": "Disse produktene er ikke tilgjengelige i ditt land/område."
+        },
+        "unavailable_label": "Ikke tilgjengelig"
+      },
+      "change_cart_localization": {
+        "verify_shipping_address": "Landet/distriktet ditt er oppdatert. Skriv inn leveringsadressen din for å gå til betaling."
+      },
+      "throttle": {
+        "line_to_check_out": "Du står i kø for å betale",
+        "cart_summary_heading": "Din handlekurv",
+        "merchandise": {
+          "sold_out": "Utsolgt",
+          "available": "Tilgjengelige"
+        },
+        "inventory": {
+          "partial_inventory_banner": "En del av innholdet i handlekurven din er utsolgt, og du vil ikke kunne fullføre betalingen for det.",
+          "sold_out": {
+            "heading": "Din handlekurv er utsolgt",
+            "storefront_body": "Gå tilbake til butikken for å fortsette å handle",
+            "no_storefront_body": "Den varen du vil kjøpe, er dessverre ikke lenger tilgjengelig.",
+            "link": "Tilbake til butikk"
+          }
+        },
+        "title": "Kø",
+        "time_to_checkout_title": "Tid til å betale – {{shopName}}",
+        "estimated_wait_time": {
+          "calculating": "Beregnet forventet ventetid",
+          "less_than_one": "Anslått ventetid: Under 1 minutt",
+          "one": "Forventet ventetid: {{count}} minut"
+        }
       }
     }
   }
