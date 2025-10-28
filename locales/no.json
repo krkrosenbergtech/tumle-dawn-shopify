@@ -1179,7 +1179,75 @@
         "delete_customer_mandate_modal_cancel": "Annuller",
         "credit_card_vaulting_sign_in_banner_title": "Lagre ditt kredittkort",
         "credit_card_vaulting_sign_in_banner_info": "Logg inn eller opprett en konto for å lagre kredittkortet ditt for fremtidige kjøp.",
-        "credit_card_vaulting_sign_in_banner_button_label": "Logg inn"
+        "credit_card_vaulting_sign_in_banner_button_label": "Logg inn",
+        "expiry_long": "(Utløper %{month}/%{year})",
+        "expiry_short": "(Utløper %{month}/%{year})",
+        "ftd_vault_credit_card_label": "Lagre dette kredittkortet på kontoen min for raskere betaling",
+        "delete_customer_mandate_modal_title": "Vil du fjerne dette betalingskortet?",
+        "delete_customer_mandate_modal_body": "Hvis du fjerner dette kortet, må du legge det til igjen før det kan brukes til betalinger.",
+        "delete_customer_mandate_modal_confirm": "Fjern kortet",
+        "google": {
+          "connect": "Klikk for å koble til din Google Pay-konto",
+          "error_authorizing": "Det oppstod en feil under godkjenningen av betalingen"
+        },
+        "klarna_label": "Klarna",
+        "mor_disclaimer_html": "Ved å klikke nedenfor og fullføre bestillingen din godtar du å kjøpe varene dine fra Global-e som registrert butikkseier\nfor denne transaksjonen i henhold til Global-e's <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{mor_terms}\" href=\"%{terms_href}\">vilkår og betingelser</a>\nog <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{privacy_policy}\" href=\"%{policy_href}\">personvernerklæring</a>. Global-e er en internasjonal\ndistribusjonstjenesteleverandør for %{shop_name}",
+        "purchase_options_card_update_agreement_label_html": "Ved å oppdatere betalingsmetoden din godkjenner du betalinger for eventuelle tilbakevendende eller utsatte kjøp i henhold til dennes butiks <a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{cancellation_policy}\" href=\"%{policy_href}\">opsigelsespolitik</a>.",
+        "multibanco_label": "Multibanco",
+        "receiver_payment_experience_hint": "Du mottar betalingsinformasjonen når du har lagt inn bestillingen din. Foreta betalingen hos Multibanco eller online innen %{due_days} dager.",
+        "pending_payment": {
+          "due_notice": "Din betaling på %{amount_due} er forfalt den %{due_date}.",
+          "multibanco": {
+            "instruction_html": "Foreta betalingen din hos Multibanco eller online ved hjelp av informasjonen nedenfor. Hvis du har spørsmål eller vil oppdatere betalingsinformasjonen, må du %{contact_us}.",
+            "entity": "Enhet",
+            "reference": "Referanse",
+            "amount": "Beløp",
+            "find_nearest_atm": "Finn den nærmeste minibanken",
+            "buyer_action_info": "Din betaling på %{amount_due} er forfalt."
+          }
+        },
+        "purchase_options_agreement_label": "Én eller flere varer i handlekurven din er et utsatt eller tilbakevendende kjøp. Hvis du fortsetter med betalingen, godtar du at betalingsmetoden din automatisk belastes til prisen og med den hyppigheten som er angitt på denne siden, inntil det opphører, eller du sier det opp. Alle oppsigelser er underlagt vår %{cancellation_policy_label}.",
+        "update_payment_method": "Oppdater betalingsmetode",
+        "paypal_modal": {
+          "order_contains_subscriptions": "Abonnement",
+          "order_contains_fixed_selling_plans": "Det samlede beløpet inkluderer muligens ikke skatter, levering, utsatte belastninger og visse rabatter. Fortsett til betalingssiden for å betale beløpet som forfaller i dag."
+        },
+        "purchase_options_agreement_label_html": "Jeg forstår at ett eller flere av varene i handlekurven min er et utsatt eller tilbakevendende kjøp. Ved å fortsette godtar jeg\n<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">opsigelsespolitikken</a>\nog gir dere tillatelse til å belaste betalingsmetoden min med de prisene, med den hyppigheten og på de datoene som er angitt på denne siden, inntil bestillingen min er klar, eller inntil jeg sier opp, dersom dette er tillatt.\n",
+        "payment_method_saved": "Betalingsmetoden er lagret",
+        "card_vaulted_company_location": "Kortet er lagret for denne lokasjonen",
+        "order_covered_by_store_credit_notice": "Din ordre er betalt med ditt tilgodebevis.",
+        "order_covered_by_redeemables_notice": "Din ordre er betalt.",
+        "store_credit": {
+          "label": "Tilgodebevis",
+          "apply_label": "Use voucher",
+          "add_label": "Legg til gavekort",
+          "manage_label": "Administrer tilgodebevis",
+          "buying_gift_card": "Du kan ikke bruke tilgodebevis til å kjøpe et gavekort",
+          "no_fixed_selling_plans": "Du kan ikke bruke tilgodebevis med utsatte kjøpsmuligheter"
+        },
+        "clear": "Ryd",
+        "billing_must_match_shipping_notice": "Din betalingsmetodes faktureringsadresse skal matche leveringsadressen.",
+        "same_billing_address_checkbox_label": "Bruk leveringsadresse som faktureringsadresse",
+        "location_billing_address_label": "Lokasjonsfaktureringsadresse",
+        "fact_billing_address_label": "Faktureringsadresse",
+        "location_shipping_address_label": "Lokasjonsfaktureringsadresser",
+        "no_working_method_error": "Denne butikken kan ikke motta betalinger akkurat nå. Last inn denne siden på nytt, eller kom tilbake senere.",
+        "brand_not_available": "Denne butikken godtar ikke {{brand}}. Bruk et annet kort til betalingen.",
+        "shipping_rate_updated": "Tilgjengelige leveringsmetoder er blitt oppdatert. Bekreft valget ditt før du betaler.",
+        "billing_address_invalid_phone": "Oppdater telefonnummeret i faktureringsadressen for {{label}} {{last_digits}} for å fortsette.",
+        "billing_address_invalid_phone_no_card": "Oppdater telefonnummeret i faktureringsadressen din for å fortsette.",
+        "preview_not_available": {
+          "title": "Forhåndsvisning er ikke tilgjengelig",
+          "content": "Bare rolig, denne raske betalingen fungerer for kundene dine.",
+          "button": "OK"
+        },
+        "card_fields": {
+          "errors": {
+            "required": {
+              "issue_date": "Angi en gyldig utstedelsesdato"
+            }
+          }
+        }
       }
     }
   }
