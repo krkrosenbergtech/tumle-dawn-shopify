@@ -4050,7 +4050,77 @@
           "tooltip_accessibility_label": "For ytterligere opplysninger",
           "card_verification_value_explanation_amex": "4-sifret sikkerhetskode på forsiden av kortet ditt",
           "card_verification_value_explanation_other": "3-sifret sikkerhetskode på baksiden av kortet ditt",
-          "card_verification_value_explanation": "3-sifret sikkerhetskode, som du normalt kan finne på baksiden av kortet ditt. American Express-kort har en 4-sifret kode på forsiden."
+          "card_verification_value_explanation": "3-sifret sikkerhetskode, som du normalt kan finne på baksiden av kortet ditt. American Express-kort har en 4-sifret kode på forsiden.",
+          "card_security_notice": "Alle transaksjoner er sikre og krypterte."
+        },
+        "field_errors": {
+          "credit_card_name_invalid": "Skriv inn navnet ditt nøyaktig som det står på kortet ditt",
+          "credit_card_number_invalid": "Skriv inn gyldig kortnummer",
+          "credit_card_expiry_invalid": "Skriv inn gyldig utløpsdato på kortet",
+          "credit_card_verification_value_blank": "Skriv inn CVV eller sikkerhetskode på kortet ditt"
+        },
+        "unavailable": {
+          "text": "Betalinger med kreditt-/debetkort er ikke tilgjengelige for øyeblikket.",
+          "link_text": "Oppdater denne siden",
+          "suffix": "eller prøv igjen senere"
+        }
+      },
+      "add_payment_method": {
+        "title": "Legg til betalingsmetode",
+        "payment_method_added_confirmation": "Betalingsmetoden er lagt til",
+        "billing_address": {
+          "title": "Faktureringsadresse",
+          "add_billing_address_button": "Legg til ny",
+          "add_billing_address_button_accessibility_label": "Legg til ny faktureringsadresse",
+          "choose_billing_address_from_list_button": "Velg fra listen",
+          "choose_billing_address_from_list_button_accessibility_label": "Velg en faktureringsadresse fra listen",
+          "missing_billing_address_error_message": "Oppgi en faktureringsadresse",
+          "default_checkbox": "Angi som standard betalingsmetode"
+        },
+        "replace_mode_warning": "Hvis du sletter denne betalingsmetoden, påvirker det abonnementer eller forhåndsbestillinger. Erstatt den med en alternativ betalingsmetode for å fortsette å motta kommende bestillinger.",
+        "choose_from_list": "Velg fra listen",
+        "add_new_button": "Legg til ny"
+      },
+      "expires_soon": "Dette kortet utløper snart",
+      "expired": "Dette kortet er utløpt",
+      "card_update_consent": "Denne betalingsmetoden lagres for fremtidige kjøp.",
+      "digital_wallet_title": "Digital tegnebok",
+      "credit_or_debit_card_title": "Kreditkort eller debetkort",
+      "google_pay": {
+        "errors": {
+          "generic": "Det oppstod et problem med Google Pay. Prøv igjen, eller bruk en annen betalingsmetode.",
+          "missing_billing_address": "Google Pay krever en faktureringsadresse. Du må legge til en på kontoen din."
+        },
+        "loading": "Laster Google Pay",
+        "iframe_title_accessibility_label": "Legg til betalingsmetoden Google Pay",
+        "loading_accessibility_message": "Laster Google Pay"
+      },
+      "apple_pay": {
+        "loading": "Laster Apple Pay",
+        "errors": {
+          "generic": "Det oppstod et problem med Apple Pay. Prøv igjen, eller bruk en annen betalingsmetode.",
+          "not_available": "Apple Pay er ikke tilgjengelig på denne enheten.",
+          "missing_billing_address": "Apple Pay krever en faktureringsadresse. Du må legge til en på kontoen din."
+        }
+      },
+      "add_payment_method_banner": "Legg til betalingsmetode for raskere betaling eller forhåndsgodkjente tjenester",
+      "edit_payment_method_button_accessibility_label": "Rediger {{paymentMethodName}}, der slutter med {{lastDigits}}",
+      "edit_payment_method_brand_button_accessibility_label": "Rediger {{paymentMethodName}}",
+      "expiration_warning_button_accessibility_label": "Vis utløpsvarsel for {{paymentMethodName}}, som slutter med {{lastDigits}}",
+      "no_payment_methods_banner": "Det er ikke lagt til noen betalingsmetoder",
+      "default": "Standard",
+      "store_credit": {
+        "label": "Tilgodebevis",
+        "accesibility_label": "Tilgodebevis – {{formattedBalance}}",
+        "expirable_amounts_button": "Vis beløp som kan utløpe",
+        "details_modal": {
+          "title": "Tilgodebevis, som kan utløpe",
+          "balance_label": "Saldo",
+          "expiration_date_label": "Utløpsdato",
+          "amount_label": "Beløp",
+          "expirable_balance_info": "Noe av saldoen din utløper i fremtiden",
+          "expirable_amount_label": "Samlet beløp som kan utløpe",
+          "expirable_amounts_info": "Beløp som utløper først, brukes først til betalingen"
         }
       }
     }
