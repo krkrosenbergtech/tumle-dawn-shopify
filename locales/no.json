@@ -1597,7 +1597,69 @@
         "development_store_order_testing_docs_link": "test av ordrer i utviklingsbutikker",
         "method_not_available": "Den forespurte betalingsmetoden er ikke tilgjengelig. Velg en annen betalingsmetode, og prøv igjen.",
         "available_methods_updated": "De tilgjengelige betalingsmetodene er blitt oppdatert.",
-        "selected_payment_method": "Det var et problem med din valgte betalingsmetode, og du er ikke blitt belastet. Prøv igjen, eller bruk en annen betalingsmetode."
+        "selected_payment_method": "Det var et problem med din valgte betalingsmetode, og du er ikke blitt belastet. Prøv igjen, eller bruk en annen betalingsmetode.",
+        "payment_method_billing_address": "Det var et problem med faktureringsadressen for din valgte betalingsmetode, og du er ikke blitt belastet. Kontroller adressen og prøv igjen, eller bruk en annen betalingsmetode.",
+        "processing_error_checkout_as_guest": "Det oppstod et problem under behandlingen av betalingen din. Prøv igjen med en annen betalingsmetode, eller {{checkout_as_guest_link}}.",
+        "amount_too_small": "Minimumsbetalingsbeløpet må være høyere enn 0,50 USD. Prøv igjen med et høyere beløp.",
+        "payment_above_threshold": "Betalingsbeløpet er over det beløpsbaserte grense for dette området. Reduser det totale beløpet, og prøv igjen",
+        "risky": "Det oppstod et problem under behandlingen av betalingen din. Prøv igjen, eller bruk en annen betalingsmetode.",
+        "expired_buyer_action": "Betalingsmetoden utløp. Prøv igjen.",
+        "three_d_secure_failed_payment_method": "Dette kortet kunne ikke bekreftes. Prøv igjen, eller legg til et annet kort.",
+        "name_mismatch": "Kontroller kortopplysningene dine. Navnet på kortet ditt og faktureringsadressen stemmer ikke overens.",
+        "payment_method_not_applicable": "Denne betalingsmetoden er ikke tilgjengelig. Bruk en annen betalingsmetode.",
+        "shop_pay_wallet_not_available": "Shop Pay er ikke tilgjengelig for denne betalingen.",
+        "market_manager_blocks_wallet_payments": "Betalingsmetoden støttes ikke i ditt land.",
+        "paypal_over_capture": "Din ordretotal ble oppdatert. Betal med {{walletName}} for å fullføre bestillingen din.",
+        "test_mode_enabled_only_test_cards": "Testmodus er aktivert. Kun testkredittkort kan legges til.",
+        "captcha_required": "Oppgi betalingsinformasjonen din, og løs CAPTCHA-en for å fullføre kjøpet ditt."
+      },
+      "shipping_errors": {
+        "shipping_method": "Leveringsmulighetene har blitt endret for bestillingen din. Gå gjennom valget ditt.",
+        "shipping_method_not_available": "Din handlekurv er blitt oppdatert, og varene du har lagt i, kan ikke leveres til adressen din. Fjern varene for å fullføre bestillingen din.",
+        "shipping_method_not_available_generic": {
+          "one": "Din ordre kan ikke sendes til den valgte adressen. Gå gjennom adressen for å sikre at den er korrekt, og prøv igjen, eller velg en annen adresse.",
+          "other": "Noen varer i handlekurven din kan ikke sendes til den angitte adressen. Gå gjennom adressen for å sikre at den er korrekt, og prøv igjen, eller velg en annen adresse."
+        },
+        "shipping_method_not_available_updated": {
+          "one": "Den varen du har lagt til, kan ikke leveres til din lokasjon. Fjern den, så du kan betale, eller kontakt butikken.",
+          "other": "En eller flere varer, som du har lagt til, kan ikke leveres til din lokasjon. Fjern dem, så du kan betale, eller kontakt butikken."
+        },
+        "payment_method_not_supported": "Du kan ikke bruke denne betalingsmetoden til %{country}. Bruk en annen betalingsmetode for å levere til dette landet.",
+        "empty_state": "Angi leveringsadressen din for å se de tilgjengelige leveringsmetodene.",
+        "shipping_method_not_available_due_to_unsatisfied_conditions": "Varene i handlekurven oppfyller ikke pris- eller vektkravene for å være berettiget til frakt. Oppdater handlekurven din, og prøv igjen.",
+        "title": "Levering er ikke tilgjengelig",
+        "invalid_selected_address": "Den valgte leveringsadresse er ikke gyldig",
+        "invalid_selected_address_with_update_link": "Den valgte leveringsadressen er ikke gyldig. %{update_address_link}, eller velg en annen adresse",
+        "unavailable_selected_address": "Levering er ikke tilgjengelig for den valgte adressen",
+        "unavailable_selected_address_for_region": "Levering til {{region}} er ikke tilgjengelig. Velg en annen adresse for å fortsette",
+        "unavailable_addresses_only_countries": "Din bestilling kan kun sendes til {{countriesList}}. Legg til en ny adresse for å fortsette."
+      },
+      "alternative_payment_method_banner": {
+        "express_checkout": "Hurtig betaling",
+        "or": "ELLER",
+        "show_more_options": "Vis flere alternativer",
+        "hide_more_options": "Skjul flere muligheter",
+        "or_pay_another_way": "Eller betal på en annen måte",
+        "or_check_out_another_way": "Eller bruk en annen betalingsprosess",
+        "or_pay_with_credit_card": "Eller betal med kreditkort"
+      },
+      "processing": {
+        "redirecting_page_title": "Omdirigerer...",
+        "redirecting_title": "Omdirigerer...",
+        "redirecting_notice": "Vent, mens vi omdirigerer deg.",
+        "complete_your_purchase_title": "Fullfør betalingen din",
+        "continue_to_payment_gateway_notice": "Fortsett til betaling for å legge til betalingsinformasjonen din.",
+        "continue_to_payment_gateway_button_label": "Fortsett til betaling",
+        "complete_your_purchase_title_error": "Ret dine betalingsoplysninger",
+        "continue_to_payment_gateway_notice_error": "Dine betalingsopplysninger kunne ikke bekreftes.",
+        "continue_to_payment_gateway_button_label_error": "Oppdater betalingsinformasjon",
+        "page_title": "Behandler ordren",
+        "title": "Behandler ordren",
+        "your_order_has_been_received_title": "Takk for din bestilling",
+        "you_will_receive_confirmation": "Vi mottar mange bestillinger akkurat nå. Du bør snart motta en bekreftelse via e-post eller sms. Kontakt oss hvis du ikke har mottatt den innen den neste timen.",
+        "wait": {
+          "short": "Din ordre blir behandlet."
+        }
       }
     }
   }
