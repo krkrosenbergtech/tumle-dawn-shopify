@@ -1,4 +1,19 @@
 <!doctype html>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () {
+        const firstModule = document.querySelector('.kaching-cart__contents .kaching-cart__module');
+        if (firstModule && !document.querySelector('.aso-wrap')) {
+            firstModule.insertAdjacentHTML('afterend', `
+        <div class="aso-wrap" role="status" aria-live="polite">
+          <span class="aso-dot" aria-hidden="true"></span>
+          <span class="aso-text">Almost sold out</span>
+        </div>
+      `);
+        }
+    }, 1000); // Adjust delay as needed (in milliseconds)
+});
+</script>
 <html class="js" lang="{{ request.locale.iso_code }}">
   <head>
 <!-- Start of Shoplift scripts -->
