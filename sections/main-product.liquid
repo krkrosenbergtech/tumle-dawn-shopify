@@ -114,8 +114,15 @@
 
 </style>
 <script>
-document.addEventListener("DOMContentLoaded", function() {
-  // Create the widget element (same markup from your Liquid snippet)
+function insertAsoWidget() {
+  // Avoid duplicates
+  if (document.querySelector('.aso-wrap')) return;
+
+  // Find the first module in the cart
+  const firstModule = document.querySelector('.kaching-cart__contents .kaching-cart__module');
+  if (!firstModule) return;
+
+  // Create widget markup
   const widgetHTML = `
     <div class="aso-wrap" role="status" aria-live="polite">
       <span class="aso-dot" aria-hidden="true"></span>
@@ -123,16 +130,18 @@ document.addEventListener("DOMContentLoaded", function() {
     </div>
   `;
 
-  // Find the first module block in the cart
-  const firstModule = document.querySelector('.kaching-cart__contents .kaching-cart__module');
+  // Insert widget after first module
+  firstModule.insertAdjacentHTML('afterend', widgetHTML);
+}
 
-  if (firstModule) {
-    // Insert widget just after the first module
-    firstModule.insertAdjacentHTML('afterend', widgetHTML);
-  } else {
-    console.warn('No .kaching-cart__module found to insert the ASO widget.');
-  }
-});
+// --- Example usage ---
+// Run on load
+insertAsoWidget();
+
+// Optional: run again if your cart updates dynamically
+document.addEventListener('kaching:cart:updated', insertAsoWidget);
+document.addEventListener('ajaxCart:updated', insertAsoWidget);
+document.addEventListener('cart:refresh', insertAsoWidget);
 </script>
 
 <product-info
