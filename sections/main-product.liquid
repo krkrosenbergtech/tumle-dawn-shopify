@@ -113,21 +113,28 @@
   .product-rating-badge, .product-rating-badge * { pointer-events: auto; }
 
 </style>
-  <script>
-  document.addEventListener("DOMContentLoaded", function () {
-    setTimeout(function () {
-        const firstModule = document.querySelector('.kaching-cart__contents .kaching-cart__module');
-        if (firstModule && !document.querySelector('.aso-wrap')) {
-            firstModule.insertAdjacentHTML('afterend', `
-        <div class="aso-wrap" role="status" aria-live="polite">
-          <span class="aso-dot" aria-hidden="true"></span>
-          <span class="aso-text">Almost sold out</span>
-        </div>
-      `);
-        }
-    }, 1000); // Adjust delay as needed (in milliseconds)
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Create the widget element (same markup from your Liquid snippet)
+  const widgetHTML = `
+    <div class="aso-wrap" role="status" aria-live="polite">
+      <span class="aso-dot" aria-hidden="true"></span>
+      <span class="aso-text">Almost sold out</span>
+    </div>
+  `;
+
+  // Find the first module block in the cart
+  const firstModule = document.querySelector('.kaching-cart__contents .kaching-cart__module');
+
+  if (firstModule) {
+    // Insert widget just after the first module
+    firstModule.insertAdjacentHTML('afterend', widgetHTML);
+  } else {
+    console.warn('No .kaching-cart__module found to insert the ASO widget.');
+  }
 });
 </script>
+
 <product-info
   id="MainProduct-{{ section.id }}"
   class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }}"
